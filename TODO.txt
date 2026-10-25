@@ -5,6 +5,8 @@ Fix MLP
 Make 1D and 2D CNN
 Evaluate everything on test data.
 Go through entire code cronologically and make sure it makes sense.
-168hr Lag Plots - Alex Done
+168hr Lag Plots - Alex Done - got deleted
 ARIMA & SARIMA Comments - Alex Done
-Added MASE to ARIMA & SARIMA - Alex Done
+Added MASE to ARIMA & SARIMA - Alex Done - got deleted
+Training metrics for test data on MLP
+Comments to when data gap is filled
