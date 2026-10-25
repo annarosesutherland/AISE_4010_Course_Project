@@ -1,0 +1,8 @@
+TODO:
+
+ARIMA & SARIMA comments
+Learning curve for MLP and CNN
+Fix MLP
+Make 1D and 2D CNN
+Evaluate everything on test data.
+Go through entire code cronologically and make sure it makes sense.
