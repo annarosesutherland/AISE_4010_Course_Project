@@ -6,4 +6,5 @@ Fix MLP
 Make 1D and 2D CNN
 Evaluate everything on test data.
 Go through entire code cronologically and make sure it makes sense.
-24hr Lag Plots
+168hr Lag Plots
+add MASE to arima and sarima section onto the other statistics
