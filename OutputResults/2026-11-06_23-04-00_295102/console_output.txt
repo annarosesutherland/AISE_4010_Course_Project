@@ -2732,3 +2732,5 @@ Best learning rate: 0.001
 [Final GRU] epoch 25/100 | loss: 0.044747 | val_loss: 0.026213 | best val_loss: 0.026103 (epoch 23) | epoch time: 9.4s | total: 3m 48s
 [Final GRU] epoch 26/100 | loss: 0.044536 | val_loss: 0.026359 | best val_loss: 0.026103 (epoch 23) | epoch time: 9.0s | total: 3m 57s
 [Final GRU] training finished after 3m 57s (best epoch: 23)
+Saved models and training times to OutputResults\2026-11-06_23-04-00_295102
+Saved models and training times to ModelOutputs\2026-11-07_11-27-20
