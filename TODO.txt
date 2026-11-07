@@ -1,4 +1,4 @@
-TODO:
+TODO / Comments:
 
 Learning curve for MLP and CNN
 Fix MLP
@@ -10,3 +10,14 @@ ARIMA & SARIMA Comments - Alex Done
 Added MASE to ARIMA & SARIMA - Alex Done - got deleted
 Training metrics for test data on MLP
 Comments to when data gap is filled
+Added file save output - Alex
+Added Model training progress tracking - Alex
+Adde GRU model - Alex
+
+Nov 6th Update (Alex):
+Added output folder saving system
+Added training status details to each model
+Added RNN model
+Added GRU model
+General bugfixes and changes to whole project
+Ran through entire code

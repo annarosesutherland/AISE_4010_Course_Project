@@ -1,0 +1,16 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 48204 entries, 0 to 48203
+Data columns (total 9 columns):
+ #   Column               Non-Null Count  Dtype         
+---  ------               --------------  -----         
+ 0   holiday              61 non-null     str           
+ 1   temp                 48204 non-null  float64       
+ 2   rain_1h              48204 non-null  float64       
+ 3   snow_1h              48204 non-null  float64       
+ 4   clouds_all           48204 non-null  int64         
+ 5   weather_main         48204 non-null  str           
+ 6   weather_description  48204 non-null  str           
+ 7   date_time            48204 non-null  datetime64[us]
+ 8   traffic_volume       48204 non-null  int64         
+dtypes: datetime64[us](1), float64(3), int64(2), str(3)
+memory usage: 4.1 MB

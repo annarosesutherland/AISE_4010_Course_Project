@@ -1,0 +1,12 @@
+,pairs,previous_1_to_current_1,previous_1_count,same_value_rate,correlation
+weather_main_Smoke,43790.0,12.0,15.0,0.999863,0.799931
+weather_main_Snow,43790.0,2026.0,2570.0,0.975154,0.775129
+weather_main_Clear,43790.0,11519.0,14404.0,0.868235,0.701532
+weather_main_Rain,43790.0,3733.0,5200.0,0.932998,0.67987
+weather_main_Clouds,43790.0,12529.0,16142.0,0.834985,0.645495
+weather_main_Mist,43790.0,2241.0,3369.0,0.948481,0.637276
+weather_main_Haze,43790.0,371.0,847.0,0.97826,0.426932
+weather_main_Thunderstorm,43790.0,181.0,463.0,0.98712,0.38442
+weather_main_Drizzle,43790.0,218.0,572.0,0.983832,0.372928
+weather_main_Fog,43790.0,70.0,207.0,0.993743,0.335021
+weather_main_Squall,43790.0,0.0,1.0,0.999954,-2.3e-05
