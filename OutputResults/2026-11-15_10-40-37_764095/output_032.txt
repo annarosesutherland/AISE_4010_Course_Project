@@ -1,0 +1,4 @@
+                correlation_with_1_hour_lag
+temp                               0.979157
+traffic_volume                     0.906299
+clouds_all                         0.802247

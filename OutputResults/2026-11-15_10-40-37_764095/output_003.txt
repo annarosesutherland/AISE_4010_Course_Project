@@ -1,0 +1,34 @@
+  holiday    temp  clouds_all           date_time  traffic_volume  \
+0     NaN  288.28          40 2013-10-02 09:00:00            5545   
+1     NaN  289.36          75 2013-10-02 10:00:00            4516   
+2     NaN  289.58          90 2013-10-02 11:00:00            4767   
+3     NaN  290.13          90 2013-10-02 12:00:00            5026   
+4     NaN  291.14          75 2013-10-02 13:00:00            4918   
+
+   weather_main_Clear  weather_main_Clouds  weather_main_Drizzle  \
+0                   0                    1                     0   
+1                   0                    1                     0   
+2                   0                    1                     0   
+3                   0                    1                     0   
+4                   0                    1                     0   
+
+   weather_main_Fog  weather_main_Haze  weather_main_Mist  weather_main_Rain  \
+0                 0                  0                  0                  0   
+1                 0                  0                  0                  0   
+2                 0                  0                  0                  0   
+3                 0                  0                  0                  0   
+4                 0                  0                  0                  0   
+
+   weather_main_Smoke  weather_main_Snow  weather_main_Squall  \
+0                   0                  0                    0   
+1                   0                  0                    0   
+2                   0                  0                    0   
+3                   0                  0                    0   
+4                   0                  0                    0   
+
+   weather_main_Thunderstorm  
+0                          0  
+1                          0  
+2                          0  
+3                          0  
+4                          0  
