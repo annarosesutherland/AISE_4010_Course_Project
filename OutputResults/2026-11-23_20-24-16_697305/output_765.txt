@@ -1,0 +1,5 @@
+   Number of Heads  Embedding Size  Feed Forward Layer Size  Dropout  \
+0                4              32                       64      0.1   
+
+   Validation RMSE  Validation MAE  
+0       283.953517      193.896215  
