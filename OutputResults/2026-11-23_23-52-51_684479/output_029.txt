@@ -1,0 +1,7 @@
+   Number of Heads  Embedding Size  Query Size  Dropout  Validation RMSE  \
+0                4              32           4      0.1       283.953517   
+1                4              32           8      0.1       378.623125   
+
+   Validation MAE  
+0      193.896215  
+1      273.024603  

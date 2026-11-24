@@ -1,0 +1,374 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 48204 entries, 0 to 48203
+Data columns (total 9 columns):
+ #   Column               Non-Null Count  Dtype         
+---  ------               --------------  -----         
+ 0   holiday              61 non-null     str           
+ 1   temp                 48204 non-null  float64       
+ 2   rain_1h              48204 non-null  float64       
+ 3   snow_1h              48204 non-null  float64       
+ 4   clouds_all           48204 non-null  int64         
+ 5   weather_main         48204 non-null  str           
+ 6   weather_description  48204 non-null  str           
+ 7   date_time            48204 non-null  datetime64[us]
+ 8   traffic_volume       48204 non-null  int64         
+dtypes: datetime64[us](1), float64(3), int64(2), str(3)
+memory usage: 3.3 MB
+Removed 980 rows from the July 2014-July 2015 gap.
+Removed 7,532 duplicate timestamps created by the one-year shift.
+Removed 0 duplicate timestamp rows.
+Filled 2,164 one-hour gaps and 398 two-hour gaps.
+Filled 2,562 missing hourly timestamps using previous values.
+Filled 1,091 timestamps from one week earlier.
+Filled 438 timestamps from two weeks earlier.
+Filled 8 timestamps from the previous year.
+Could not fill 0 remaining timestamps.
+sorted: True
+total duplicates: 0
+step sizes: date_time
+0 days 01:00:00    43790
+Name: count, dtype: int64
+NA per col:
+0
+ missing_hours  gap_count
+             1          0
+             2          0
+Clarification: a 2-hour timestamp difference means one missing hourly observation.
+A missing two-hour interval means a 3-hour timestamp difference.
+Train: 2013-10-02 to 2016-10-01 26274
+Validation: 2016-10-01 to 2017-10-01 8758
+Test: 2017-10-01 to 2018-09-30 8759
+X_train: (26106, 168) y_train: (26106,)
+X_val:   (8758, 168) y_val: (8758,)
+X_test:  (8759, 168) y_test: (8759,)
+=== Stacked LSTM grid search: 8 combinations to evaluate ===
+
+--- Stacked LSTM grid search: combination 1/8 (unit_1=32, unit_2=16, lr=0.01) ---
+=== Stacked LSTM grid search: 8 combinations to evaluate ===
+
+--- Stacked LSTM grid search: combination 1/8 (unit_1=32, unit_2=16, lr=0.01) ---
+[Stacked LSTM grid search 1/8] training started (max 100 epochs)
+[Stacked LSTM grid search 1/8] epoch 1/100 | loss: 0.131714 | val_loss: 0.044317 | best val_loss: 0.044317 (epoch 1) | epoch time: 15.1s | total: 0m 15s
+[Stacked LSTM grid search 1/8] epoch 2/100 | loss: 0.063698 | val_loss: 0.042294 | best val_loss: 0.042294 (epoch 2) | epoch time: 13.3s | total: 0m 28s
+[Stacked LSTM grid search 1/8] epoch 3/100 | loss: 0.059648 | val_loss: 0.037759 | best val_loss: 0.037759 (epoch 3) | epoch time: 13.7s | total: 0m 42s
+[Stacked LSTM grid search 1/8] epoch 4/100 | loss: 0.057899 | val_loss: 0.039398 | best val_loss: 0.037759 (epoch 3) | epoch time: 13.1s | total: 0m 55s
+[Stacked LSTM grid search 1/8] epoch 5/100 | loss: 0.055120 | val_loss: 0.031784 | best val_loss: 0.031784 (epoch 5) | epoch time: 15.3s | total: 1m 10s
+[Stacked LSTM grid search 1/8] epoch 6/100 | loss: 0.052035 | val_loss: 0.031076 | best val_loss: 0.031076 (epoch 6) | epoch time: 14.4s | total: 1m 24s
+[Stacked LSTM grid search 1/8] epoch 7/100 | loss: 0.049902 | val_loss: 0.033930 | best val_loss: 0.031076 (epoch 6) | epoch time: 13.2s | total: 1m 38s
+[Stacked LSTM grid search 1/8] epoch 8/100 | loss: 0.047698 | val_loss: 0.030858 | best val_loss: 0.030858 (epoch 8) | epoch time: 13.9s | total: 1m 52s
+[Stacked LSTM grid search 1/8] epoch 9/100 | loss: 0.048271 | val_loss: 0.031694 | best val_loss: 0.030858 (epoch 8) | epoch time: 13.0s | total: 2m 05s
+[Stacked LSTM grid search 1/8] epoch 10/100 | loss: 0.048409 | val_loss: 0.029954 | best val_loss: 0.029954 (epoch 10) | epoch time: 13.1s | total: 2m 18s
+[Stacked LSTM grid search 1/8] epoch 11/100 | loss: 0.045636 | val_loss: 0.025636 | best val_loss: 0.025636 (epoch 11) | epoch time: 13.4s | total: 2m 31s
+[Stacked LSTM grid search 1/8] epoch 12/100 | loss: 0.044305 | val_loss: 0.026416 | best val_loss: 0.025636 (epoch 11) | epoch time: 14.0s | total: 2m 45s
+[Stacked LSTM grid search 1/8] epoch 13/100 | loss: 0.044595 | val_loss: 0.024800 | best val_loss: 0.024800 (epoch 13) | epoch time: 13.0s | total: 2m 58s
+[Stacked LSTM grid search 1/8] epoch 14/100 | loss: 0.044336 | val_loss: 0.025059 | best val_loss: 0.024800 (epoch 13) | epoch time: 13.0s | total: 3m 11s
+[Stacked LSTM grid search 1/8] epoch 15/100 | loss: 0.043583 | val_loss: 0.025067 | best val_loss: 0.024800 (epoch 13) | epoch time: 13.1s | total: 3m 24s
+[Stacked LSTM grid search 1/8] epoch 16/100 | loss: 0.042456 | val_loss: 0.027314 | best val_loss: 0.024800 (epoch 13) | epoch time: 12.9s | total: 3m 37s
+[Stacked LSTM grid search 1/8] training finished after 3m 37s (best epoch: 13)
+--- Stacked LSTM grid search: combination 1/8 done in 220.2s | validation RMSE: 315.8285 | elapsed: 3m 40s | est. remaining: 25m 41s ---
+
+--- Stacked LSTM grid search: combination 2/8 (unit_1=32, unit_2=16, lr=0.001) ---
+[Stacked LSTM grid search 2/8] training started (max 100 epochs)
+[Stacked LSTM grid search 2/8] epoch 1/100 | loss: 0.334366 | val_loss: 0.140722 | best val_loss: 0.140722 (epoch 1) | epoch time: 14.8s | total: 0m 14s
+[Stacked LSTM grid search 2/8] epoch 2/100 | loss: 0.119291 | val_loss: 0.078778 | best val_loss: 0.078778 (epoch 2) | epoch time: 14.2s | total: 0m 28s
+[Stacked LSTM grid search 2/8] epoch 3/100 | loss: 0.077220 | val_loss: 0.056612 | best val_loss: 0.056612 (epoch 3) | epoch time: 13.7s | total: 0m 42s
+[Stacked LSTM grid search 2/8] epoch 4/100 | loss: 0.066075 | val_loss: 0.048372 | best val_loss: 0.048372 (epoch 4) | epoch time: 13.6s | total: 0m 56s
+[Stacked LSTM grid search 2/8] epoch 5/100 | loss: 0.062146 | val_loss: 0.044248 | best val_loss: 0.044248 (epoch 5) | epoch time: 13.5s | total: 1m 09s
+[Stacked LSTM grid search 2/8] epoch 6/100 | loss: 0.059421 | val_loss: 0.041385 | best val_loss: 0.041385 (epoch 6) | epoch time: 13.2s | total: 1m 22s
+[Stacked LSTM grid search 2/8] epoch 7/100 | loss: 0.057182 | val_loss: 0.038865 | best val_loss: 0.038865 (epoch 7) | epoch time: 13.6s | total: 1m 36s
+[Stacked LSTM grid search 2/8] epoch 8/100 | loss: 0.055273 | val_loss: 0.036307 | best val_loss: 0.036307 (epoch 8) | epoch time: 13.2s | total: 1m 49s
+[Stacked LSTM grid search 2/8] epoch 9/100 | loss: 0.053596 | val_loss: 0.033615 | best val_loss: 0.033615 (epoch 9) | epoch time: 14.7s | total: 2m 04s
+[Stacked LSTM grid search 2/8] epoch 10/100 | loss: 0.052178 | val_loss: 0.031774 | best val_loss: 0.031774 (epoch 10) | epoch time: 14.8s | total: 2m 19s
+[Stacked LSTM grid search 2/8] epoch 11/100 | loss: 0.051058 | val_loss: 0.030809 | best val_loss: 0.030809 (epoch 11) | epoch time: 13.8s | total: 2m 33s
+[Stacked LSTM grid search 2/8] epoch 12/100 | loss: 0.050035 | val_loss: 0.029997 | best val_loss: 0.029997 (epoch 12) | epoch time: 13.7s | total: 2m 46s
+[Stacked LSTM grid search 2/8] epoch 13/100 | loss: 0.049034 | val_loss: 0.029329 | best val_loss: 0.029329 (epoch 13) | epoch time: 13.6s | total: 3m 00s
+[Stacked LSTM grid search 2/8] epoch 14/100 | loss: 0.048149 | val_loss: 0.028757 | best val_loss: 0.028757 (epoch 14) | epoch time: 13.5s | total: 3m 13s
+[Stacked LSTM grid search 2/8] epoch 15/100 | loss: 0.047482 | val_loss: 0.028314 | best val_loss: 0.028314 (epoch 15) | epoch time: 13.5s | total: 3m 27s
+[Stacked LSTM grid search 2/8] epoch 16/100 | loss: 0.046977 | val_loss: 0.027879 | best val_loss: 0.027879 (epoch 16) | epoch time: 13.5s | total: 3m 40s
+[Stacked LSTM grid search 2/8] epoch 17/100 | loss: 0.046532 | val_loss: 0.027436 | best val_loss: 0.027436 (epoch 17) | epoch time: 13.5s | total: 3m 54s
+[Stacked LSTM grid search 2/8] epoch 18/100 | loss: 0.046141 | val_loss: 0.027040 | best val_loss: 0.027040 (epoch 18) | epoch time: 13.7s | total: 4m 08s
+[Stacked LSTM grid search 2/8] epoch 19/100 | loss: 0.045834 | val_loss: 0.026692 | best val_loss: 0.026692 (epoch 19) | epoch time: 14.0s | total: 4m 22s
+[Stacked LSTM grid search 2/8] epoch 20/100 | loss: 0.045620 | val_loss: 0.026239 | best val_loss: 0.026239 (epoch 20) | epoch time: 13.5s | total: 4m 35s
+[Stacked LSTM grid search 2/8] epoch 21/100 | loss: 0.045426 | val_loss: 0.025698 | best val_loss: 0.025698 (epoch 21) | epoch time: 14.1s | total: 4m 49s
+[Stacked LSTM grid search 2/8] epoch 22/100 | loss: 0.045188 | val_loss: 0.025339 | best val_loss: 0.025339 (epoch 22) | epoch time: 14.0s | total: 5m 03s
+[Stacked LSTM grid search 2/8] epoch 23/100 | loss: 0.044973 | val_loss: 0.025123 | best val_loss: 0.025123 (epoch 23) | epoch time: 13.1s | total: 5m 16s
+[Stacked LSTM grid search 2/8] epoch 24/100 | loss: 0.044761 | val_loss: 0.024855 | best val_loss: 0.024855 (epoch 24) | epoch time: 13.2s | total: 5m 30s
+[Stacked LSTM grid search 2/8] epoch 25/100 | loss: 0.044486 | val_loss: 0.024693 | best val_loss: 0.024693 (epoch 25) | epoch time: 13.8s | total: 5m 43s
+[Stacked LSTM grid search 2/8] epoch 26/100 | loss: 0.044309 | val_loss: 0.024671 | best val_loss: 0.024671 (epoch 26) | epoch time: 13.3s | total: 5m 57s
+[Stacked LSTM grid search 2/8] epoch 27/100 | loss: 0.044221 | val_loss: 0.024886 | best val_loss: 0.024671 (epoch 26) | epoch time: 13.5s | total: 6m 10s
+[Stacked LSTM grid search 2/8] epoch 28/100 | loss: 0.044094 | val_loss: 0.025328 | best val_loss: 0.024671 (epoch 26) | epoch time: 13.4s | total: 6m 23s
+[Stacked LSTM grid search 2/8] epoch 29/100 | loss: 0.043808 | val_loss: 0.025494 | best val_loss: 0.024671 (epoch 26) | epoch time: 13.5s | total: 6m 37s
+[Stacked LSTM grid search 2/8] training finished after 6m 37s (best epoch: 26)
+--- Stacked LSTM grid search: combination 2/8 done in 400.2s | validation RMSE: 315.0049 | elapsed: 10m 20s | est. remaining: 31m 01s ---
+
+--- Stacked LSTM grid search: combination 3/8 (unit_1=32, unit_2=32, lr=0.01) ---
+[Stacked LSTM grid search 3/8] training started (max 100 epochs)
+[Stacked LSTM grid search 3/8] epoch 1/100 | loss: 0.123872 | val_loss: 0.040988 | best val_loss: 0.040988 (epoch 1) | epoch time: 17.2s | total: 0m 17s
+[Stacked LSTM grid search 3/8] epoch 2/100 | loss: 0.065678 | val_loss: 0.033834 | best val_loss: 0.033834 (epoch 2) | epoch time: 16.9s | total: 0m 34s
+[Stacked LSTM grid search 3/8] epoch 3/100 | loss: 0.058503 | val_loss: 0.030163 | best val_loss: 0.030163 (epoch 3) | epoch time: 16.1s | total: 0m 50s
+[Stacked LSTM grid search 3/8] epoch 4/100 | loss: 0.054841 | val_loss: 0.028054 | best val_loss: 0.028054 (epoch 4) | epoch time: 16.6s | total: 1m 06s
+[Stacked LSTM grid search 3/8] epoch 5/100 | loss: 0.052872 | val_loss: 0.028829 | best val_loss: 0.028054 (epoch 4) | epoch time: 16.6s | total: 1m 23s
+[Stacked LSTM grid search 3/8] epoch 6/100 | loss: 0.051587 | val_loss: 0.026074 | best val_loss: 0.026074 (epoch 6) | epoch time: 16.4s | total: 1m 39s
+[Stacked LSTM grid search 3/8] epoch 7/100 | loss: 0.048698 | val_loss: 0.025298 | best val_loss: 0.025298 (epoch 7) | epoch time: 16.0s | total: 1m 55s
+[Stacked LSTM grid search 3/8] epoch 8/100 | loss: 0.047464 | val_loss: 0.025405 | best val_loss: 0.025298 (epoch 7) | epoch time: 16.4s | total: 2m 12s
+[Stacked LSTM grid search 3/8] epoch 9/100 | loss: 0.047102 | val_loss: 0.027851 | best val_loss: 0.025298 (epoch 7) | epoch time: 16.9s | total: 2m 29s
+[Stacked LSTM grid search 3/8] epoch 10/100 | loss: 0.044838 | val_loss: 0.024935 | best val_loss: 0.024935 (epoch 10) | epoch time: 16.4s | total: 2m 45s
+[Stacked LSTM grid search 3/8] epoch 11/100 | loss: 0.044605 | val_loss: 0.028152 | best val_loss: 0.024935 (epoch 10) | epoch time: 16.1s | total: 3m 01s
+[Stacked LSTM grid search 3/8] epoch 12/100 | loss: 0.044497 | val_loss: 0.028282 | best val_loss: 0.024935 (epoch 10) | epoch time: 18.9s | total: 3m 20s
+[Stacked LSTM grid search 3/8] epoch 13/100 | loss: 0.043532 | val_loss: 0.027748 | best val_loss: 0.024935 (epoch 10) | epoch time: 21.4s | total: 3m 41s
+[Stacked LSTM grid search 3/8] training finished after 3m 41s (best epoch: 10)
+--- Stacked LSTM grid search: combination 3/8 done in 225.2s | validation RMSE: 316.6861 | elapsed: 14m 05s | est. remaining: 23m 29s ---
+
+--- Stacked LSTM grid search: combination 4/8 (unit_1=32, unit_2=32, lr=0.001) ---
+[Stacked LSTM grid search 4/8] training started (max 100 epochs)
+[Stacked LSTM grid search 4/8] epoch 1/100 | loss: 0.281436 | val_loss: 0.127670 | best val_loss: 0.127670 (epoch 1) | epoch time: 18.9s | total: 0m 18s
+[Stacked LSTM grid search 4/8] epoch 2/100 | loss: 0.094446 | val_loss: 0.065286 | best val_loss: 0.065286 (epoch 2) | epoch time: 16.9s | total: 0m 35s
+[Stacked LSTM grid search 4/8] epoch 3/100 | loss: 0.070225 | val_loss: 0.049093 | best val_loss: 0.049093 (epoch 3) | epoch time: 16.9s | total: 0m 52s
+[Stacked LSTM grid search 4/8] epoch 4/100 | loss: 0.063813 | val_loss: 0.044274 | best val_loss: 0.044274 (epoch 4) | epoch time: 17.4s | total: 1m 10s
+[Stacked LSTM grid search 4/8] epoch 5/100 | loss: 0.060001 | val_loss: 0.042196 | best val_loss: 0.042196 (epoch 5) | epoch time: 16.8s | total: 1m 26s
+[Stacked LSTM grid search 4/8] epoch 6/100 | loss: 0.057160 | val_loss: 0.038666 | best val_loss: 0.038666 (epoch 6) | epoch time: 17.4s | total: 1m 44s
+[Stacked LSTM grid search 4/8] epoch 7/100 | loss: 0.055001 | val_loss: 0.036056 | best val_loss: 0.036056 (epoch 7) | epoch time: 17.6s | total: 2m 01s
+[Stacked LSTM grid search 4/8] epoch 8/100 | loss: 0.053287 | val_loss: 0.034461 | best val_loss: 0.034461 (epoch 8) | epoch time: 16.7s | total: 2m 18s
+[Stacked LSTM grid search 4/8] epoch 9/100 | loss: 0.051845 | val_loss: 0.033415 | best val_loss: 0.033415 (epoch 9) | epoch time: 16.5s | total: 2m 35s
+[Stacked LSTM grid search 4/8] epoch 10/100 | loss: 0.050658 | val_loss: 0.032418 | best val_loss: 0.032418 (epoch 10) | epoch time: 16.5s | total: 2m 51s
+[Stacked LSTM grid search 4/8] epoch 11/100 | loss: 0.049635 | val_loss: 0.031034 | best val_loss: 0.031034 (epoch 11) | epoch time: 17.1s | total: 3m 08s
+[Stacked LSTM grid search 4/8] epoch 12/100 | loss: 0.048717 | val_loss: 0.029480 | best val_loss: 0.029480 (epoch 12) | epoch time: 16.7s | total: 3m 25s
+[Stacked LSTM grid search 4/8] epoch 13/100 | loss: 0.047901 | val_loss: 0.028478 | best val_loss: 0.028478 (epoch 13) | epoch time: 17.4s | total: 3m 42s
+[Stacked LSTM grid search 4/8] epoch 14/100 | loss: 0.047189 | val_loss: 0.027753 | best val_loss: 0.027753 (epoch 14) | epoch time: 16.6s | total: 3m 59s
+[Stacked LSTM grid search 4/8] epoch 15/100 | loss: 0.046560 | val_loss: 0.027131 | best val_loss: 0.027131 (epoch 15) | epoch time: 16.8s | total: 4m 16s
+[Stacked LSTM grid search 4/8] epoch 16/100 | loss: 0.046014 | val_loss: 0.026271 | best val_loss: 0.026271 (epoch 16) | epoch time: 17.2s | total: 4m 33s
+[Stacked LSTM grid search 4/8] epoch 17/100 | loss: 0.045561 | val_loss: 0.025248 | best val_loss: 0.025248 (epoch 17) | epoch time: 18.0s | total: 4m 51s
+[Stacked LSTM grid search 4/8] epoch 18/100 | loss: 0.045150 | val_loss: 0.024643 | best val_loss: 0.024643 (epoch 18) | epoch time: 16.9s | total: 5m 08s
+[Stacked LSTM grid search 4/8] epoch 19/100 | loss: 0.044839 | val_loss: 0.024227 | best val_loss: 0.024227 (epoch 19) | epoch time: 16.2s | total: 5m 24s
+[Stacked LSTM grid search 4/8] epoch 20/100 | loss: 0.044717 | val_loss: 0.023707 | best val_loss: 0.023707 (epoch 20) | epoch time: 16.2s | total: 5m 40s
+[Stacked LSTM grid search 4/8] epoch 21/100 | loss: 0.044652 | val_loss: 0.023194 | best val_loss: 0.023194 (epoch 21) | epoch time: 16.6s | total: 5m 57s
+[Stacked LSTM grid search 4/8] epoch 22/100 | loss: 0.044518 | val_loss: 0.022760 | best val_loss: 0.022760 (epoch 22) | epoch time: 16.4s | total: 6m 13s
+[Stacked LSTM grid search 4/8] epoch 23/100 | loss: 0.044241 | val_loss: 0.022270 | best val_loss: 0.022270 (epoch 23) | epoch time: 16.2s | total: 6m 29s
+[Stacked LSTM grid search 4/8] epoch 24/100 | loss: 0.044158 | val_loss: 0.022185 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.2s | total: 6m 46s
+[Stacked LSTM grid search 4/8] epoch 25/100 | loss: 0.043759 | val_loss: 0.022585 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.3s | total: 7m 02s
+[Stacked LSTM grid search 4/8] epoch 26/100 | loss: 0.043591 | val_loss: 0.022960 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.6s | total: 7m 19s
+[Stacked LSTM grid search 4/8] epoch 27/100 | loss: 0.043351 | val_loss: 0.023451 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.9s | total: 7m 35s
+[Stacked LSTM grid search 4/8] training finished after 7m 35s (best epoch: 24)
+--- Stacked LSTM grid search: combination 4/8 done in 459.2s | validation RMSE: 298.7124 | elapsed: 21m 44s | est. remaining: 21m 44s ---
+
+--- Stacked LSTM grid search: combination 5/8 (unit_1=64, unit_2=16, lr=0.01) ---
+[Stacked LSTM grid search 5/8] training started (max 100 epochs)
+[Stacked LSTM grid search 5/8] epoch 1/100 | loss: 0.116443 | val_loss: 0.040093 | best val_loss: 0.040093 (epoch 1) | epoch time: 25.8s | total: 0m 25s
+[Stacked LSTM grid search 5/8] epoch 2/100 | loss: 0.062339 | val_loss: 0.037293 | best val_loss: 0.037293 (epoch 2) | epoch time: 24.2s | total: 0m 50s
+[Stacked LSTM grid search 5/8] epoch 3/100 | loss: 0.058608 | val_loss: 0.035280 | best val_loss: 0.035280 (epoch 3) | epoch time: 23.5s | total: 1m 13s
+[Stacked LSTM grid search 5/8] epoch 4/100 | loss: 0.055198 | val_loss: 0.035627 | best val_loss: 0.035280 (epoch 3) | epoch time: 23.4s | total: 1m 36s
+[Stacked LSTM grid search 5/8] epoch 5/100 | loss: 0.053316 | val_loss: 0.036677 | best val_loss: 0.035280 (epoch 3) | epoch time: 23.5s | total: 2m 00s
+[Stacked LSTM grid search 5/8] epoch 6/100 | loss: 0.050258 | val_loss: 0.033554 | best val_loss: 0.033554 (epoch 6) | epoch time: 24.0s | total: 2m 24s
+[Stacked LSTM grid search 5/8] epoch 7/100 | loss: 0.048601 | val_loss: 0.031566 | best val_loss: 0.031566 (epoch 7) | epoch time: 23.8s | total: 2m 48s
+[Stacked LSTM grid search 5/8] epoch 8/100 | loss: 0.046917 | val_loss: 0.027349 | best val_loss: 0.027349 (epoch 8) | epoch time: 23.5s | total: 3m 11s
+[Stacked LSTM grid search 5/8] epoch 9/100 | loss: 0.046544 | val_loss: 0.027337 | best val_loss: 0.027337 (epoch 9) | epoch time: 24.0s | total: 3m 35s
+[Stacked LSTM grid search 5/8] epoch 10/100 | loss: 0.044957 | val_loss: 0.025589 | best val_loss: 0.025589 (epoch 10) | epoch time: 23.9s | total: 3m 59s
+[Stacked LSTM grid search 5/8] epoch 11/100 | loss: 0.044773 | val_loss: 0.027484 | best val_loss: 0.025589 (epoch 10) | epoch time: 24.3s | total: 4m 24s
+[Stacked LSTM grid search 5/8] epoch 12/100 | loss: 0.043517 | val_loss: 0.027498 | best val_loss: 0.025589 (epoch 10) | epoch time: 23.7s | total: 4m 47s
+[Stacked LSTM grid search 5/8] epoch 13/100 | loss: 0.042935 | val_loss: 0.027483 | best val_loss: 0.025589 (epoch 10) | epoch time: 23.5s | total: 5m 11s
+[Stacked LSTM grid search 5/8] training finished after 5m 11s (best epoch: 10)
+--- Stacked LSTM grid search: combination 5/8 done in 315.1s | validation RMSE: 320.8132 | elapsed: 26m 59s | est. remaining: 16m 11s ---
+
+--- Stacked LSTM grid search: combination 6/8 (unit_1=64, unit_2=16, lr=0.001) ---
+[Stacked LSTM grid search 6/8] training started (max 100 epochs)
+[Stacked LSTM grid search 6/8] epoch 1/100 | loss: 0.243712 | val_loss: 0.098141 | best val_loss: 0.098141 (epoch 1) | epoch time: 24.3s | total: 0m 24s
+[Stacked LSTM grid search 6/8] epoch 2/100 | loss: 0.081405 | val_loss: 0.065669 | best val_loss: 0.065669 (epoch 2) | epoch time: 23.5s | total: 0m 47s
+[Stacked LSTM grid search 6/8] epoch 3/100 | loss: 0.067313 | val_loss: 0.053742 | best val_loss: 0.053742 (epoch 3) | epoch time: 23.5s | total: 1m 11s
+[Stacked LSTM grid search 6/8] epoch 4/100 | loss: 0.062615 | val_loss: 0.046997 | best val_loss: 0.046997 (epoch 4) | epoch time: 23.8s | total: 1m 35s
+[Stacked LSTM grid search 6/8] epoch 5/100 | loss: 0.059007 | val_loss: 0.043169 | best val_loss: 0.043169 (epoch 5) | epoch time: 26.7s | total: 2m 01s
+[Stacked LSTM grid search 6/8] epoch 6/100 | loss: 0.056472 | val_loss: 0.042766 | best val_loss: 0.042766 (epoch 6) | epoch time: 26.6s | total: 2m 28s
+[Stacked LSTM grid search 6/8] epoch 7/100 | loss: 0.054945 | val_loss: 0.043145 | best val_loss: 0.042766 (epoch 6) | epoch time: 28.1s | total: 2m 56s
+[Stacked LSTM grid search 6/8] epoch 8/100 | loss: 0.053344 | val_loss: 0.038281 | best val_loss: 0.038281 (epoch 8) | epoch time: 26.9s | total: 3m 23s
+[Stacked LSTM grid search 6/8] epoch 9/100 | loss: 0.051921 | val_loss: 0.040681 | best val_loss: 0.038281 (epoch 8) | epoch time: 25.9s | total: 3m 49s
+[Stacked LSTM grid search 6/8] epoch 10/100 | loss: 0.051965 | val_loss: 0.038333 | best val_loss: 0.038281 (epoch 8) | epoch time: 24.5s | total: 4m 13s
+[Stacked LSTM grid search 6/8] epoch 11/100 | loss: 0.052210 | val_loss: 0.039163 | best val_loss: 0.038281 (epoch 8) | epoch time: 24.7s | total: 4m 38s
+[Stacked LSTM grid search 6/8] training finished after 4m 38s (best epoch: 8)
+--- Stacked LSTM grid search: combination 6/8 done in 282.3s | validation RMSE: 392.3853 | elapsed: 31m 42s | est. remaining: 10m 34s ---
+
+--- Stacked LSTM grid search: combination 7/8 (unit_1=64, unit_2=32, lr=0.01) ---
+[Stacked LSTM grid search 7/8] training started (max 100 epochs)
+[Stacked LSTM grid search 7/8] epoch 1/100 | loss: 0.120091 | val_loss: 0.042965 | best val_loss: 0.042965 (epoch 1) | epoch time: 32.0s | total: 0m 31s
+[Stacked LSTM grid search 7/8] epoch 2/100 | loss: 0.064142 | val_loss: 0.037221 | best val_loss: 0.037221 (epoch 2) | epoch time: 27.9s | total: 0m 59s
+[Stacked LSTM grid search 7/8] epoch 3/100 | loss: 0.058847 | val_loss: 0.030840 | best val_loss: 0.030840 (epoch 3) | epoch time: 28.6s | total: 1m 28s
+[Stacked LSTM grid search 7/8] epoch 4/100 | loss: 0.056087 | val_loss: 0.033966 | best val_loss: 0.030840 (epoch 3) | epoch time: 28.2s | total: 1m 56s
+[Stacked LSTM grid search 7/8] epoch 5/100 | loss: 0.053829 | val_loss: 0.035916 | best val_loss: 0.030840 (epoch 3) | epoch time: 27.9s | total: 2m 24s
+[Stacked LSTM grid search 7/8] epoch 6/100 | loss: 0.052525 | val_loss: 0.033271 | best val_loss: 0.030840 (epoch 3) | epoch time: 28.1s | total: 2m 52s
+[Stacked LSTM grid search 7/8] training finished after 2m 52s (best epoch: 3)
+--- Stacked LSTM grid search: combination 7/8 done in 176.8s | validation RMSE: 352.1954 | elapsed: 34m 39s | est. remaining: 4m 57s ---
+
+--- Stacked LSTM grid search: combination 8/8 (unit_1=64, unit_2=32, lr=0.001) ---
+[Stacked LSTM grid search 8/8] training started (max 100 epochs)
+[Stacked LSTM grid search 8/8] epoch 1/100 | loss: 0.245384 | val_loss: 0.098550 | best val_loss: 0.098550 (epoch 1) | epoch time: 29.5s | total: 0m 29s
+[Stacked LSTM grid search 8/8] epoch 2/100 | loss: 0.085991 | val_loss: 0.069473 | best val_loss: 0.069473 (epoch 2) | epoch time: 28.5s | total: 0m 57s
+[Stacked LSTM grid search 8/8] epoch 3/100 | loss: 0.071194 | val_loss: 0.058255 | best val_loss: 0.058255 (epoch 3) | epoch time: 28.9s | total: 1m 26s
+[Stacked LSTM grid search 8/8] epoch 4/100 | loss: 0.064447 | val_loss: 0.051025 | best val_loss: 0.051025 (epoch 4) | epoch time: 28.2s | total: 1m 55s
+[Stacked LSTM grid search 8/8] epoch 5/100 | loss: 0.059307 | val_loss: 0.042669 | best val_loss: 0.042669 (epoch 5) | epoch time: 27.7s | total: 2m 22s
+[Stacked LSTM grid search 8/8] epoch 6/100 | loss: 0.055968 | val_loss: 0.035726 | best val_loss: 0.035726 (epoch 6) | epoch time: 27.3s | total: 2m 50s
+[Stacked LSTM grid search 8/8] epoch 7/100 | loss: 0.053918 | val_loss: 0.035818 | best val_loss: 0.035726 (epoch 6) | epoch time: 28.6s | total: 3m 18s
+[Stacked LSTM grid search 8/8] epoch 8/100 | loss: 0.052328 | val_loss: 0.036086 | best val_loss: 0.035726 (epoch 6) | epoch time: 28.5s | total: 3m 47s
+[Stacked LSTM grid search 8/8] epoch 9/100 | loss: 0.051216 | val_loss: 0.035508 | best val_loss: 0.035508 (epoch 9) | epoch time: 27.7s | total: 4m 14s
+[Stacked LSTM grid search 8/8] epoch 10/100 | loss: 0.050227 | val_loss: 0.037186 | best val_loss: 0.035508 (epoch 9) | epoch time: 27.8s | total: 4m 42s
+[Stacked LSTM grid search 8/8] epoch 11/100 | loss: 0.049654 | val_loss: 0.036345 | best val_loss: 0.035508 (epoch 9) | epoch time: 27.9s | total: 5m 10s
+[Stacked LSTM grid search 8/8] epoch 12/100 | loss: 0.049341 | val_loss: 0.030809 | best val_loss: 0.030809 (epoch 12) | epoch time: 27.7s | total: 5m 38s
+[Stacked LSTM grid search 8/8] epoch 13/100 | loss: 0.048956 | val_loss: 0.031546 | best val_loss: 0.030809 (epoch 12) | epoch time: 27.2s | total: 6m 05s
+[Stacked LSTM grid search 8/8] epoch 14/100 | loss: 0.048684 | val_loss: 0.031491 | best val_loss: 0.030809 (epoch 12) | epoch time: 28.0s | total: 6m 33s
+[Stacked LSTM grid search 8/8] epoch 15/100 | loss: 0.047709 | val_loss: 0.033956 | best val_loss: 0.030809 (epoch 12) | epoch time: 28.0s | total: 7m 01s
+[Stacked LSTM grid search 8/8] training finished after 7m 01s (best epoch: 12)
+--- Stacked LSTM grid search: combination 8/8 done in 425.5s | validation RMSE: 352.0159 | elapsed: 41m 44s | est. remaining: 0m 00s ---
+Best number of neurons in Layer 1: 32
+Best number of neurons in Layer 2: 32
+Best learning rate: 0.001
+[Final Stacked LSTM] training started (max 100 epochs)
+[Final Stacked LSTM] epoch 1/100 | loss: 0.281436 | val_loss: 0.127670 | best val_loss: 0.127670 (epoch 1) | epoch time: 17.8s | total: 0m 17s
+[Final Stacked LSTM] epoch 2/100 | loss: 0.094446 | val_loss: 0.065286 | best val_loss: 0.065286 (epoch 2) | epoch time: 15.8s | total: 0m 33s
+[Final Stacked LSTM] epoch 3/100 | loss: 0.070225 | val_loss: 0.049093 | best val_loss: 0.049093 (epoch 3) | epoch time: 15.9s | total: 0m 49s
+[Final Stacked LSTM] epoch 4/100 | loss: 0.063813 | val_loss: 0.044274 | best val_loss: 0.044274 (epoch 4) | epoch time: 15.8s | total: 1m 05s
+[Final Stacked LSTM] epoch 5/100 | loss: 0.060001 | val_loss: 0.042196 | best val_loss: 0.042196 (epoch 5) | epoch time: 16.0s | total: 1m 21s
+[Final Stacked LSTM] epoch 6/100 | loss: 0.057160 | val_loss: 0.038666 | best val_loss: 0.038666 (epoch 6) | epoch time: 16.4s | total: 1m 37s
+[Final Stacked LSTM] epoch 7/100 | loss: 0.055001 | val_loss: 0.036056 | best val_loss: 0.036056 (epoch 7) | epoch time: 17.1s | total: 1m 55s
+[Final Stacked LSTM] epoch 8/100 | loss: 0.053287 | val_loss: 0.034461 | best val_loss: 0.034461 (epoch 8) | epoch time: 17.1s | total: 2m 12s
+[Final Stacked LSTM] epoch 9/100 | loss: 0.051845 | val_loss: 0.033415 | best val_loss: 0.033415 (epoch 9) | epoch time: 17.2s | total: 2m 29s
+[Final Stacked LSTM] epoch 10/100 | loss: 0.050658 | val_loss: 0.032418 | best val_loss: 0.032418 (epoch 10) | epoch time: 16.0s | total: 2m 45s
+[Final Stacked LSTM] epoch 11/100 | loss: 0.049635 | val_loss: 0.031034 | best val_loss: 0.031034 (epoch 11) | epoch time: 15.8s | total: 3m 01s
+[Final Stacked LSTM] epoch 12/100 | loss: 0.048717 | val_loss: 0.029480 | best val_loss: 0.029480 (epoch 12) | epoch time: 15.9s | total: 3m 17s
+[Final Stacked LSTM] epoch 13/100 | loss: 0.047901 | val_loss: 0.028478 | best val_loss: 0.028478 (epoch 13) | epoch time: 15.8s | total: 3m 32s
+[Final Stacked LSTM] epoch 14/100 | loss: 0.047189 | val_loss: 0.027753 | best val_loss: 0.027753 (epoch 14) | epoch time: 15.8s | total: 3m 48s
+[Final Stacked LSTM] epoch 15/100 | loss: 0.046560 | val_loss: 0.027131 | best val_loss: 0.027131 (epoch 15) | epoch time: 16.0s | total: 4m 04s
+[Final Stacked LSTM] epoch 16/100 | loss: 0.046014 | val_loss: 0.026271 | best val_loss: 0.026271 (epoch 16) | epoch time: 15.9s | total: 4m 20s
+[Final Stacked LSTM] epoch 17/100 | loss: 0.045561 | val_loss: 0.025248 | best val_loss: 0.025248 (epoch 17) | epoch time: 15.9s | total: 4m 36s
+[Final Stacked LSTM] epoch 18/100 | loss: 0.045150 | val_loss: 0.024643 | best val_loss: 0.024643 (epoch 18) | epoch time: 15.8s | total: 4m 52s
+[Final Stacked LSTM] epoch 19/100 | loss: 0.044839 | val_loss: 0.024227 | best val_loss: 0.024227 (epoch 19) | epoch time: 15.8s | total: 5m 08s
+[Final Stacked LSTM] epoch 20/100 | loss: 0.044717 | val_loss: 0.023707 | best val_loss: 0.023707 (epoch 20) | epoch time: 16.3s | total: 5m 24s
+[Final Stacked LSTM] epoch 21/100 | loss: 0.044652 | val_loss: 0.023194 | best val_loss: 0.023194 (epoch 21) | epoch time: 16.0s | total: 5m 40s
+[Final Stacked LSTM] epoch 22/100 | loss: 0.044518 | val_loss: 0.022760 | best val_loss: 0.022760 (epoch 22) | epoch time: 16.1s | total: 5m 56s
+[Final Stacked LSTM] epoch 23/100 | loss: 0.044241 | val_loss: 0.022270 | best val_loss: 0.022270 (epoch 23) | epoch time: 15.8s | total: 6m 12s
+[Final Stacked LSTM] epoch 24/100 | loss: 0.044158 | val_loss: 0.022185 | best val_loss: 0.022185 (epoch 24) | epoch time: 15.8s | total: 6m 28s
+[Final Stacked LSTM] epoch 25/100 | loss: 0.043759 | val_loss: 0.022585 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.0s | total: 6m 44s
+[Final Stacked LSTM] epoch 26/100 | loss: 0.043591 | val_loss: 0.022960 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.0s | total: 7m 00s
+[Final Stacked LSTM] epoch 27/100 | loss: 0.043351 | val_loss: 0.023451 | best val_loss: 0.022185 (epoch 24) | epoch time: 16.1s | total: 7m 16s
+[Final Stacked LSTM] training finished after 7m 16s (best epoch: 24)
+Saved stacked_lstm model and training time to SavedModels
+=== Transformer grid search: 2 combinations to evaluate ===
+
+--- Transformer grid search: combination 1/2 (num_heads=4, d_model=32, key_dim=64, dropout=0.1) ---
+[Transformer grid search 1/2] training started (max 100 epochs)
+[Transformer grid search 1/2] epoch 1/100 | loss: 0.306407 | val_loss: 0.053497 | best val_loss: 0.053497 (epoch 1) | epoch time: 6.0s | total: 0m 05s
+[Transformer grid search 1/2] epoch 2/100 | loss: 0.101367 | val_loss: 0.041323 | best val_loss: 0.041323 (epoch 2) | epoch time: 4.0s | total: 0m 10s
+[Transformer grid search 1/2] epoch 3/100 | loss: 0.081483 | val_loss: 0.035407 | best val_loss: 0.035407 (epoch 3) | epoch time: 4.1s | total: 0m 14s
+[Transformer grid search 1/2] epoch 4/100 | loss: 0.071912 | val_loss: 0.032720 | best val_loss: 0.032720 (epoch 4) | epoch time: 4.3s | total: 0m 18s
+[Transformer grid search 1/2] epoch 5/100 | loss: 0.067671 | val_loss: 0.030045 | best val_loss: 0.030045 (epoch 5) | epoch time: 3.9s | total: 0m 22s
+[Transformer grid search 1/2] epoch 6/100 | loss: 0.064174 | val_loss: 0.029547 | best val_loss: 0.029547 (epoch 6) | epoch time: 3.9s | total: 0m 26s
+[Transformer grid search 1/2] epoch 7/100 | loss: 0.061558 | val_loss: 0.028291 | best val_loss: 0.028291 (epoch 7) | epoch time: 3.8s | total: 0m 29s
+[Transformer grid search 1/2] epoch 8/100 | loss: 0.060144 | val_loss: 0.028215 | best val_loss: 0.028215 (epoch 8) | epoch time: 3.7s | total: 0m 33s
+[Transformer grid search 1/2] epoch 9/100 | loss: 0.059066 | val_loss: 0.028709 | best val_loss: 0.028215 (epoch 8) | epoch time: 4.1s | total: 0m 37s
+[Transformer grid search 1/2] epoch 10/100 | loss: 0.057099 | val_loss: 0.027332 | best val_loss: 0.027332 (epoch 10) | epoch time: 3.5s | total: 0m 41s
+[Transformer grid search 1/2] epoch 11/100 | loss: 0.056089 | val_loss: 0.028084 | best val_loss: 0.027332 (epoch 10) | epoch time: 3.5s | total: 0m 44s
+[Transformer grid search 1/2] epoch 12/100 | loss: 0.055274 | val_loss: 0.026541 | best val_loss: 0.026541 (epoch 12) | epoch time: 3.5s | total: 0m 48s
+[Transformer grid search 1/2] epoch 13/100 | loss: 0.053639 | val_loss: 0.026641 | best val_loss: 0.026541 (epoch 12) | epoch time: 3.5s | total: 0m 51s
+[Transformer grid search 1/2] epoch 14/100 | loss: 0.053253 | val_loss: 0.025940 | best val_loss: 0.025940 (epoch 14) | epoch time: 3.5s | total: 0m 55s
+[Transformer grid search 1/2] epoch 15/100 | loss: 0.051941 | val_loss: 0.025518 | best val_loss: 0.025518 (epoch 15) | epoch time: 3.5s | total: 0m 58s
+[Transformer grid search 1/2] epoch 16/100 | loss: 0.051748 | val_loss: 0.025597 | best val_loss: 0.025518 (epoch 15) | epoch time: 3.5s | total: 1m 02s
+[Transformer grid search 1/2] epoch 17/100 | loss: 0.050982 | val_loss: 0.025414 | best val_loss: 0.025414 (epoch 17) | epoch time: 3.6s | total: 1m 05s
+[Transformer grid search 1/2] epoch 18/100 | loss: 0.050295 | val_loss: 0.024250 | best val_loss: 0.024250 (epoch 18) | epoch time: 3.6s | total: 1m 09s
+[Transformer grid search 1/2] epoch 19/100 | loss: 0.049622 | val_loss: 0.024185 | best val_loss: 0.024185 (epoch 19) | epoch time: 3.5s | total: 1m 13s
+[Transformer grid search 1/2] epoch 20/100 | loss: 0.048967 | val_loss: 0.024536 | best val_loss: 0.024185 (epoch 19) | epoch time: 3.5s | total: 1m 16s
+[Transformer grid search 1/2] epoch 21/100 | loss: 0.047806 | val_loss: 0.024190 | best val_loss: 0.024185 (epoch 19) | epoch time: 3.5s | total: 1m 20s
+[Transformer grid search 1/2] epoch 22/100 | loss: 0.047624 | val_loss: 0.024290 | best val_loss: 0.024185 (epoch 19) | epoch time: 3.5s | total: 1m 23s
+[Transformer grid search 1/2] epoch 23/100 | loss: 0.047675 | val_loss: 0.024000 | best val_loss: 0.024000 (epoch 23) | epoch time: 3.5s | total: 1m 27s
+[Transformer grid search 1/2] epoch 24/100 | loss: 0.046992 | val_loss: 0.023871 | best val_loss: 0.023871 (epoch 24) | epoch time: 3.5s | total: 1m 30s
+[Transformer grid search 1/2] epoch 25/100 | loss: 0.046990 | val_loss: 0.024069 | best val_loss: 0.023871 (epoch 24) | epoch time: 3.5s | total: 1m 34s
+[Transformer grid search 1/2] epoch 26/100 | loss: 0.046493 | val_loss: 0.023914 | best val_loss: 0.023871 (epoch 24) | epoch time: 3.5s | total: 1m 37s
+[Transformer grid search 1/2] epoch 27/100 | loss: 0.045938 | val_loss: 0.023218 | best val_loss: 0.023218 (epoch 27) | epoch time: 3.5s | total: 1m 41s
+[Transformer grid search 1/2] epoch 28/100 | loss: 0.044945 | val_loss: 0.022588 | best val_loss: 0.022588 (epoch 28) | epoch time: 3.6s | total: 1m 44s
+[Transformer grid search 1/2] epoch 29/100 | loss: 0.044393 | val_loss: 0.022340 | best val_loss: 0.022340 (epoch 29) | epoch time: 3.5s | total: 1m 48s
+[Transformer grid search 1/2] epoch 30/100 | loss: 0.044941 | val_loss: 0.023372 | best val_loss: 0.022340 (epoch 29) | epoch time: 3.5s | total: 1m 51s
+[Transformer grid search 1/2] epoch 31/100 | loss: 0.044250 | val_loss: 0.022069 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.5s | total: 1m 55s
+[Transformer grid search 1/2] epoch 32/100 | loss: 0.044239 | val_loss: 0.022153 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.5s | total: 1m 58s
+[Transformer grid search 1/2] epoch 33/100 | loss: 0.043789 | val_loss: 0.022111 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.5s | total: 2m 02s
+[Transformer grid search 1/2] epoch 34/100 | loss: 0.042976 | val_loss: 0.021816 | best val_loss: 0.021816 (epoch 34) | epoch time: 3.5s | total: 2m 05s
+[Transformer grid search 1/2] epoch 35/100 | loss: 0.042757 | val_loss: 0.022033 | best val_loss: 0.021816 (epoch 34) | epoch time: 3.5s | total: 2m 09s
+[Transformer grid search 1/2] epoch 36/100 | loss: 0.042827 | val_loss: 0.021690 | best val_loss: 0.021690 (epoch 36) | epoch time: 3.5s | total: 2m 12s
+[Transformer grid search 1/2] epoch 37/100 | loss: 0.043208 | val_loss: 0.021325 | best val_loss: 0.021325 (epoch 37) | epoch time: 3.7s | total: 2m 16s
+[Transformer grid search 1/2] epoch 38/100 | loss: 0.042468 | val_loss: 0.021135 | best val_loss: 0.021135 (epoch 38) | epoch time: 4.0s | total: 2m 20s
+[Transformer grid search 1/2] epoch 39/100 | loss: 0.041990 | val_loss: 0.020997 | best val_loss: 0.020997 (epoch 39) | epoch time: 4.0s | total: 2m 24s
+[Transformer grid search 1/2] epoch 40/100 | loss: 0.041731 | val_loss: 0.020881 | best val_loss: 0.020881 (epoch 40) | epoch time: 4.0s | total: 2m 28s
+[Transformer grid search 1/2] epoch 41/100 | loss: 0.041528 | val_loss: 0.021086 | best val_loss: 0.020881 (epoch 40) | epoch time: 4.1s | total: 2m 32s
+[Transformer grid search 1/2] epoch 42/100 | loss: 0.041138 | val_loss: 0.020923 | best val_loss: 0.020881 (epoch 40) | epoch time: 4.0s | total: 2m 36s
+[Transformer grid search 1/2] epoch 43/100 | loss: 0.041498 | val_loss: 0.020047 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.0s | total: 2m 40s
+[Transformer grid search 1/2] epoch 44/100 | loss: 0.040050 | val_loss: 0.021120 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.0s | total: 2m 44s
+[Transformer grid search 1/2] epoch 45/100 | loss: 0.040724 | val_loss: 0.020412 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.0s | total: 2m 48s
+[Transformer grid search 1/2] epoch 46/100 | loss: 0.040407 | val_loss: 0.020772 | best val_loss: 0.020047 (epoch 43) | epoch time: 3.8s | total: 2m 52s
+[Transformer grid search 1/2] epoch 47/100 | loss: 0.040447 | val_loss: 0.020165 | best val_loss: 0.020047 (epoch 43) | epoch time: 3.6s | total: 2m 56s
+[Transformer grid search 1/2] epoch 48/100 | loss: 0.039659 | val_loss: 0.020754 | best val_loss: 0.020047 (epoch 43) | epoch time: 3.5s | total: 2m 59s
+[Transformer grid search 1/2] training finished after 2m 59s (best epoch: 43)
+--- Transformer grid search: combination 1/2 done in 181.0s | validation RMSE: 283.9535 | elapsed: 3m 00s | est. remaining: 3m 00s ---
+
+--- Transformer grid search: combination 2/2 (num_heads=4, d_model=32, key_dim=64, dropout=0.1) ---
+[Transformer grid search 2/2] training started (max 100 epochs)
+[Transformer grid search 2/2] epoch 1/100 | loss: 0.413427 | val_loss: 0.079739 | best val_loss: 0.079739 (epoch 1) | epoch time: 6.5s | total: 0m 06s
+[Transformer grid search 2/2] epoch 2/100 | loss: 0.120752 | val_loss: 0.047756 | best val_loss: 0.047756 (epoch 2) | epoch time: 4.9s | total: 0m 11s
+[Transformer grid search 2/2] epoch 3/100 | loss: 0.088567 | val_loss: 0.040874 | best val_loss: 0.040874 (epoch 3) | epoch time: 4.7s | total: 0m 16s
+[Transformer grid search 2/2] epoch 4/100 | loss: 0.078691 | val_loss: 0.035977 | best val_loss: 0.035977 (epoch 4) | epoch time: 4.7s | total: 0m 20s
+[Transformer grid search 2/2] epoch 5/100 | loss: 0.071560 | val_loss: 0.035642 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.8s | total: 0m 25s
+[Transformer grid search 2/2] epoch 6/100 | loss: 0.067189 | val_loss: 0.037281 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.8s | total: 0m 30s
+[Transformer grid search 2/2] epoch 7/100 | loss: 0.064135 | val_loss: 0.037335 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.8s | total: 0m 35s
+[Transformer grid search 2/2] epoch 8/100 | loss: 0.061420 | val_loss: 0.039737 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.8s | total: 0m 40s
+[Transformer grid search 2/2] epoch 9/100 | loss: 0.060287 | val_loss: 0.046543 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.7s | total: 0m 44s
+[Transformer grid search 2/2] epoch 10/100 | loss: 0.058306 | val_loss: 0.038618 | best val_loss: 0.035642 (epoch 5) | epoch time: 4.5s | total: 0m 49s
+[Transformer grid search 2/2] training finished after 0m 49s (best epoch: 5)
+--- Transformer grid search: combination 2/2 done in 50.4s | validation RMSE: 378.6231 | elapsed: 3m 51s | est. remaining: 0m 00s ---
+Best number of heads 4
+Best embedding size: 32
+Best feed forward network size: 4
+Best dropout: 0.1
+[Final Transformer] training started (max 100 epochs)
+[Final Transformer] epoch 1/100 | loss: 0.306407 | val_loss: 0.053497 | best val_loss: 0.053497 (epoch 1) | epoch time: 5.9s | total: 0m 05s
+[Final Transformer] epoch 2/100 | loss: 0.101367 | val_loss: 0.041323 | best val_loss: 0.041323 (epoch 2) | epoch time: 4.0s | total: 0m 09s
+[Final Transformer] epoch 3/100 | loss: 0.081483 | val_loss: 0.035407 | best val_loss: 0.035407 (epoch 3) | epoch time: 3.8s | total: 0m 13s
+[Final Transformer] epoch 4/100 | loss: 0.071912 | val_loss: 0.032720 | best val_loss: 0.032720 (epoch 4) | epoch time: 3.7s | total: 0m 17s
+[Final Transformer] epoch 5/100 | loss: 0.067671 | val_loss: 0.030045 | best val_loss: 0.030045 (epoch 5) | epoch time: 3.6s | total: 0m 20s
+[Final Transformer] epoch 6/100 | loss: 0.064174 | val_loss: 0.029547 | best val_loss: 0.029547 (epoch 6) | epoch time: 3.7s | total: 0m 24s
+[Final Transformer] epoch 7/100 | loss: 0.061558 | val_loss: 0.028291 | best val_loss: 0.028291 (epoch 7) | epoch time: 4.0s | total: 0m 28s
+[Final Transformer] epoch 8/100 | loss: 0.060144 | val_loss: 0.028215 | best val_loss: 0.028215 (epoch 8) | epoch time: 4.0s | total: 0m 32s
+[Final Transformer] epoch 9/100 | loss: 0.059066 | val_loss: 0.028709 | best val_loss: 0.028215 (epoch 8) | epoch time: 4.0s | total: 0m 36s
+[Final Transformer] epoch 10/100 | loss: 0.057099 | val_loss: 0.027332 | best val_loss: 0.027332 (epoch 10) | epoch time: 4.0s | total: 0m 40s
+[Final Transformer] epoch 11/100 | loss: 0.056089 | val_loss: 0.028084 | best val_loss: 0.027332 (epoch 10) | epoch time: 4.0s | total: 0m 44s
+[Final Transformer] epoch 12/100 | loss: 0.055274 | val_loss: 0.026541 | best val_loss: 0.026541 (epoch 12) | epoch time: 3.9s | total: 0m 48s
+[Final Transformer] epoch 13/100 | loss: 0.053639 | val_loss: 0.026641 | best val_loss: 0.026541 (epoch 12) | epoch time: 3.9s | total: 0m 52s
+[Final Transformer] epoch 14/100 | loss: 0.053253 | val_loss: 0.025940 | best val_loss: 0.025940 (epoch 14) | epoch time: 3.7s | total: 0m 55s
+[Final Transformer] epoch 15/100 | loss: 0.051941 | val_loss: 0.025518 | best val_loss: 0.025518 (epoch 15) | epoch time: 3.6s | total: 0m 59s
+[Final Transformer] epoch 16/100 | loss: 0.051748 | val_loss: 0.025597 | best val_loss: 0.025518 (epoch 15) | epoch time: 3.6s | total: 1m 03s
+[Final Transformer] epoch 17/100 | loss: 0.050982 | val_loss: 0.025414 | best val_loss: 0.025414 (epoch 17) | epoch time: 3.6s | total: 1m 06s
+[Final Transformer] epoch 18/100 | loss: 0.050295 | val_loss: 0.024250 | best val_loss: 0.024250 (epoch 18) | epoch time: 3.8s | total: 1m 10s
+[Final Transformer] epoch 19/100 | loss: 0.049622 | val_loss: 0.024185 | best val_loss: 0.024185 (epoch 19) | epoch time: 5.5s | total: 1m 16s
+[Final Transformer] epoch 20/100 | loss: 0.048967 | val_loss: 0.024536 | best val_loss: 0.024185 (epoch 19) | epoch time: 5.5s | total: 1m 21s
+[Final Transformer] epoch 21/100 | loss: 0.047806 | val_loss: 0.024190 | best val_loss: 0.024185 (epoch 19) | epoch time: 4.7s | total: 1m 26s
+[Final Transformer] epoch 22/100 | loss: 0.047624 | val_loss: 0.024290 | best val_loss: 0.024185 (epoch 19) | epoch time: 4.0s | total: 1m 30s
+[Final Transformer] epoch 23/100 | loss: 0.047675 | val_loss: 0.024000 | best val_loss: 0.024000 (epoch 23) | epoch time: 4.2s | total: 1m 34s
+[Final Transformer] epoch 24/100 | loss: 0.046992 | val_loss: 0.023871 | best val_loss: 0.023871 (epoch 24) | epoch time: 4.3s | total: 1m 38s
+[Final Transformer] epoch 25/100 | loss: 0.046990 | val_loss: 0.024069 | best val_loss: 0.023871 (epoch 24) | epoch time: 4.0s | total: 1m 42s
+[Final Transformer] epoch 26/100 | loss: 0.046493 | val_loss: 0.023914 | best val_loss: 0.023871 (epoch 24) | epoch time: 3.7s | total: 1m 46s
+[Final Transformer] epoch 27/100 | loss: 0.045938 | val_loss: 0.023218 | best val_loss: 0.023218 (epoch 27) | epoch time: 3.6s | total: 1m 49s
+[Final Transformer] epoch 28/100 | loss: 0.044945 | val_loss: 0.022588 | best val_loss: 0.022588 (epoch 28) | epoch time: 3.8s | total: 1m 53s
+[Final Transformer] epoch 29/100 | loss: 0.044393 | val_loss: 0.022340 | best val_loss: 0.022340 (epoch 29) | epoch time: 4.0s | total: 1m 57s
+[Final Transformer] epoch 30/100 | loss: 0.044941 | val_loss: 0.023372 | best val_loss: 0.022340 (epoch 29) | epoch time: 3.9s | total: 2m 01s
+[Final Transformer] epoch 31/100 | loss: 0.044250 | val_loss: 0.022069 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.8s | total: 2m 05s
+[Final Transformer] epoch 32/100 | loss: 0.044239 | val_loss: 0.022153 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.6s | total: 2m 09s
+[Final Transformer] epoch 33/100 | loss: 0.043789 | val_loss: 0.022111 | best val_loss: 0.022069 (epoch 31) | epoch time: 3.9s | total: 2m 13s
+[Final Transformer] epoch 34/100 | loss: 0.042976 | val_loss: 0.021816 | best val_loss: 0.021816 (epoch 34) | epoch time: 4.1s | total: 2m 17s
+[Final Transformer] epoch 35/100 | loss: 0.042757 | val_loss: 0.022033 | best val_loss: 0.021816 (epoch 34) | epoch time: 3.9s | total: 2m 21s
+[Final Transformer] epoch 36/100 | loss: 0.042827 | val_loss: 0.021690 | best val_loss: 0.021690 (epoch 36) | epoch time: 3.7s | total: 2m 24s
+[Final Transformer] epoch 37/100 | loss: 0.043208 | val_loss: 0.021325 | best val_loss: 0.021325 (epoch 37) | epoch time: 3.7s | total: 2m 28s
+[Final Transformer] epoch 38/100 | loss: 0.042468 | val_loss: 0.021135 | best val_loss: 0.021135 (epoch 38) | epoch time: 3.8s | total: 2m 32s
+[Final Transformer] epoch 39/100 | loss: 0.041990 | val_loss: 0.020997 | best val_loss: 0.020997 (epoch 39) | epoch time: 3.8s | total: 2m 36s
+[Final Transformer] epoch 40/100 | loss: 0.041731 | val_loss: 0.020881 | best val_loss: 0.020881 (epoch 40) | epoch time: 3.7s | total: 2m 39s
+[Final Transformer] epoch 41/100 | loss: 0.041528 | val_loss: 0.021086 | best val_loss: 0.020881 (epoch 40) | epoch time: 3.7s | total: 2m 43s
+[Final Transformer] epoch 42/100 | loss: 0.041138 | val_loss: 0.020923 | best val_loss: 0.020881 (epoch 40) | epoch time: 3.9s | total: 2m 47s
+[Final Transformer] epoch 43/100 | loss: 0.041498 | val_loss: 0.020047 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.1s | total: 2m 51s
+[Final Transformer] epoch 44/100 | loss: 0.040050 | val_loss: 0.021120 | best val_loss: 0.020047 (epoch 43) | epoch time: 3.7s | total: 2m 55s
+[Final Transformer] epoch 45/100 | loss: 0.040724 | val_loss: 0.020412 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.7s | total: 2m 59s
+[Final Transformer] epoch 46/100 | loss: 0.040407 | val_loss: 0.020772 | best val_loss: 0.020047 (epoch 43) | epoch time: 5.5s | total: 3m 05s
+[Final Transformer] epoch 47/100 | loss: 0.040447 | val_loss: 0.020165 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.4s | total: 3m 09s
+[Final Transformer] epoch 48/100 | loss: 0.039659 | val_loss: 0.020754 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.0s | total: 3m 13s
+[Final Transformer] training finished after 3m 13s (best epoch: 43)
+Saved transformer model and training time to SavedModels
