@@ -372,3 +372,839 @@ Best dropout: 0.1
 [Final Transformer] epoch 48/100 | loss: 0.039659 | val_loss: 0.020754 | best val_loss: 0.020047 (epoch 43) | epoch time: 4.0s | total: 3m 13s
 [Final Transformer] training finished after 3m 13s (best epoch: 43)
 Saved transformer model and training time to SavedModels
+=== Bidirectional LSTM grid search: 6 combinations to evaluate ===
+
+--- Bidirectional LSTM grid search: combination 1/6 (unit_1=16, lr=0.01) ---
+[Bidirectional LSTM grid search 1/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 1/6] epoch 1/100 | loss: 0.107571 | val_loss: 0.042874 | best val_loss: 0.042874 (epoch 1) | epoch time: 8.2s | total: 0m 08s
+[Bidirectional LSTM grid search 1/6] epoch 2/100 | loss: 0.060743 | val_loss: 0.035678 | best val_loss: 0.035678 (epoch 2) | epoch time: 8.6s | total: 0m 16s
+[Bidirectional LSTM grid search 1/6] epoch 3/100 | loss: 0.055378 | val_loss: 0.034743 | best val_loss: 0.034743 (epoch 3) | epoch time: 9.6s | total: 0m 26s
+[Bidirectional LSTM grid search 1/6] epoch 4/100 | loss: 0.052769 | val_loss: 0.035070 | best val_loss: 0.034743 (epoch 3) | epoch time: 13.3s | total: 0m 39s
+[Bidirectional LSTM grid search 1/6] epoch 5/100 | loss: 0.051017 | val_loss: 0.034758 | best val_loss: 0.034743 (epoch 3) | epoch time: 8.7s | total: 0m 48s
+[Bidirectional LSTM grid search 1/6] epoch 6/100 | loss: 0.049840 | val_loss: 0.033915 | best val_loss: 0.033915 (epoch 6) | epoch time: 8.4s | total: 0m 56s
+[Bidirectional LSTM grid search 1/6] epoch 7/100 | loss: 0.048938 | val_loss: 0.033313 | best val_loss: 0.033313 (epoch 7) | epoch time: 8.2s | total: 1m 04s
+[Bidirectional LSTM grid search 1/6] epoch 8/100 | loss: 0.048186 | val_loss: 0.032534 | best val_loss: 0.032534 (epoch 8) | epoch time: 8.2s | total: 1m 13s
+[Bidirectional LSTM grid search 1/6] epoch 9/100 | loss: 0.047541 | val_loss: 0.031182 | best val_loss: 0.031182 (epoch 9) | epoch time: 8.8s | total: 1m 21s
+[Bidirectional LSTM grid search 1/6] epoch 10/100 | loss: 0.046980 | val_loss: 0.029908 | best val_loss: 0.029908 (epoch 10) | epoch time: 9.0s | total: 1m 30s
+[Bidirectional LSTM grid search 1/6] epoch 11/100 | loss: 0.046447 | val_loss: 0.029177 | best val_loss: 0.029177 (epoch 11) | epoch time: 8.5s | total: 1m 39s
+[Bidirectional LSTM grid search 1/6] epoch 12/100 | loss: 0.045913 | val_loss: 0.029703 | best val_loss: 0.029177 (epoch 11) | epoch time: 8.5s | total: 1m 47s
+[Bidirectional LSTM grid search 1/6] epoch 13/100 | loss: 0.045467 | val_loss: 0.029460 | best val_loss: 0.029177 (epoch 11) | epoch time: 8.3s | total: 1m 56s
+[Bidirectional LSTM grid search 1/6] epoch 14/100 | loss: 0.045005 | val_loss: 0.028561 | best val_loss: 0.028561 (epoch 14) | epoch time: 8.3s | total: 2m 04s
+[Bidirectional LSTM grid search 1/6] epoch 15/100 | loss: 0.044687 | val_loss: 0.027487 | best val_loss: 0.027487 (epoch 15) | epoch time: 8.2s | total: 2m 12s
+[Bidirectional LSTM grid search 1/6] epoch 16/100 | loss: 0.044180 | val_loss: 0.027958 | best val_loss: 0.027487 (epoch 15) | epoch time: 8.3s | total: 2m 20s
+[Bidirectional LSTM grid search 1/6] epoch 17/100 | loss: 0.043401 | val_loss: 0.026004 | best val_loss: 0.026004 (epoch 17) | epoch time: 8.3s | total: 2m 29s
+[Bidirectional LSTM grid search 1/6] epoch 18/100 | loss: 0.042942 | val_loss: 0.025428 | best val_loss: 0.025428 (epoch 18) | epoch time: 8.3s | total: 2m 37s
+[Bidirectional LSTM grid search 1/6] epoch 19/100 | loss: 0.042448 | val_loss: 0.025602 | best val_loss: 0.025428 (epoch 18) | epoch time: 8.3s | total: 2m 45s
+[Bidirectional LSTM grid search 1/6] epoch 20/100 | loss: 0.041963 | val_loss: 0.025985 | best val_loss: 0.025428 (epoch 18) | epoch time: 8.3s | total: 2m 54s
+[Bidirectional LSTM grid search 1/6] epoch 21/100 | loss: 0.041440 | val_loss: 0.026501 | best val_loss: 0.025428 (epoch 18) | epoch time: 8.3s | total: 3m 02s
+[Bidirectional LSTM grid search 1/6] training finished after 3m 02s (best epoch: 18)
+--- Bidirectional LSTM grid search: combination 1/6 done in 185.4s | validation RMSE: 319.8024 | elapsed: 3m 05s | est. remaining: 15m 26s ---
+
+--- Bidirectional LSTM grid search: combination 2/6 (unit_1=16, lr=0.001) ---
+[Bidirectional LSTM grid search 2/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 2/6] epoch 1/100 | loss: 0.351384 | val_loss: 0.093697 | best val_loss: 0.093697 (epoch 1) | epoch time: 7.8s | total: 0m 07s
+[Bidirectional LSTM grid search 2/6] epoch 2/100 | loss: 0.085507 | val_loss: 0.049054 | best val_loss: 0.049054 (epoch 2) | epoch time: 8.2s | total: 0m 15s
+[Bidirectional LSTM grid search 2/6] epoch 3/100 | loss: 0.068646 | val_loss: 0.042959 | best val_loss: 0.042959 (epoch 3) | epoch time: 8.3s | total: 0m 24s
+[Bidirectional LSTM grid search 2/6] epoch 4/100 | loss: 0.064194 | val_loss: 0.039763 | best val_loss: 0.039763 (epoch 4) | epoch time: 8.3s | total: 0m 32s
+[Bidirectional LSTM grid search 2/6] epoch 5/100 | loss: 0.060961 | val_loss: 0.037132 | best val_loss: 0.037132 (epoch 5) | epoch time: 8.4s | total: 0m 41s
+[Bidirectional LSTM grid search 2/6] epoch 6/100 | loss: 0.058373 | val_loss: 0.035121 | best val_loss: 0.035121 (epoch 6) | epoch time: 8.4s | total: 0m 49s
+[Bidirectional LSTM grid search 2/6] epoch 7/100 | loss: 0.056520 | val_loss: 0.033758 | best val_loss: 0.033758 (epoch 7) | epoch time: 8.3s | total: 0m 57s
+[Bidirectional LSTM grid search 2/6] epoch 8/100 | loss: 0.055279 | val_loss: 0.032780 | best val_loss: 0.032780 (epoch 8) | epoch time: 8.3s | total: 1m 06s
+[Bidirectional LSTM grid search 2/6] epoch 9/100 | loss: 0.054377 | val_loss: 0.031897 | best val_loss: 0.031897 (epoch 9) | epoch time: 8.4s | total: 1m 14s
+[Bidirectional LSTM grid search 2/6] epoch 10/100 | loss: 0.053629 | val_loss: 0.031059 | best val_loss: 0.031059 (epoch 10) | epoch time: 8.3s | total: 1m 22s
+[Bidirectional LSTM grid search 2/6] epoch 11/100 | loss: 0.052951 | val_loss: 0.030284 | best val_loss: 0.030284 (epoch 11) | epoch time: 8.2s | total: 1m 30s
+[Bidirectional LSTM grid search 2/6] epoch 12/100 | loss: 0.052307 | val_loss: 0.029555 | best val_loss: 0.029555 (epoch 12) | epoch time: 8.3s | total: 1m 39s
+[Bidirectional LSTM grid search 2/6] epoch 13/100 | loss: 0.051682 | val_loss: 0.028871 | best val_loss: 0.028871 (epoch 13) | epoch time: 8.4s | total: 1m 47s
+[Bidirectional LSTM grid search 2/6] epoch 14/100 | loss: 0.051076 | val_loss: 0.028232 | best val_loss: 0.028232 (epoch 14) | epoch time: 8.3s | total: 1m 55s
+[Bidirectional LSTM grid search 2/6] epoch 15/100 | loss: 0.050502 | val_loss: 0.027645 | best val_loss: 0.027645 (epoch 15) | epoch time: 8.3s | total: 2m 04s
+[Bidirectional LSTM grid search 2/6] epoch 16/100 | loss: 0.049973 | val_loss: 0.027113 | best val_loss: 0.027113 (epoch 16) | epoch time: 8.3s | total: 2m 12s
+[Bidirectional LSTM grid search 2/6] epoch 17/100 | loss: 0.049499 | val_loss: 0.026636 | best val_loss: 0.026636 (epoch 17) | epoch time: 8.3s | total: 2m 20s
+[Bidirectional LSTM grid search 2/6] epoch 18/100 | loss: 0.049080 | val_loss: 0.026212 | best val_loss: 0.026212 (epoch 18) | epoch time: 8.3s | total: 2m 29s
+[Bidirectional LSTM grid search 2/6] epoch 19/100 | loss: 0.048714 | val_loss: 0.025835 | best val_loss: 0.025835 (epoch 19) | epoch time: 8.4s | total: 2m 37s
+[Bidirectional LSTM grid search 2/6] epoch 20/100 | loss: 0.048393 | val_loss: 0.025501 | best val_loss: 0.025501 (epoch 20) | epoch time: 8.3s | total: 2m 45s
+[Bidirectional LSTM grid search 2/6] epoch 21/100 | loss: 0.048110 | val_loss: 0.025204 | best val_loss: 0.025204 (epoch 21) | epoch time: 8.3s | total: 2m 54s
+[Bidirectional LSTM grid search 2/6] epoch 22/100 | loss: 0.047858 | val_loss: 0.024942 | best val_loss: 0.024942 (epoch 22) | epoch time: 8.3s | total: 3m 02s
+[Bidirectional LSTM grid search 2/6] epoch 23/100 | loss: 0.047632 | val_loss: 0.024711 | best val_loss: 0.024711 (epoch 23) | epoch time: 8.4s | total: 3m 10s
+[Bidirectional LSTM grid search 2/6] epoch 24/100 | loss: 0.047424 | val_loss: 0.024506 | best val_loss: 0.024506 (epoch 24) | epoch time: 8.3s | total: 3m 19s
+[Bidirectional LSTM grid search 2/6] epoch 25/100 | loss: 0.047231 | val_loss: 0.024325 | best val_loss: 0.024325 (epoch 25) | epoch time: 8.3s | total: 3m 27s
+[Bidirectional LSTM grid search 2/6] epoch 26/100 | loss: 0.047049 | val_loss: 0.024166 | best val_loss: 0.024166 (epoch 26) | epoch time: 8.3s | total: 3m 35s
+[Bidirectional LSTM grid search 2/6] epoch 27/100 | loss: 0.046875 | val_loss: 0.024025 | best val_loss: 0.024025 (epoch 27) | epoch time: 8.3s | total: 3m 44s
+[Bidirectional LSTM grid search 2/6] epoch 28/100 | loss: 0.046707 | val_loss: 0.023901 | best val_loss: 0.023901 (epoch 28) | epoch time: 8.3s | total: 3m 52s
+[Bidirectional LSTM grid search 2/6] epoch 29/100 | loss: 0.046543 | val_loss: 0.023790 | best val_loss: 0.023790 (epoch 29) | epoch time: 8.3s | total: 4m 00s
+[Bidirectional LSTM grid search 2/6] epoch 30/100 | loss: 0.046382 | val_loss: 0.023691 | best val_loss: 0.023691 (epoch 30) | epoch time: 8.3s | total: 4m 08s
+[Bidirectional LSTM grid search 2/6] epoch 31/100 | loss: 0.046223 | val_loss: 0.023600 | best val_loss: 0.023600 (epoch 31) | epoch time: 8.3s | total: 4m 17s
+[Bidirectional LSTM grid search 2/6] epoch 32/100 | loss: 0.046065 | val_loss: 0.023515 | best val_loss: 0.023515 (epoch 32) | epoch time: 8.3s | total: 4m 25s
+[Bidirectional LSTM grid search 2/6] epoch 33/100 | loss: 0.045909 | val_loss: 0.023434 | best val_loss: 0.023434 (epoch 33) | epoch time: 8.3s | total: 4m 33s
+[Bidirectional LSTM grid search 2/6] epoch 34/100 | loss: 0.045754 | val_loss: 0.023355 | best val_loss: 0.023355 (epoch 34) | epoch time: 8.3s | total: 4m 42s
+[Bidirectional LSTM grid search 2/6] epoch 35/100 | loss: 0.045600 | val_loss: 0.023278 | best val_loss: 0.023278 (epoch 35) | epoch time: 8.3s | total: 4m 50s
+[Bidirectional LSTM grid search 2/6] epoch 36/100 | loss: 0.045447 | val_loss: 0.023202 | best val_loss: 0.023202 (epoch 36) | epoch time: 8.3s | total: 4m 58s
+[Bidirectional LSTM grid search 2/6] epoch 37/100 | loss: 0.045297 | val_loss: 0.023129 | best val_loss: 0.023129 (epoch 37) | epoch time: 8.3s | total: 5m 06s
+[Bidirectional LSTM grid search 2/6] epoch 38/100 | loss: 0.045149 | val_loss: 0.023060 | best val_loss: 0.023060 (epoch 38) | epoch time: 8.3s | total: 5m 15s
+[Bidirectional LSTM grid search 2/6] epoch 39/100 | loss: 0.045003 | val_loss: 0.022995 | best val_loss: 0.022995 (epoch 39) | epoch time: 8.3s | total: 5m 23s
+[Bidirectional LSTM grid search 2/6] epoch 40/100 | loss: 0.044860 | val_loss: 0.022934 | best val_loss: 0.022934 (epoch 40) | epoch time: 8.3s | total: 5m 31s
+[Bidirectional LSTM grid search 2/6] epoch 41/100 | loss: 0.044719 | val_loss: 0.022879 | best val_loss: 0.022879 (epoch 41) | epoch time: 8.3s | total: 5m 40s
+[Bidirectional LSTM grid search 2/6] epoch 42/100 | loss: 0.044579 | val_loss: 0.022831 | best val_loss: 0.022831 (epoch 42) | epoch time: 8.3s | total: 5m 48s
+[Bidirectional LSTM grid search 2/6] epoch 43/100 | loss: 0.044441 | val_loss: 0.022790 | best val_loss: 0.022790 (epoch 43) | epoch time: 8.3s | total: 5m 56s
+[Bidirectional LSTM grid search 2/6] epoch 44/100 | loss: 0.044306 | val_loss: 0.022759 | best val_loss: 0.022759 (epoch 44) | epoch time: 8.4s | total: 6m 05s
+[Bidirectional LSTM grid search 2/6] epoch 45/100 | loss: 0.044173 | val_loss: 0.022740 | best val_loss: 0.022740 (epoch 45) | epoch time: 8.8s | total: 6m 13s
+[Bidirectional LSTM grid search 2/6] epoch 46/100 | loss: 0.044043 | val_loss: 0.022733 | best val_loss: 0.022733 (epoch 46) | epoch time: 9.3s | total: 6m 23s
+[Bidirectional LSTM grid search 2/6] epoch 47/100 | loss: 0.043917 | val_loss: 0.022740 | best val_loss: 0.022733 (epoch 46) | epoch time: 14.2s | total: 6m 37s
+[Bidirectional LSTM grid search 2/6] epoch 48/100 | loss: 0.043796 | val_loss: 0.022761 | best val_loss: 0.022733 (epoch 46) | epoch time: 9.3s | total: 6m 46s
+[Bidirectional LSTM grid search 2/6] epoch 49/100 | loss: 0.043680 | val_loss: 0.022795 | best val_loss: 0.022733 (epoch 46) | epoch time: 10.6s | total: 6m 57s
+[Bidirectional LSTM grid search 2/6] training finished after 6m 57s (best epoch: 46)
+--- Bidirectional LSTM grid search: combination 2/6 done in 420.8s | validation RMSE: 302.3784 | elapsed: 10m 06s | est. remaining: 20m 12s ---
+
+--- Bidirectional LSTM grid search: combination 3/6 (unit_1=32, lr=0.01) ---
+[Bidirectional LSTM grid search 3/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 3/6] epoch 1/100 | loss: 0.094530 | val_loss: 0.038563 | best val_loss: 0.038563 (epoch 1) | epoch time: 16.4s | total: 0m 16s
+[Bidirectional LSTM grid search 3/6] epoch 2/100 | loss: 0.059284 | val_loss: 0.030147 | best val_loss: 0.030147 (epoch 2) | epoch time: 14.0s | total: 0m 30s
+[Bidirectional LSTM grid search 3/6] epoch 3/100 | loss: 0.052866 | val_loss: 0.031513 | best val_loss: 0.030147 (epoch 2) | epoch time: 15.0s | total: 0m 45s
+[Bidirectional LSTM grid search 3/6] epoch 4/100 | loss: 0.049851 | val_loss: 0.028604 | best val_loss: 0.028604 (epoch 4) | epoch time: 14.4s | total: 0m 59s
+[Bidirectional LSTM grid search 3/6] epoch 5/100 | loss: 0.048213 | val_loss: 0.027860 | best val_loss: 0.027860 (epoch 5) | epoch time: 13.5s | total: 1m 13s
+[Bidirectional LSTM grid search 3/6] epoch 6/100 | loss: 0.047213 | val_loss: 0.027543 | best val_loss: 0.027543 (epoch 6) | epoch time: 13.2s | total: 1m 26s
+[Bidirectional LSTM grid search 3/6] epoch 7/100 | loss: 0.046345 | val_loss: 0.027870 | best val_loss: 0.027543 (epoch 6) | epoch time: 13.2s | total: 1m 39s
+[Bidirectional LSTM grid search 3/6] epoch 8/100 | loss: 0.045588 | val_loss: 0.028585 | best val_loss: 0.027543 (epoch 6) | epoch time: 13.6s | total: 1m 53s
+[Bidirectional LSTM grid search 3/6] epoch 9/100 | loss: 0.045200 | val_loss: 0.026484 | best val_loss: 0.026484 (epoch 9) | epoch time: 13.3s | total: 2m 06s
+[Bidirectional LSTM grid search 3/6] epoch 10/100 | loss: 0.044740 | val_loss: 0.025763 | best val_loss: 0.025763 (epoch 10) | epoch time: 13.4s | total: 2m 19s
+[Bidirectional LSTM grid search 3/6] epoch 11/100 | loss: 0.043579 | val_loss: 0.026836 | best val_loss: 0.025763 (epoch 10) | epoch time: 13.4s | total: 2m 33s
+[Bidirectional LSTM grid search 3/6] epoch 12/100 | loss: 0.043102 | val_loss: 0.024697 | best val_loss: 0.024697 (epoch 12) | epoch time: 13.5s | total: 2m 46s
+[Bidirectional LSTM grid search 3/6] epoch 13/100 | loss: 0.042537 | val_loss: 0.026501 | best val_loss: 0.024697 (epoch 12) | epoch time: 13.8s | total: 3m 00s
+[Bidirectional LSTM grid search 3/6] epoch 14/100 | loss: 0.042830 | val_loss: 0.026136 | best val_loss: 0.024697 (epoch 12) | epoch time: 13.7s | total: 3m 14s
+[Bidirectional LSTM grid search 3/6] epoch 15/100 | loss: 0.042249 | val_loss: 0.025349 | best val_loss: 0.024697 (epoch 12) | epoch time: 14.4s | total: 3m 28s
+[Bidirectional LSTM grid search 3/6] training finished after 3m 28s (best epoch: 12)
+--- Bidirectional LSTM grid search: combination 3/6 done in 211.9s | validation RMSE: 315.1738 | elapsed: 13m 38s | est. remaining: 13m 38s ---
+
+--- Bidirectional LSTM grid search: combination 4/6 (unit_1=32, lr=0.001) ---
+[Bidirectional LSTM grid search 4/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 4/6] epoch 1/100 | loss: 0.229355 | val_loss: 0.059534 | best val_loss: 0.059534 (epoch 1) | epoch time: 12.7s | total: 0m 12s
+[Bidirectional LSTM grid search 4/6] epoch 2/100 | loss: 0.073050 | val_loss: 0.044138 | best val_loss: 0.044138 (epoch 2) | epoch time: 15.6s | total: 0m 28s
+[Bidirectional LSTM grid search 4/6] epoch 3/100 | loss: 0.064685 | val_loss: 0.039774 | best val_loss: 0.039774 (epoch 3) | epoch time: 14.2s | total: 0m 42s
+[Bidirectional LSTM grid search 4/6] epoch 4/100 | loss: 0.060506 | val_loss: 0.037334 | best val_loss: 0.037334 (epoch 4) | epoch time: 14.0s | total: 0m 56s
+[Bidirectional LSTM grid search 4/6] epoch 5/100 | loss: 0.057645 | val_loss: 0.035756 | best val_loss: 0.035756 (epoch 5) | epoch time: 14.2s | total: 1m 10s
+[Bidirectional LSTM grid search 4/6] epoch 6/100 | loss: 0.055516 | val_loss: 0.034330 | best val_loss: 0.034330 (epoch 6) | epoch time: 13.7s | total: 1m 24s
+[Bidirectional LSTM grid search 4/6] epoch 7/100 | loss: 0.053895 | val_loss: 0.032957 | best val_loss: 0.032957 (epoch 7) | epoch time: 14.1s | total: 1m 38s
+[Bidirectional LSTM grid search 4/6] epoch 8/100 | loss: 0.052519 | val_loss: 0.031540 | best val_loss: 0.031540 (epoch 8) | epoch time: 13.8s | total: 1m 52s
+[Bidirectional LSTM grid search 4/6] epoch 9/100 | loss: 0.051258 | val_loss: 0.030147 | best val_loss: 0.030147 (epoch 9) | epoch time: 16.1s | total: 2m 08s
+[Bidirectional LSTM grid search 4/6] epoch 10/100 | loss: 0.050108 | val_loss: 0.028800 | best val_loss: 0.028800 (epoch 10) | epoch time: 15.5s | total: 2m 23s
+[Bidirectional LSTM grid search 4/6] epoch 11/100 | loss: 0.049099 | val_loss: 0.027477 | best val_loss: 0.027477 (epoch 11) | epoch time: 15.0s | total: 2m 38s
+[Bidirectional LSTM grid search 4/6] epoch 12/100 | loss: 0.048278 | val_loss: 0.026357 | best val_loss: 0.026357 (epoch 12) | epoch time: 14.8s | total: 2m 53s
+[Bidirectional LSTM grid search 4/6] epoch 13/100 | loss: 0.047655 | val_loss: 0.025535 | best val_loss: 0.025535 (epoch 13) | epoch time: 15.7s | total: 3m 09s
+[Bidirectional LSTM grid search 4/6] epoch 14/100 | loss: 0.047182 | val_loss: 0.024927 | best val_loss: 0.024927 (epoch 14) | epoch time: 14.8s | total: 3m 24s
+[Bidirectional LSTM grid search 4/6] epoch 15/100 | loss: 0.046801 | val_loss: 0.024448 | best val_loss: 0.024448 (epoch 15) | epoch time: 14.9s | total: 3m 39s
+[Bidirectional LSTM grid search 4/6] epoch 16/100 | loss: 0.046470 | val_loss: 0.024065 | best val_loss: 0.024065 (epoch 16) | epoch time: 15.7s | total: 3m 54s
+[Bidirectional LSTM grid search 4/6] epoch 17/100 | loss: 0.046167 | val_loss: 0.023758 | best val_loss: 0.023758 (epoch 17) | epoch time: 15.1s | total: 4m 10s
+[Bidirectional LSTM grid search 4/6] epoch 18/100 | loss: 0.045879 | val_loss: 0.023507 | best val_loss: 0.023507 (epoch 18) | epoch time: 14.3s | total: 4m 24s
+[Bidirectional LSTM grid search 4/6] epoch 19/100 | loss: 0.045602 | val_loss: 0.023292 | best val_loss: 0.023292 (epoch 19) | epoch time: 14.3s | total: 4m 38s
+[Bidirectional LSTM grid search 4/6] epoch 20/100 | loss: 0.045332 | val_loss: 0.023098 | best val_loss: 0.023098 (epoch 20) | epoch time: 14.0s | total: 4m 52s
+[Bidirectional LSTM grid search 4/6] epoch 21/100 | loss: 0.045064 | val_loss: 0.022913 | best val_loss: 0.022913 (epoch 21) | epoch time: 13.9s | total: 5m 06s
+[Bidirectional LSTM grid search 4/6] epoch 22/100 | loss: 0.044790 | val_loss: 0.022735 | best val_loss: 0.022735 (epoch 22) | epoch time: 14.5s | total: 5m 21s
+[Bidirectional LSTM grid search 4/6] epoch 23/100 | loss: 0.044501 | val_loss: 0.022565 | best val_loss: 0.022565 (epoch 23) | epoch time: 13.8s | total: 5m 34s
+[Bidirectional LSTM grid search 4/6] epoch 24/100 | loss: 0.044193 | val_loss: 0.022408 | best val_loss: 0.022408 (epoch 24) | epoch time: 14.4s | total: 5m 49s
+[Bidirectional LSTM grid search 4/6] epoch 25/100 | loss: 0.043877 | val_loss: 0.022256 | best val_loss: 0.022256 (epoch 25) | epoch time: 13.8s | total: 6m 03s
+[Bidirectional LSTM grid search 4/6] epoch 26/100 | loss: 0.043571 | val_loss: 0.022094 | best val_loss: 0.022094 (epoch 26) | epoch time: 13.9s | total: 6m 17s
+[Bidirectional LSTM grid search 4/6] epoch 27/100 | loss: 0.043286 | val_loss: 0.021922 | best val_loss: 0.021922 (epoch 27) | epoch time: 14.5s | total: 6m 31s
+[Bidirectional LSTM grid search 4/6] epoch 28/100 | loss: 0.043026 | val_loss: 0.021769 | best val_loss: 0.021769 (epoch 28) | epoch time: 14.0s | total: 6m 45s
+[Bidirectional LSTM grid search 4/6] epoch 29/100 | loss: 0.042785 | val_loss: 0.021663 | best val_loss: 0.021663 (epoch 29) | epoch time: 14.1s | total: 6m 59s
+[Bidirectional LSTM grid search 4/6] epoch 30/100 | loss: 0.042549 | val_loss: 0.021588 | best val_loss: 0.021588 (epoch 30) | epoch time: 13.8s | total: 7m 13s
+[Bidirectional LSTM grid search 4/6] epoch 31/100 | loss: 0.042302 | val_loss: 0.021508 | best val_loss: 0.021508 (epoch 31) | epoch time: 14.0s | total: 7m 27s
+[Bidirectional LSTM grid search 4/6] epoch 32/100 | loss: 0.042052 | val_loss: 0.021414 | best val_loss: 0.021414 (epoch 32) | epoch time: 13.7s | total: 7m 41s
+[Bidirectional LSTM grid search 4/6] epoch 33/100 | loss: 0.041822 | val_loss: 0.021330 | best val_loss: 0.021330 (epoch 33) | epoch time: 14.3s | total: 7m 55s
+[Bidirectional LSTM grid search 4/6] epoch 34/100 | loss: 0.041625 | val_loss: 0.021311 | best val_loss: 0.021311 (epoch 34) | epoch time: 13.6s | total: 8m 09s
+[Bidirectional LSTM grid search 4/6] epoch 35/100 | loss: 0.041454 | val_loss: 0.021386 | best val_loss: 0.021311 (epoch 34) | epoch time: 14.2s | total: 8m 23s
+[Bidirectional LSTM grid search 4/6] epoch 36/100 | loss: 0.041304 | val_loss: 0.021545 | best val_loss: 0.021311 (epoch 34) | epoch time: 14.1s | total: 8m 37s
+[Bidirectional LSTM grid search 4/6] epoch 37/100 | loss: 0.041171 | val_loss: 0.021768 | best val_loss: 0.021311 (epoch 34) | epoch time: 13.9s | total: 8m 51s
+[Bidirectional LSTM grid search 4/6] training finished after 8m 51s (best epoch: 34)
+--- Bidirectional LSTM grid search: combination 4/6 done in 534.5s | validation RMSE: 292.7722 | elapsed: 22m 32s | est. remaining: 11m 16s ---
+
+--- Bidirectional LSTM grid search: combination 5/6 (unit_1=64, lr=0.01) ---
+[Bidirectional LSTM grid search 5/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 5/6] epoch 1/100 | loss: 0.084383 | val_loss: 0.037682 | best val_loss: 0.037682 (epoch 1) | epoch time: 27.8s | total: 0m 27s
+[Bidirectional LSTM grid search 5/6] epoch 2/100 | loss: 0.057093 | val_loss: 0.031107 | best val_loss: 0.031107 (epoch 2) | epoch time: 31.5s | total: 0m 59s
+[Bidirectional LSTM grid search 5/6] epoch 3/100 | loss: 0.052187 | val_loss: 0.030719 | best val_loss: 0.030719 (epoch 3) | epoch time: 31.1s | total: 1m 30s
+[Bidirectional LSTM grid search 5/6] epoch 4/100 | loss: 0.049292 | val_loss: 0.029606 | best val_loss: 0.029606 (epoch 4) | epoch time: 30.9s | total: 2m 01s
+[Bidirectional LSTM grid search 5/6] epoch 5/100 | loss: 0.047091 | val_loss: 0.028840 | best val_loss: 0.028840 (epoch 5) | epoch time: 31.1s | total: 2m 32s
+[Bidirectional LSTM grid search 5/6] epoch 6/100 | loss: 0.045591 | val_loss: 0.027920 | best val_loss: 0.027920 (epoch 6) | epoch time: 31.4s | total: 3m 03s
+[Bidirectional LSTM grid search 5/6] epoch 7/100 | loss: 0.044330 | val_loss: 0.025120 | best val_loss: 0.025120 (epoch 7) | epoch time: 31.4s | total: 3m 35s
+[Bidirectional LSTM grid search 5/6] epoch 8/100 | loss: 0.043195 | val_loss: 0.025697 | best val_loss: 0.025120 (epoch 7) | epoch time: 32.0s | total: 4m 07s
+[Bidirectional LSTM grid search 5/6] epoch 9/100 | loss: 0.042684 | val_loss: 0.024688 | best val_loss: 0.024688 (epoch 9) | epoch time: 31.2s | total: 4m 38s
+[Bidirectional LSTM grid search 5/6] epoch 10/100 | loss: 0.042348 | val_loss: 0.027239 | best val_loss: 0.024688 (epoch 9) | epoch time: 31.6s | total: 5m 10s
+[Bidirectional LSTM grid search 5/6] epoch 11/100 | loss: 0.041793 | val_loss: 0.029379 | best val_loss: 0.024688 (epoch 9) | epoch time: 30.7s | total: 5m 40s
+[Bidirectional LSTM grid search 5/6] epoch 12/100 | loss: 0.041151 | val_loss: 0.029976 | best val_loss: 0.024688 (epoch 9) | epoch time: 30.2s | total: 6m 10s
+[Bidirectional LSTM grid search 5/6] training finished after 6m 10s (best epoch: 9)
+--- Bidirectional LSTM grid search: combination 5/6 done in 375.2s | validation RMSE: 315.1118 | elapsed: 28m 47s | est. remaining: 5m 45s ---
+
+--- Bidirectional LSTM grid search: combination 6/6 (unit_1=64, lr=0.001) ---
+[Bidirectional LSTM grid search 6/6] training started (max 100 epochs)
+[Bidirectional LSTM grid search 6/6] epoch 1/100 | loss: 0.186151 | val_loss: 0.051873 | best val_loss: 0.051873 (epoch 1) | epoch time: 25.8s | total: 0m 25s
+[Bidirectional LSTM grid search 6/6] epoch 2/100 | loss: 0.067442 | val_loss: 0.043954 | best val_loss: 0.043954 (epoch 2) | epoch time: 29.5s | total: 0m 55s
+[Bidirectional LSTM grid search 6/6] epoch 3/100 | loss: 0.060665 | val_loss: 0.039871 | best val_loss: 0.039871 (epoch 3) | epoch time: 30.2s | total: 1m 25s
+[Bidirectional LSTM grid search 6/6] epoch 4/100 | loss: 0.056526 | val_loss: 0.036615 | best val_loss: 0.036615 (epoch 4) | epoch time: 29.9s | total: 1m 55s
+[Bidirectional LSTM grid search 6/6] epoch 5/100 | loss: 0.053488 | val_loss: 0.032513 | best val_loss: 0.032513 (epoch 5) | epoch time: 31.3s | total: 2m 26s
+[Bidirectional LSTM grid search 6/6] epoch 6/100 | loss: 0.051064 | val_loss: 0.030236 | best val_loss: 0.030236 (epoch 6) | epoch time: 29.9s | total: 2m 56s
+[Bidirectional LSTM grid search 6/6] epoch 7/100 | loss: 0.049440 | val_loss: 0.029682 | best val_loss: 0.029682 (epoch 7) | epoch time: 30.7s | total: 3m 27s
+[Bidirectional LSTM grid search 6/6] epoch 8/100 | loss: 0.048367 | val_loss: 0.030211 | best val_loss: 0.029682 (epoch 7) | epoch time: 30.2s | total: 3m 57s
+[Bidirectional LSTM grid search 6/6] epoch 9/100 | loss: 0.047599 | val_loss: 0.030905 | best val_loss: 0.029682 (epoch 7) | epoch time: 30.1s | total: 4m 27s
+[Bidirectional LSTM grid search 6/6] epoch 10/100 | loss: 0.046972 | val_loss: 0.031115 | best val_loss: 0.029682 (epoch 7) | epoch time: 30.1s | total: 4m 57s
+[Bidirectional LSTM grid search 6/6] training finished after 4m 57s (best epoch: 7)
+--- Bidirectional LSTM grid search: combination 6/6 done in 301.9s | validation RMSE: 345.5161 | elapsed: 33m 49s | est. remaining: 0m 00s ---
+Best number of neurons in Layer 1: 32
+Best learning rate: 0.001
+[Final Bidirectional LSTM] training started (max 100 epochs)
+[Final Bidirectional LSTM] epoch 1/100 | loss: 0.229355 | val_loss: 0.059534 | best val_loss: 0.059534 (epoch 1) | epoch time: 12.2s | total: 0m 12s
+[Final Bidirectional LSTM] epoch 2/100 | loss: 0.073050 | val_loss: 0.044138 | best val_loss: 0.044138 (epoch 2) | epoch time: 13.9s | total: 0m 26s
+[Final Bidirectional LSTM] epoch 3/100 | loss: 0.064685 | val_loss: 0.039774 | best val_loss: 0.039774 (epoch 3) | epoch time: 13.4s | total: 0m 39s
+[Final Bidirectional LSTM] epoch 4/100 | loss: 0.060506 | val_loss: 0.037334 | best val_loss: 0.037334 (epoch 4) | epoch time: 13.2s | total: 0m 52s
+[Final Bidirectional LSTM] epoch 5/100 | loss: 0.057645 | val_loss: 0.035756 | best val_loss: 0.035756 (epoch 5) | epoch time: 13.4s | total: 1m 06s
+[Final Bidirectional LSTM] epoch 6/100 | loss: 0.055516 | val_loss: 0.034330 | best val_loss: 0.034330 (epoch 6) | epoch time: 13.4s | total: 1m 19s
+[Final Bidirectional LSTM] epoch 7/100 | loss: 0.053895 | val_loss: 0.032957 | best val_loss: 0.032957 (epoch 7) | epoch time: 13.2s | total: 1m 32s
+[Final Bidirectional LSTM] epoch 8/100 | loss: 0.052519 | val_loss: 0.031540 | best val_loss: 0.031540 (epoch 8) | epoch time: 13.3s | total: 1m 45s
+[Final Bidirectional LSTM] epoch 9/100 | loss: 0.051258 | val_loss: 0.030147 | best val_loss: 0.030147 (epoch 9) | epoch time: 13.2s | total: 1m 59s
+[Final Bidirectional LSTM] epoch 10/100 | loss: 0.050108 | val_loss: 0.028800 | best val_loss: 0.028800 (epoch 10) | epoch time: 13.3s | total: 2m 12s
+[Final Bidirectional LSTM] epoch 11/100 | loss: 0.049099 | val_loss: 0.027477 | best val_loss: 0.027477 (epoch 11) | epoch time: 13.2s | total: 2m 25s
+[Final Bidirectional LSTM] epoch 12/100 | loss: 0.048278 | val_loss: 0.026357 | best val_loss: 0.026357 (epoch 12) | epoch time: 13.7s | total: 2m 39s
+[Final Bidirectional LSTM] epoch 13/100 | loss: 0.047655 | val_loss: 0.025535 | best val_loss: 0.025535 (epoch 13) | epoch time: 13.2s | total: 2m 52s
+[Final Bidirectional LSTM] epoch 14/100 | loss: 0.047182 | val_loss: 0.024927 | best val_loss: 0.024927 (epoch 14) | epoch time: 13.3s | total: 3m 05s
+[Final Bidirectional LSTM] epoch 15/100 | loss: 0.046801 | val_loss: 0.024448 | best val_loss: 0.024448 (epoch 15) | epoch time: 13.5s | total: 3m 19s
+[Final Bidirectional LSTM] epoch 16/100 | loss: 0.046470 | val_loss: 0.024065 | best val_loss: 0.024065 (epoch 16) | epoch time: 13.8s | total: 3m 33s
+[Final Bidirectional LSTM] epoch 17/100 | loss: 0.046167 | val_loss: 0.023758 | best val_loss: 0.023758 (epoch 17) | epoch time: 18.9s | total: 3m 51s
+[Final Bidirectional LSTM] epoch 18/100 | loss: 0.045879 | val_loss: 0.023507 | best val_loss: 0.023507 (epoch 18) | epoch time: 16.4s | total: 4m 08s
+[Final Bidirectional LSTM] epoch 19/100 | loss: 0.045602 | val_loss: 0.023292 | best val_loss: 0.023292 (epoch 19) | epoch time: 14.7s | total: 4m 23s
+[Final Bidirectional LSTM] epoch 20/100 | loss: 0.045332 | val_loss: 0.023098 | best val_loss: 0.023098 (epoch 20) | epoch time: 15.3s | total: 4m 38s
+[Final Bidirectional LSTM] epoch 21/100 | loss: 0.045064 | val_loss: 0.022913 | best val_loss: 0.022913 (epoch 21) | epoch time: 14.1s | total: 4m 52s
+[Final Bidirectional LSTM] epoch 22/100 | loss: 0.044790 | val_loss: 0.022735 | best val_loss: 0.022735 (epoch 22) | epoch time: 13.3s | total: 5m 05s
+[Final Bidirectional LSTM] epoch 23/100 | loss: 0.044501 | val_loss: 0.022565 | best val_loss: 0.022565 (epoch 23) | epoch time: 15.5s | total: 5m 21s
+[Final Bidirectional LSTM] epoch 24/100 | loss: 0.044193 | val_loss: 0.022408 | best val_loss: 0.022408 (epoch 24) | epoch time: 16.3s | total: 5m 37s
+[Final Bidirectional LSTM] epoch 25/100 | loss: 0.043877 | val_loss: 0.022256 | best val_loss: 0.022256 (epoch 25) | epoch time: 14.6s | total: 5m 52s
+[Final Bidirectional LSTM] epoch 26/100 | loss: 0.043571 | val_loss: 0.022094 | best val_loss: 0.022094 (epoch 26) | epoch time: 13.8s | total: 6m 06s
+[Final Bidirectional LSTM] epoch 27/100 | loss: 0.043286 | val_loss: 0.021922 | best val_loss: 0.021922 (epoch 27) | epoch time: 13.8s | total: 6m 19s
+[Final Bidirectional LSTM] epoch 28/100 | loss: 0.043026 | val_loss: 0.021769 | best val_loss: 0.021769 (epoch 28) | epoch time: 13.8s | total: 6m 33s
+[Final Bidirectional LSTM] epoch 29/100 | loss: 0.042785 | val_loss: 0.021663 | best val_loss: 0.021663 (epoch 29) | epoch time: 13.8s | total: 6m 47s
+[Final Bidirectional LSTM] epoch 30/100 | loss: 0.042549 | val_loss: 0.021588 | best val_loss: 0.021588 (epoch 30) | epoch time: 14.1s | total: 7m 01s
+[Final Bidirectional LSTM] epoch 31/100 | loss: 0.042302 | val_loss: 0.021508 | best val_loss: 0.021508 (epoch 31) | epoch time: 15.0s | total: 7m 16s
+[Final Bidirectional LSTM] epoch 32/100 | loss: 0.042052 | val_loss: 0.021414 | best val_loss: 0.021414 (epoch 32) | epoch time: 14.6s | total: 7m 31s
+[Final Bidirectional LSTM] epoch 33/100 | loss: 0.041822 | val_loss: 0.021330 | best val_loss: 0.021330 (epoch 33) | epoch time: 14.5s | total: 7m 45s
+[Final Bidirectional LSTM] epoch 34/100 | loss: 0.041625 | val_loss: 0.021311 | best val_loss: 0.021311 (epoch 34) | epoch time: 14.4s | total: 8m 00s
+[Final Bidirectional LSTM] epoch 35/100 | loss: 0.041454 | val_loss: 0.021386 | best val_loss: 0.021311 (epoch 34) | epoch time: 14.9s | total: 8m 14s
+[Final Bidirectional LSTM] epoch 36/100 | loss: 0.041304 | val_loss: 0.021545 | best val_loss: 0.021311 (epoch 34) | epoch time: 14.6s | total: 8m 29s
+[Final Bidirectional LSTM] epoch 37/100 | loss: 0.041171 | val_loss: 0.021768 | best val_loss: 0.021311 (epoch 34) | epoch time: 15.6s | total: 8m 45s
+[Final Bidirectional LSTM] training finished after 8m 45s (best epoch: 34)
+Saved bidirectional_lstm model and training time to SavedModels
+=== Dropout LSTM grid search: 8 combinations to evaluate ===
+
+--- Dropout LSTM grid search: combination 1/8 (unit_1=32, dropout_rate=0.1, lr=0.01) ---
+[Dropout LSTM grid search 1/8] training started (max 100 epochs)
+[Dropout LSTM grid search 1/8] epoch 1/100 | loss: 0.149068 | val_loss: 0.052065 | best val_loss: 0.052065 (epoch 1) | epoch time: 8.8s | total: 0m 08s
+[Dropout LSTM grid search 1/8] epoch 2/100 | loss: 0.078049 | val_loss: 0.047013 | best val_loss: 0.047013 (epoch 2) | epoch time: 7.6s | total: 0m 16s
+[Dropout LSTM grid search 1/8] epoch 3/100 | loss: 0.069176 | val_loss: 0.039551 | best val_loss: 0.039551 (epoch 3) | epoch time: 7.2s | total: 0m 23s
+[Dropout LSTM grid search 1/8] epoch 4/100 | loss: 0.064947 | val_loss: 0.032784 | best val_loss: 0.032784 (epoch 4) | epoch time: 7.6s | total: 0m 31s
+[Dropout LSTM grid search 1/8] epoch 5/100 | loss: 0.063171 | val_loss: 0.040186 | best val_loss: 0.032784 (epoch 4) | epoch time: 7.5s | total: 0m 38s
+[Dropout LSTM grid search 1/8] epoch 6/100 | loss: 0.060683 | val_loss: 0.036250 | best val_loss: 0.032784 (epoch 4) | epoch time: 7.2s | total: 0m 45s
+[Dropout LSTM grid search 1/8] epoch 7/100 | loss: 0.059301 | val_loss: 0.033191 | best val_loss: 0.032784 (epoch 4) | epoch time: 7.3s | total: 0m 52s
+[Dropout LSTM grid search 1/8] training finished after 0m 52s (best epoch: 4)
+--- Dropout LSTM grid search: combination 1/8 done in 55.0s | validation RMSE: 363.1243 | elapsed: 0m 55s | est. remaining: 6m 25s ---
+
+--- Dropout LSTM grid search: combination 2/8 (unit_1=32, dropout_rate=0.1, lr=0.001) ---
+[Dropout LSTM grid search 2/8] training started (max 100 epochs)
+[Dropout LSTM grid search 2/8] epoch 1/100 | loss: 0.434027 | val_loss: 0.155735 | best val_loss: 0.155735 (epoch 1) | epoch time: 8.7s | total: 0m 08s
+[Dropout LSTM grid search 2/8] epoch 2/100 | loss: 0.148217 | val_loss: 0.095915 | best val_loss: 0.095915 (epoch 2) | epoch time: 6.9s | total: 0m 15s
+[Dropout LSTM grid search 2/8] epoch 3/100 | loss: 0.113652 | val_loss: 0.073946 | best val_loss: 0.073946 (epoch 3) | epoch time: 6.9s | total: 0m 22s
+[Dropout LSTM grid search 2/8] epoch 4/100 | loss: 0.096465 | val_loss: 0.062594 | best val_loss: 0.062594 (epoch 4) | epoch time: 6.9s | total: 0m 29s
+[Dropout LSTM grid search 2/8] epoch 5/100 | loss: 0.089338 | val_loss: 0.057659 | best val_loss: 0.057659 (epoch 5) | epoch time: 6.9s | total: 0m 36s
+[Dropout LSTM grid search 2/8] epoch 6/100 | loss: 0.083905 | val_loss: 0.052225 | best val_loss: 0.052225 (epoch 6) | epoch time: 7.0s | total: 0m 43s
+[Dropout LSTM grid search 2/8] epoch 7/100 | loss: 0.080156 | val_loss: 0.048575 | best val_loss: 0.048575 (epoch 7) | epoch time: 6.9s | total: 0m 50s
+[Dropout LSTM grid search 2/8] epoch 8/100 | loss: 0.075985 | val_loss: 0.046324 | best val_loss: 0.046324 (epoch 8) | epoch time: 7.4s | total: 0m 57s
+[Dropout LSTM grid search 2/8] epoch 9/100 | loss: 0.074189 | val_loss: 0.045494 | best val_loss: 0.045494 (epoch 9) | epoch time: 7.2s | total: 1m 04s
+[Dropout LSTM grid search 2/8] epoch 10/100 | loss: 0.071705 | val_loss: 0.043798 | best val_loss: 0.043798 (epoch 10) | epoch time: 7.6s | total: 1m 12s
+[Dropout LSTM grid search 2/8] epoch 11/100 | loss: 0.069790 | val_loss: 0.041504 | best val_loss: 0.041504 (epoch 11) | epoch time: 7.3s | total: 1m 19s
+[Dropout LSTM grid search 2/8] epoch 12/100 | loss: 0.068178 | val_loss: 0.040659 | best val_loss: 0.040659 (epoch 12) | epoch time: 7.3s | total: 1m 26s
+[Dropout LSTM grid search 2/8] epoch 13/100 | loss: 0.066446 | val_loss: 0.038584 | best val_loss: 0.038584 (epoch 13) | epoch time: 7.0s | total: 1m 33s
+[Dropout LSTM grid search 2/8] epoch 14/100 | loss: 0.064292 | val_loss: 0.037422 | best val_loss: 0.037422 (epoch 14) | epoch time: 7.1s | total: 1m 40s
+[Dropout LSTM grid search 2/8] epoch 15/100 | loss: 0.062823 | val_loss: 0.036438 | best val_loss: 0.036438 (epoch 15) | epoch time: 7.0s | total: 1m 47s
+[Dropout LSTM grid search 2/8] epoch 16/100 | loss: 0.061215 | val_loss: 0.035419 | best val_loss: 0.035419 (epoch 16) | epoch time: 7.0s | total: 1m 54s
+[Dropout LSTM grid search 2/8] epoch 17/100 | loss: 0.060293 | val_loss: 0.037194 | best val_loss: 0.035419 (epoch 16) | epoch time: 7.0s | total: 2m 01s
+[Dropout LSTM grid search 2/8] epoch 18/100 | loss: 0.058823 | val_loss: 0.032242 | best val_loss: 0.032242 (epoch 18) | epoch time: 7.0s | total: 2m 08s
+[Dropout LSTM grid search 2/8] epoch 19/100 | loss: 0.058558 | val_loss: 0.032775 | best val_loss: 0.032242 (epoch 18) | epoch time: 7.0s | total: 2m 15s
+[Dropout LSTM grid search 2/8] epoch 20/100 | loss: 0.058189 | val_loss: 0.031308 | best val_loss: 0.031308 (epoch 20) | epoch time: 7.1s | total: 2m 23s
+[Dropout LSTM grid search 2/8] epoch 21/100 | loss: 0.057387 | val_loss: 0.031340 | best val_loss: 0.031308 (epoch 20) | epoch time: 7.0s | total: 2m 29s
+[Dropout LSTM grid search 2/8] epoch 22/100 | loss: 0.057138 | val_loss: 0.031059 | best val_loss: 0.031059 (epoch 22) | epoch time: 7.1s | total: 2m 37s
+[Dropout LSTM grid search 2/8] epoch 23/100 | loss: 0.056461 | val_loss: 0.031395 | best val_loss: 0.031059 (epoch 22) | epoch time: 7.0s | total: 2m 44s
+[Dropout LSTM grid search 2/8] epoch 24/100 | loss: 0.056192 | val_loss: 0.030912 | best val_loss: 0.030912 (epoch 24) | epoch time: 6.9s | total: 2m 51s
+[Dropout LSTM grid search 2/8] epoch 25/100 | loss: 0.055729 | val_loss: 0.030263 | best val_loss: 0.030263 (epoch 25) | epoch time: 7.1s | total: 2m 58s
+[Dropout LSTM grid search 2/8] epoch 26/100 | loss: 0.056103 | val_loss: 0.030981 | best val_loss: 0.030263 (epoch 25) | epoch time: 6.9s | total: 3m 05s
+[Dropout LSTM grid search 2/8] epoch 27/100 | loss: 0.054734 | val_loss: 0.031033 | best val_loss: 0.030263 (epoch 25) | epoch time: 7.0s | total: 3m 12s
+[Dropout LSTM grid search 2/8] epoch 28/100 | loss: 0.054633 | val_loss: 0.031604 | best val_loss: 0.030263 (epoch 25) | epoch time: 6.9s | total: 3m 18s
+[Dropout LSTM grid search 2/8] training finished after 3m 18s (best epoch: 25)
+--- Dropout LSTM grid search: combination 2/8 done in 200.8s | validation RMSE: 348.8853 | elapsed: 4m 15s | est. remaining: 12m 47s ---
+
+--- Dropout LSTM grid search: combination 3/8 (unit_1=32, dropout_rate=0.2, lr=0.01) ---
+[Dropout LSTM grid search 3/8] training started (max 100 epochs)
+[Dropout LSTM grid search 3/8] epoch 1/100 | loss: 0.161489 | val_loss: 0.052663 | best val_loss: 0.052663 (epoch 1) | epoch time: 7.3s | total: 0m 07s
+[Dropout LSTM grid search 3/8] epoch 2/100 | loss: 0.083740 | val_loss: 0.044845 | best val_loss: 0.044845 (epoch 2) | epoch time: 6.7s | total: 0m 13s
+[Dropout LSTM grid search 3/8] epoch 3/100 | loss: 0.074097 | val_loss: 0.035830 | best val_loss: 0.035830 (epoch 3) | epoch time: 6.7s | total: 0m 20s
+[Dropout LSTM grid search 3/8] epoch 4/100 | loss: 0.069928 | val_loss: 0.031216 | best val_loss: 0.031216 (epoch 4) | epoch time: 6.7s | total: 0m 27s
+[Dropout LSTM grid search 3/8] epoch 5/100 | loss: 0.066640 | val_loss: 0.030431 | best val_loss: 0.030431 (epoch 5) | epoch time: 6.7s | total: 0m 34s
+[Dropout LSTM grid search 3/8] epoch 6/100 | loss: 0.065805 | val_loss: 0.034223 | best val_loss: 0.030431 (epoch 5) | epoch time: 6.7s | total: 0m 40s
+[Dropout LSTM grid search 3/8] epoch 7/100 | loss: 0.064923 | val_loss: 0.032734 | best val_loss: 0.030431 (epoch 5) | epoch time: 6.7s | total: 0m 47s
+[Dropout LSTM grid search 3/8] epoch 8/100 | loss: 0.062780 | val_loss: 0.030720 | best val_loss: 0.030431 (epoch 5) | epoch time: 6.6s | total: 0m 54s
+[Dropout LSTM grid search 3/8] training finished after 0m 54s (best epoch: 5)
+--- Dropout LSTM grid search: combination 3/8 done in 55.9s | validation RMSE: 349.8503 | elapsed: 5m 11s | est. remaining: 8m 39s ---
+
+--- Dropout LSTM grid search: combination 4/8 (unit_1=32, dropout_rate=0.2, lr=0.001) ---
+[Dropout LSTM grid search 4/8] training started (max 100 epochs)
+[Dropout LSTM grid search 4/8] epoch 1/100 | loss: 0.449945 | val_loss: 0.165599 | best val_loss: 0.165599 (epoch 1) | epoch time: 7.5s | total: 0m 07s
+[Dropout LSTM grid search 4/8] epoch 2/100 | loss: 0.166153 | val_loss: 0.102468 | best val_loss: 0.102468 (epoch 2) | epoch time: 6.9s | total: 0m 14s
+[Dropout LSTM grid search 4/8] epoch 3/100 | loss: 0.125635 | val_loss: 0.077058 | best val_loss: 0.077058 (epoch 3) | epoch time: 7.0s | total: 0m 21s
+[Dropout LSTM grid search 4/8] epoch 4/100 | loss: 0.106370 | val_loss: 0.066186 | best val_loss: 0.066186 (epoch 4) | epoch time: 7.0s | total: 0m 28s
+[Dropout LSTM grid search 4/8] epoch 5/100 | loss: 0.098288 | val_loss: 0.061511 | best val_loss: 0.061511 (epoch 5) | epoch time: 7.0s | total: 0m 35s
+[Dropout LSTM grid search 4/8] epoch 6/100 | loss: 0.092400 | val_loss: 0.055799 | best val_loss: 0.055799 (epoch 6) | epoch time: 7.1s | total: 0m 42s
+[Dropout LSTM grid search 4/8] epoch 7/100 | loss: 0.087642 | val_loss: 0.052753 | best val_loss: 0.052753 (epoch 7) | epoch time: 7.0s | total: 0m 49s
+[Dropout LSTM grid search 4/8] epoch 8/100 | loss: 0.083711 | val_loss: 0.049347 | best val_loss: 0.049347 (epoch 8) | epoch time: 7.0s | total: 0m 56s
+[Dropout LSTM grid search 4/8] epoch 9/100 | loss: 0.081974 | val_loss: 0.047818 | best val_loss: 0.047818 (epoch 9) | epoch time: 7.0s | total: 1m 03s
+[Dropout LSTM grid search 4/8] epoch 10/100 | loss: 0.079774 | val_loss: 0.045660 | best val_loss: 0.045660 (epoch 10) | epoch time: 7.1s | total: 1m 10s
+[Dropout LSTM grid search 4/8] epoch 11/100 | loss: 0.077270 | val_loss: 0.044737 | best val_loss: 0.044737 (epoch 11) | epoch time: 7.1s | total: 1m 17s
+[Dropout LSTM grid search 4/8] epoch 12/100 | loss: 0.075117 | val_loss: 0.043373 | best val_loss: 0.043373 (epoch 12) | epoch time: 6.9s | total: 1m 24s
+[Dropout LSTM grid search 4/8] epoch 13/100 | loss: 0.073925 | val_loss: 0.040438 | best val_loss: 0.040438 (epoch 13) | epoch time: 7.2s | total: 1m 31s
+[Dropout LSTM grid search 4/8] epoch 14/100 | loss: 0.071433 | val_loss: 0.039516 | best val_loss: 0.039516 (epoch 14) | epoch time: 7.1s | total: 1m 38s
+[Dropout LSTM grid search 4/8] epoch 15/100 | loss: 0.070176 | val_loss: 0.037480 | best val_loss: 0.037480 (epoch 15) | epoch time: 7.2s | total: 1m 46s
+[Dropout LSTM grid search 4/8] epoch 16/100 | loss: 0.068870 | val_loss: 0.036750 | best val_loss: 0.036750 (epoch 16) | epoch time: 7.1s | total: 1m 53s
+[Dropout LSTM grid search 4/8] epoch 17/100 | loss: 0.067908 | val_loss: 0.037307 | best val_loss: 0.036750 (epoch 16) | epoch time: 7.2s | total: 2m 00s
+[Dropout LSTM grid search 4/8] epoch 18/100 | loss: 0.066952 | val_loss: 0.034980 | best val_loss: 0.034980 (epoch 18) | epoch time: 7.1s | total: 2m 07s
+[Dropout LSTM grid search 4/8] epoch 19/100 | loss: 0.065937 | val_loss: 0.034189 | best val_loss: 0.034189 (epoch 19) | epoch time: 7.1s | total: 2m 14s
+[Dropout LSTM grid search 4/8] epoch 20/100 | loss: 0.065304 | val_loss: 0.034436 | best val_loss: 0.034189 (epoch 19) | epoch time: 7.2s | total: 2m 21s
+[Dropout LSTM grid search 4/8] epoch 21/100 | loss: 0.064825 | val_loss: 0.032918 | best val_loss: 0.032918 (epoch 21) | epoch time: 7.2s | total: 2m 28s
+[Dropout LSTM grid search 4/8] epoch 22/100 | loss: 0.063970 | val_loss: 0.032398 | best val_loss: 0.032398 (epoch 22) | epoch time: 7.1s | total: 2m 36s
+[Dropout LSTM grid search 4/8] epoch 23/100 | loss: 0.062951 | val_loss: 0.031483 | best val_loss: 0.031483 (epoch 23) | epoch time: 7.1s | total: 2m 43s
+[Dropout LSTM grid search 4/8] epoch 24/100 | loss: 0.063276 | val_loss: 0.032434 | best val_loss: 0.031483 (epoch 23) | epoch time: 7.2s | total: 2m 50s
+[Dropout LSTM grid search 4/8] epoch 25/100 | loss: 0.062608 | val_loss: 0.031904 | best val_loss: 0.031483 (epoch 23) | epoch time: 7.0s | total: 2m 57s
+[Dropout LSTM grid search 4/8] epoch 26/100 | loss: 0.062852 | val_loss: 0.031400 | best val_loss: 0.031400 (epoch 26) | epoch time: 7.2s | total: 3m 04s
+[Dropout LSTM grid search 4/8] epoch 27/100 | loss: 0.061201 | val_loss: 0.032006 | best val_loss: 0.031400 (epoch 26) | epoch time: 7.2s | total: 3m 11s
+[Dropout LSTM grid search 4/8] epoch 28/100 | loss: 0.061336 | val_loss: 0.030469 | best val_loss: 0.030469 (epoch 28) | epoch time: 7.1s | total: 3m 18s
+[Dropout LSTM grid search 4/8] epoch 29/100 | loss: 0.060953 | val_loss: 0.029920 | best val_loss: 0.029920 (epoch 29) | epoch time: 7.2s | total: 3m 25s
+[Dropout LSTM grid search 4/8] epoch 30/100 | loss: 0.060644 | val_loss: 0.031323 | best val_loss: 0.029920 (epoch 29) | epoch time: 7.0s | total: 3m 32s
+[Dropout LSTM grid search 4/8] epoch 31/100 | loss: 0.060640 | val_loss: 0.031054 | best val_loss: 0.029920 (epoch 29) | epoch time: 7.2s | total: 3m 40s
+[Dropout LSTM grid search 4/8] epoch 32/100 | loss: 0.059978 | val_loss: 0.031846 | best val_loss: 0.029920 (epoch 29) | epoch time: 7.0s | total: 3m 47s
+[Dropout LSTM grid search 4/8] training finished after 3m 47s (best epoch: 29)
+--- Dropout LSTM grid search: combination 4/8 done in 229.1s | validation RMSE: 346.9021 | elapsed: 9m 00s | est. remaining: 9m 00s ---
+
+--- Dropout LSTM grid search: combination 5/8 (unit_1=64, dropout_rate=0.1, lr=0.01) ---
+[Dropout LSTM grid search 5/8] training started (max 100 epochs)
+[Dropout LSTM grid search 5/8] epoch 1/100 | loss: 0.116692 | val_loss: 0.048644 | best val_loss: 0.048644 (epoch 1) | epoch time: 16.2s | total: 0m 16s
+[Dropout LSTM grid search 5/8] epoch 2/100 | loss: 0.068789 | val_loss: 0.041940 | best val_loss: 0.041940 (epoch 2) | epoch time: 14.7s | total: 0m 30s
+[Dropout LSTM grid search 5/8] epoch 3/100 | loss: 0.065145 | val_loss: 0.042951 | best val_loss: 0.041940 (epoch 2) | epoch time: 14.8s | total: 0m 45s
+[Dropout LSTM grid search 5/8] epoch 4/100 | loss: 0.061420 | val_loss: 0.036900 | best val_loss: 0.036900 (epoch 4) | epoch time: 14.7s | total: 1m 00s
+[Dropout LSTM grid search 5/8] epoch 5/100 | loss: 0.058588 | val_loss: 0.028200 | best val_loss: 0.028200 (epoch 5) | epoch time: 15.0s | total: 1m 15s
+[Dropout LSTM grid search 5/8] epoch 6/100 | loss: 0.056477 | val_loss: 0.029179 | best val_loss: 0.028200 (epoch 5) | epoch time: 15.6s | total: 1m 31s
+[Dropout LSTM grid search 5/8] epoch 7/100 | loss: 0.054429 | val_loss: 0.024469 | best val_loss: 0.024469 (epoch 7) | epoch time: 14.8s | total: 1m 45s
+[Dropout LSTM grid search 5/8] epoch 8/100 | loss: 0.052917 | val_loss: 0.024706 | best val_loss: 0.024469 (epoch 7) | epoch time: 14.5s | total: 2m 00s
+[Dropout LSTM grid search 5/8] epoch 9/100 | loss: 0.050632 | val_loss: 0.024464 | best val_loss: 0.024464 (epoch 9) | epoch time: 14.6s | total: 2m 14s
+[Dropout LSTM grid search 5/8] epoch 10/100 | loss: 0.049486 | val_loss: 0.023923 | best val_loss: 0.023923 (epoch 10) | epoch time: 15.0s | total: 2m 29s
+[Dropout LSTM grid search 5/8] epoch 11/100 | loss: 0.048454 | val_loss: 0.026221 | best val_loss: 0.023923 (epoch 10) | epoch time: 14.5s | total: 2m 44s
+[Dropout LSTM grid search 5/8] epoch 12/100 | loss: 0.047300 | val_loss: 0.030400 | best val_loss: 0.023923 (epoch 10) | epoch time: 14.7s | total: 2m 59s
+[Dropout LSTM grid search 5/8] epoch 13/100 | loss: 0.046987 | val_loss: 0.024522 | best val_loss: 0.023923 (epoch 10) | epoch time: 14.9s | total: 3m 14s
+[Dropout LSTM grid search 5/8] training finished after 3m 14s (best epoch: 10)
+--- Dropout LSTM grid search: combination 5/8 done in 196.8s | validation RMSE: 310.1896 | elapsed: 12m 17s | est. remaining: 7m 22s ---
+
+--- Dropout LSTM grid search: combination 6/8 (unit_1=64, dropout_rate=0.1, lr=0.001) ---
+[Dropout LSTM grid search 6/8] training started (max 100 epochs)
+[Dropout LSTM grid search 6/8] epoch 1/100 | loss: 0.245782 | val_loss: 0.092753 | best val_loss: 0.092753 (epoch 1) | epoch time: 16.3s | total: 0m 16s
+[Dropout LSTM grid search 6/8] epoch 2/100 | loss: 0.100491 | val_loss: 0.062393 | best val_loss: 0.062393 (epoch 2) | epoch time: 15.2s | total: 0m 31s
+[Dropout LSTM grid search 6/8] epoch 3/100 | loss: 0.085476 | val_loss: 0.054435 | best val_loss: 0.054435 (epoch 3) | epoch time: 15.0s | total: 0m 46s
+[Dropout LSTM grid search 6/8] epoch 4/100 | loss: 0.076852 | val_loss: 0.049805 | best val_loss: 0.049805 (epoch 4) | epoch time: 15.0s | total: 1m 01s
+[Dropout LSTM grid search 6/8] epoch 5/100 | loss: 0.070675 | val_loss: 0.045326 | best val_loss: 0.045326 (epoch 5) | epoch time: 15.2s | total: 1m 16s
+[Dropout LSTM grid search 6/8] epoch 6/100 | loss: 0.067103 | val_loss: 0.041423 | best val_loss: 0.041423 (epoch 6) | epoch time: 15.5s | total: 1m 32s
+[Dropout LSTM grid search 6/8] epoch 7/100 | loss: 0.064296 | val_loss: 0.041135 | best val_loss: 0.041135 (epoch 7) | epoch time: 16.4s | total: 1m 48s
+[Dropout LSTM grid search 6/8] epoch 8/100 | loss: 0.062211 | val_loss: 0.040428 | best val_loss: 0.040428 (epoch 8) | epoch time: 15.7s | total: 2m 04s
+[Dropout LSTM grid search 6/8] epoch 9/100 | loss: 0.061127 | val_loss: 0.037455 | best val_loss: 0.037455 (epoch 9) | epoch time: 15.1s | total: 2m 19s
+[Dropout LSTM grid search 6/8] epoch 10/100 | loss: 0.059387 | val_loss: 0.035491 | best val_loss: 0.035491 (epoch 10) | epoch time: 14.9s | total: 2m 34s
+[Dropout LSTM grid search 6/8] epoch 11/100 | loss: 0.058569 | val_loss: 0.032706 | best val_loss: 0.032706 (epoch 11) | epoch time: 15.0s | total: 2m 49s
+[Dropout LSTM grid search 6/8] epoch 12/100 | loss: 0.058022 | val_loss: 0.033374 | best val_loss: 0.032706 (epoch 11) | epoch time: 14.8s | total: 3m 04s
+[Dropout LSTM grid search 6/8] epoch 13/100 | loss: 0.055520 | val_loss: 0.030343 | best val_loss: 0.030343 (epoch 13) | epoch time: 14.9s | total: 3m 19s
+[Dropout LSTM grid search 6/8] epoch 14/100 | loss: 0.054951 | val_loss: 0.030955 | best val_loss: 0.030343 (epoch 13) | epoch time: 14.9s | total: 3m 34s
+[Dropout LSTM grid search 6/8] epoch 15/100 | loss: 0.053693 | val_loss: 0.029499 | best val_loss: 0.029499 (epoch 15) | epoch time: 14.9s | total: 3m 48s
+[Dropout LSTM grid search 6/8] epoch 16/100 | loss: 0.052774 | val_loss: 0.027896 | best val_loss: 0.027896 (epoch 16) | epoch time: 14.6s | total: 4m 03s
+[Dropout LSTM grid search 6/8] epoch 17/100 | loss: 0.052332 | val_loss: 0.028341 | best val_loss: 0.027896 (epoch 16) | epoch time: 14.6s | total: 4m 18s
+[Dropout LSTM grid search 6/8] epoch 18/100 | loss: 0.051661 | val_loss: 0.028439 | best val_loss: 0.027896 (epoch 16) | epoch time: 14.3s | total: 4m 32s
+[Dropout LSTM grid search 6/8] epoch 19/100 | loss: 0.050296 | val_loss: 0.027748 | best val_loss: 0.027748 (epoch 19) | epoch time: 14.4s | total: 4m 46s
+[Dropout LSTM grid search 6/8] epoch 20/100 | loss: 0.049420 | val_loss: 0.029488 | best val_loss: 0.027748 (epoch 19) | epoch time: 14.5s | total: 5m 01s
+[Dropout LSTM grid search 6/8] epoch 21/100 | loss: 0.049863 | val_loss: 0.029407 | best val_loss: 0.027748 (epoch 19) | epoch time: 14.5s | total: 5m 15s
+[Dropout LSTM grid search 6/8] epoch 22/100 | loss: 0.049418 | val_loss: 0.026590 | best val_loss: 0.026590 (epoch 22) | epoch time: 14.4s | total: 5m 30s
+[Dropout LSTM grid search 6/8] epoch 23/100 | loss: 0.048307 | val_loss: 0.026973 | best val_loss: 0.026590 (epoch 22) | epoch time: 14.4s | total: 5m 44s
+[Dropout LSTM grid search 6/8] epoch 24/100 | loss: 0.048245 | val_loss: 0.027228 | best val_loss: 0.026590 (epoch 22) | epoch time: 14.3s | total: 5m 58s
+[Dropout LSTM grid search 6/8] epoch 25/100 | loss: 0.047785 | val_loss: 0.028299 | best val_loss: 0.026590 (epoch 22) | epoch time: 14.2s | total: 6m 13s
+[Dropout LSTM grid search 6/8] training finished after 6m 13s (best epoch: 22)
+--- Dropout LSTM grid search: combination 6/8 done in 375.9s | validation RMSE: 327.0241 | elapsed: 18m 33s | est. remaining: 6m 11s ---
+
+--- Dropout LSTM grid search: combination 7/8 (unit_1=64, dropout_rate=0.2, lr=0.01) ---
+[Dropout LSTM grid search 7/8] training started (max 100 epochs)
+[Dropout LSTM grid search 7/8] epoch 1/100 | loss: 0.121813 | val_loss: 0.046941 | best val_loss: 0.046941 (epoch 1) | epoch time: 16.8s | total: 0m 16s
+[Dropout LSTM grid search 7/8] epoch 2/100 | loss: 0.074727 | val_loss: 0.039711 | best val_loss: 0.039711 (epoch 2) | epoch time: 15.1s | total: 0m 31s
+[Dropout LSTM grid search 7/8] epoch 3/100 | loss: 0.069166 | val_loss: 0.036457 | best val_loss: 0.036457 (epoch 3) | epoch time: 15.3s | total: 0m 47s
+[Dropout LSTM grid search 7/8] epoch 4/100 | loss: 0.064752 | val_loss: 0.034945 | best val_loss: 0.034945 (epoch 4) | epoch time: 15.5s | total: 1m 02s
+[Dropout LSTM grid search 7/8] epoch 5/100 | loss: 0.062846 | val_loss: 0.032311 | best val_loss: 0.032311 (epoch 5) | epoch time: 14.9s | total: 1m 17s
+[Dropout LSTM grid search 7/8] epoch 6/100 | loss: 0.059065 | val_loss: 0.028976 | best val_loss: 0.028976 (epoch 6) | epoch time: 14.7s | total: 1m 32s
+[Dropout LSTM grid search 7/8] epoch 7/100 | loss: 0.057678 | val_loss: 0.026802 | best val_loss: 0.026802 (epoch 7) | epoch time: 14.9s | total: 1m 47s
+[Dropout LSTM grid search 7/8] epoch 8/100 | loss: 0.055615 | val_loss: 0.025199 | best val_loss: 0.025199 (epoch 8) | epoch time: 14.9s | total: 2m 02s
+[Dropout LSTM grid search 7/8] epoch 9/100 | loss: 0.054014 | val_loss: 0.026212 | best val_loss: 0.025199 (epoch 8) | epoch time: 14.7s | total: 2m 16s
+[Dropout LSTM grid search 7/8] epoch 10/100 | loss: 0.054237 | val_loss: 0.029423 | best val_loss: 0.025199 (epoch 8) | epoch time: 14.8s | total: 2m 31s
+[Dropout LSTM grid search 7/8] epoch 11/100 | loss: 0.052708 | val_loss: 0.027220 | best val_loss: 0.025199 (epoch 8) | epoch time: 14.9s | total: 2m 46s
+[Dropout LSTM grid search 7/8] training finished after 2m 46s (best epoch: 8)
+--- Dropout LSTM grid search: combination 7/8 done in 169.3s | validation RMSE: 318.3578 | elapsed: 21m 22s | est. remaining: 3m 03s ---
+
+--- Dropout LSTM grid search: combination 8/8 (unit_1=64, dropout_rate=0.2, lr=0.001) ---
+[Dropout LSTM grid search 8/8] training started (max 100 epochs)
+[Dropout LSTM grid search 8/8] epoch 1/100 | loss: 0.257281 | val_loss: 0.106616 | best val_loss: 0.106616 (epoch 1) | epoch time: 16.3s | total: 0m 16s
+[Dropout LSTM grid search 8/8] epoch 2/100 | loss: 0.109979 | val_loss: 0.063341 | best val_loss: 0.063341 (epoch 2) | epoch time: 15.6s | total: 0m 31s
+[Dropout LSTM grid search 8/8] epoch 3/100 | loss: 0.091071 | val_loss: 0.055312 | best val_loss: 0.055312 (epoch 3) | epoch time: 15.5s | total: 0m 47s
+[Dropout LSTM grid search 8/8] epoch 4/100 | loss: 0.083845 | val_loss: 0.048053 | best val_loss: 0.048053 (epoch 4) | epoch time: 15.6s | total: 1m 03s
+[Dropout LSTM grid search 8/8] epoch 5/100 | loss: 0.077355 | val_loss: 0.043679 | best val_loss: 0.043679 (epoch 5) | epoch time: 15.3s | total: 1m 18s
+[Dropout LSTM grid search 8/8] epoch 6/100 | loss: 0.072304 | val_loss: 0.043705 | best val_loss: 0.043679 (epoch 5) | epoch time: 15.4s | total: 1m 33s
+[Dropout LSTM grid search 8/8] epoch 7/100 | loss: 0.068359 | val_loss: 0.041226 | best val_loss: 0.041226 (epoch 7) | epoch time: 15.8s | total: 1m 49s
+[Dropout LSTM grid search 8/8] epoch 8/100 | loss: 0.066448 | val_loss: 0.041143 | best val_loss: 0.041143 (epoch 8) | epoch time: 15.4s | total: 2m 04s
+[Dropout LSTM grid search 8/8] epoch 9/100 | loss: 0.064221 | val_loss: 0.036546 | best val_loss: 0.036546 (epoch 9) | epoch time: 15.6s | total: 2m 20s
+[Dropout LSTM grid search 8/8] epoch 10/100 | loss: 0.063196 | val_loss: 0.036355 | best val_loss: 0.036355 (epoch 10) | epoch time: 15.7s | total: 2m 36s
+[Dropout LSTM grid search 8/8] epoch 11/100 | loss: 0.062569 | val_loss: 0.035439 | best val_loss: 0.035439 (epoch 11) | epoch time: 15.4s | total: 2m 51s
+[Dropout LSTM grid search 8/8] epoch 12/100 | loss: 0.061057 | val_loss: 0.034647 | best val_loss: 0.034647 (epoch 12) | epoch time: 15.5s | total: 3m 07s
+[Dropout LSTM grid search 8/8] epoch 13/100 | loss: 0.059708 | val_loss: 0.032291 | best val_loss: 0.032291 (epoch 13) | epoch time: 16.0s | total: 3m 23s
+[Dropout LSTM grid search 8/8] epoch 14/100 | loss: 0.058605 | val_loss: 0.031765 | best val_loss: 0.031765 (epoch 14) | epoch time: 15.9s | total: 3m 38s
+[Dropout LSTM grid search 8/8] epoch 15/100 | loss: 0.058026 | val_loss: 0.029656 | best val_loss: 0.029656 (epoch 15) | epoch time: 15.6s | total: 3m 54s
+[Dropout LSTM grid search 8/8] epoch 16/100 | loss: 0.056545 | val_loss: 0.031262 | best val_loss: 0.029656 (epoch 15) | epoch time: 15.6s | total: 4m 10s
+[Dropout LSTM grid search 8/8] epoch 17/100 | loss: 0.056679 | val_loss: 0.029303 | best val_loss: 0.029303 (epoch 17) | epoch time: 15.2s | total: 4m 25s
+[Dropout LSTM grid search 8/8] epoch 18/100 | loss: 0.056069 | val_loss: 0.029328 | best val_loss: 0.029303 (epoch 17) | epoch time: 15.9s | total: 4m 41s
+[Dropout LSTM grid search 8/8] epoch 19/100 | loss: 0.054904 | val_loss: 0.029241 | best val_loss: 0.029241 (epoch 19) | epoch time: 15.8s | total: 4m 57s
+[Dropout LSTM grid search 8/8] epoch 20/100 | loss: 0.054737 | val_loss: 0.032093 | best val_loss: 0.029241 (epoch 19) | epoch time: 16.0s | total: 5m 13s
+[Dropout LSTM grid search 8/8] epoch 21/100 | loss: 0.054609 | val_loss: 0.029037 | best val_loss: 0.029037 (epoch 21) | epoch time: 15.7s | total: 5m 28s
+[Dropout LSTM grid search 8/8] epoch 22/100 | loss: 0.054846 | val_loss: 0.030773 | best val_loss: 0.029037 (epoch 21) | epoch time: 15.4s | total: 5m 44s
+[Dropout LSTM grid search 8/8] epoch 23/100 | loss: 0.053453 | val_loss: 0.030462 | best val_loss: 0.029037 (epoch 21) | epoch time: 16.0s | total: 6m 00s
+[Dropout LSTM grid search 8/8] epoch 24/100 | loss: 0.053330 | val_loss: 0.028669 | best val_loss: 0.028669 (epoch 24) | epoch time: 15.3s | total: 6m 15s
+[Dropout LSTM grid search 8/8] epoch 25/100 | loss: 0.052595 | val_loss: 0.027913 | best val_loss: 0.027913 (epoch 25) | epoch time: 15.4s | total: 6m 30s
+[Dropout LSTM grid search 8/8] epoch 26/100 | loss: 0.052564 | val_loss: 0.030124 | best val_loss: 0.027913 (epoch 25) | epoch time: 15.5s | total: 6m 46s
+[Dropout LSTM grid search 8/8] epoch 27/100 | loss: 0.051648 | val_loss: 0.026912 | best val_loss: 0.026912 (epoch 27) | epoch time: 15.6s | total: 7m 01s
+[Dropout LSTM grid search 8/8] epoch 28/100 | loss: 0.051954 | val_loss: 0.028429 | best val_loss: 0.026912 (epoch 27) | epoch time: 15.3s | total: 7m 17s
+[Dropout LSTM grid search 8/8] epoch 29/100 | loss: 0.051766 | val_loss: 0.027487 | best val_loss: 0.026912 (epoch 27) | epoch time: 15.1s | total: 7m 32s
+[Dropout LSTM grid search 8/8] epoch 30/100 | loss: 0.050957 | val_loss: 0.027799 | best val_loss: 0.026912 (epoch 27) | epoch time: 15.3s | total: 7m 47s
+[Dropout LSTM grid search 8/8] training finished after 7m 47s (best epoch: 27)
+--- Dropout LSTM grid search: combination 8/8 done in 470.3s | validation RMSE: 328.9983 | elapsed: 29m 13s | est. remaining: 0m 00s ---
+Best number of neurons in Layer 1: 64
+Best dropout rate: 0.1
+Best learning rate: 0.01
+[Final Dropout LSTM] training started (max 100 epochs)
+[Final Dropout LSTM] epoch 1/100 | loss: 0.116692 | val_loss: 0.048644 | best val_loss: 0.048644 (epoch 1) | epoch time: 16.6s | total: 0m 16s
+[Final Dropout LSTM] epoch 2/100 | loss: 0.068789 | val_loss: 0.041940 | best val_loss: 0.041940 (epoch 2) | epoch time: 15.4s | total: 0m 31s
+[Final Dropout LSTM] epoch 3/100 | loss: 0.065145 | val_loss: 0.042951 | best val_loss: 0.041940 (epoch 2) | epoch time: 14.9s | total: 0m 46s
+[Final Dropout LSTM] epoch 4/100 | loss: 0.061420 | val_loss: 0.036900 | best val_loss: 0.036900 (epoch 4) | epoch time: 15.2s | total: 1m 02s
+[Final Dropout LSTM] epoch 5/100 | loss: 0.058588 | val_loss: 0.028200 | best val_loss: 0.028200 (epoch 5) | epoch time: 15.5s | total: 1m 17s
+[Final Dropout LSTM] epoch 6/100 | loss: 0.056477 | val_loss: 0.029179 | best val_loss: 0.028200 (epoch 5) | epoch time: 15.2s | total: 1m 32s
+[Final Dropout LSTM] epoch 7/100 | loss: 0.054429 | val_loss: 0.024469 | best val_loss: 0.024469 (epoch 7) | epoch time: 15.0s | total: 1m 47s
+[Final Dropout LSTM] epoch 8/100 | loss: 0.052917 | val_loss: 0.024706 | best val_loss: 0.024469 (epoch 7) | epoch time: 15.0s | total: 2m 02s
+[Final Dropout LSTM] epoch 9/100 | loss: 0.050632 | val_loss: 0.024464 | best val_loss: 0.024464 (epoch 9) | epoch time: 15.0s | total: 2m 17s
+[Final Dropout LSTM] epoch 10/100 | loss: 0.049486 | val_loss: 0.023923 | best val_loss: 0.023923 (epoch 10) | epoch time: 15.4s | total: 2m 33s
+[Final Dropout LSTM] epoch 11/100 | loss: 0.048454 | val_loss: 0.026221 | best val_loss: 0.023923 (epoch 10) | epoch time: 15.2s | total: 2m 48s
+[Final Dropout LSTM] epoch 12/100 | loss: 0.047300 | val_loss: 0.030400 | best val_loss: 0.023923 (epoch 10) | epoch time: 15.3s | total: 3m 03s
+[Final Dropout LSTM] epoch 13/100 | loss: 0.046987 | val_loss: 0.024522 | best val_loss: 0.023923 (epoch 10) | epoch time: 15.5s | total: 3m 19s
+[Final Dropout LSTM] training finished after 3m 19s (best epoch: 10)
+Saved dropout_lstm model and training time to SavedModels
+=== GRU grid search: 6 combinations to evaluate ===
+
+--- GRU grid search: combination 1/6 (unit_1=16, lr=0.01) ---
+[GRU grid search 1/6] training started (max 100 epochs)
+[GRU grid search 1/6] epoch 1/100 | loss: 0.127885 | val_loss: 0.057655 | best val_loss: 0.057655 (epoch 1) | epoch time: 6.2s | total: 0m 06s
+[GRU grid search 1/6] epoch 2/100 | loss: 0.065867 | val_loss: 0.037395 | best val_loss: 0.037395 (epoch 2) | epoch time: 5.4s | total: 0m 11s
+[GRU grid search 1/6] epoch 3/100 | loss: 0.057093 | val_loss: 0.037438 | best val_loss: 0.037395 (epoch 2) | epoch time: 5.5s | total: 0m 17s
+[GRU grid search 1/6] epoch 4/100 | loss: 0.054505 | val_loss: 0.037306 | best val_loss: 0.037306 (epoch 4) | epoch time: 5.5s | total: 0m 22s
+[GRU grid search 1/6] epoch 5/100 | loss: 0.052909 | val_loss: 0.038616 | best val_loss: 0.037306 (epoch 4) | epoch time: 5.4s | total: 0m 27s
+[GRU grid search 1/6] epoch 6/100 | loss: 0.051735 | val_loss: 0.038331 | best val_loss: 0.037306 (epoch 4) | epoch time: 5.5s | total: 0m 33s
+[GRU grid search 1/6] epoch 7/100 | loss: 0.050711 | val_loss: 0.035240 | best val_loss: 0.035240 (epoch 7) | epoch time: 5.5s | total: 0m 38s
+[GRU grid search 1/6] epoch 8/100 | loss: 0.049734 | val_loss: 0.031778 | best val_loss: 0.031778 (epoch 8) | epoch time: 5.5s | total: 0m 44s
+[GRU grid search 1/6] epoch 9/100 | loss: 0.048968 | val_loss: 0.029619 | best val_loss: 0.029619 (epoch 9) | epoch time: 5.9s | total: 0m 50s
+[GRU grid search 1/6] epoch 10/100 | loss: 0.048481 | val_loss: 0.028849 | best val_loss: 0.028849 (epoch 10) | epoch time: 5.5s | total: 0m 55s
+[GRU grid search 1/6] epoch 11/100 | loss: 0.048216 | val_loss: 0.027889 | best val_loss: 0.027889 (epoch 11) | epoch time: 5.5s | total: 1m 01s
+[GRU grid search 1/6] epoch 12/100 | loss: 0.047947 | val_loss: 0.027147 | best val_loss: 0.027147 (epoch 12) | epoch time: 5.3s | total: 1m 06s
+[GRU grid search 1/6] epoch 13/100 | loss: 0.047546 | val_loss: 0.026530 | best val_loss: 0.026530 (epoch 13) | epoch time: 5.3s | total: 1m 12s
+[GRU grid search 1/6] epoch 14/100 | loss: 0.047086 | val_loss: 0.026174 | best val_loss: 0.026174 (epoch 14) | epoch time: 5.3s | total: 1m 17s
+[GRU grid search 1/6] epoch 15/100 | loss: 0.046649 | val_loss: 0.026119 | best val_loss: 0.026119 (epoch 15) | epoch time: 5.3s | total: 1m 22s
+[GRU grid search 1/6] epoch 16/100 | loss: 0.046176 | val_loss: 0.026543 | best val_loss: 0.026119 (epoch 15) | epoch time: 5.2s | total: 1m 27s
+[GRU grid search 1/6] epoch 17/100 | loss: 0.045691 | val_loss: 0.027033 | best val_loss: 0.026119 (epoch 15) | epoch time: 5.3s | total: 1m 33s
+[GRU grid search 1/6] epoch 18/100 | loss: 0.045311 | val_loss: 0.026986 | best val_loss: 0.026119 (epoch 15) | epoch time: 5.3s | total: 1m 38s
+[GRU grid search 1/6] training finished after 1m 38s (best epoch: 15)
+--- GRU grid search: combination 1/6 done in 100.1s | validation RMSE: 324.1189 | elapsed: 1m 40s | est. remaining: 8m 20s ---
+
+--- GRU grid search: combination 2/6 (unit_1=16, lr=0.001) ---
+[GRU grid search 2/6] training started (max 100 epochs)
+[GRU grid search 2/6] epoch 1/100 | loss: 0.303461 | val_loss: 0.149364 | best val_loss: 0.149364 (epoch 1) | epoch time: 6.0s | total: 0m 05s
+[GRU grid search 2/6] epoch 2/100 | loss: 0.143077 | val_loss: 0.113955 | best val_loss: 0.113955 (epoch 2) | epoch time: 5.3s | total: 0m 11s
+[GRU grid search 2/6] epoch 3/100 | loss: 0.114665 | val_loss: 0.084257 | best val_loss: 0.084257 (epoch 3) | epoch time: 5.2s | total: 0m 16s
+[GRU grid search 2/6] epoch 4/100 | loss: 0.095072 | val_loss: 0.067539 | best val_loss: 0.067539 (epoch 4) | epoch time: 5.3s | total: 0m 21s
+[GRU grid search 2/6] epoch 5/100 | loss: 0.083909 | val_loss: 0.058550 | best val_loss: 0.058550 (epoch 5) | epoch time: 5.3s | total: 0m 27s
+[GRU grid search 2/6] epoch 6/100 | loss: 0.077166 | val_loss: 0.052937 | best val_loss: 0.052937 (epoch 6) | epoch time: 5.2s | total: 0m 32s
+[GRU grid search 2/6] epoch 7/100 | loss: 0.072464 | val_loss: 0.048360 | best val_loss: 0.048360 (epoch 7) | epoch time: 5.2s | total: 0m 37s
+[GRU grid search 2/6] epoch 8/100 | loss: 0.068196 | val_loss: 0.044432 | best val_loss: 0.044432 (epoch 8) | epoch time: 5.3s | total: 0m 42s
+[GRU grid search 2/6] epoch 9/100 | loss: 0.064439 | val_loss: 0.041286 | best val_loss: 0.041286 (epoch 9) | epoch time: 5.3s | total: 0m 48s
+[GRU grid search 2/6] epoch 10/100 | loss: 0.061718 | val_loss: 0.039083 | best val_loss: 0.039083 (epoch 10) | epoch time: 5.3s | total: 0m 53s
+[GRU grid search 2/6] epoch 11/100 | loss: 0.059858 | val_loss: 0.037556 | best val_loss: 0.037556 (epoch 11) | epoch time: 5.2s | total: 0m 58s
+[GRU grid search 2/6] epoch 12/100 | loss: 0.058509 | val_loss: 0.036467 | best val_loss: 0.036467 (epoch 12) | epoch time: 5.3s | total: 1m 03s
+[GRU grid search 2/6] epoch 13/100 | loss: 0.057465 | val_loss: 0.035650 | best val_loss: 0.035650 (epoch 13) | epoch time: 5.2s | total: 1m 09s
+[GRU grid search 2/6] epoch 14/100 | loss: 0.056620 | val_loss: 0.035008 | best val_loss: 0.035008 (epoch 14) | epoch time: 5.2s | total: 1m 14s
+[GRU grid search 2/6] epoch 15/100 | loss: 0.055915 | val_loss: 0.034484 | best val_loss: 0.034484 (epoch 15) | epoch time: 5.2s | total: 1m 19s
+[GRU grid search 2/6] epoch 16/100 | loss: 0.055311 | val_loss: 0.034047 | best val_loss: 0.034047 (epoch 16) | epoch time: 5.3s | total: 1m 24s
+[GRU grid search 2/6] epoch 17/100 | loss: 0.054782 | val_loss: 0.033671 | best val_loss: 0.033671 (epoch 17) | epoch time: 5.2s | total: 1m 30s
+[GRU grid search 2/6] epoch 18/100 | loss: 0.054310 | val_loss: 0.033342 | best val_loss: 0.033342 (epoch 18) | epoch time: 5.2s | total: 1m 35s
+[GRU grid search 2/6] epoch 19/100 | loss: 0.053882 | val_loss: 0.033045 | best val_loss: 0.033045 (epoch 19) | epoch time: 5.2s | total: 1m 40s
+[GRU grid search 2/6] epoch 20/100 | loss: 0.053488 | val_loss: 0.032773 | best val_loss: 0.032773 (epoch 20) | epoch time: 5.3s | total: 1m 45s
+[GRU grid search 2/6] epoch 21/100 | loss: 0.053121 | val_loss: 0.032519 | best val_loss: 0.032519 (epoch 21) | epoch time: 5.2s | total: 1m 51s
+[GRU grid search 2/6] epoch 22/100 | loss: 0.052777 | val_loss: 0.032280 | best val_loss: 0.032280 (epoch 22) | epoch time: 5.3s | total: 1m 56s
+[GRU grid search 2/6] epoch 23/100 | loss: 0.052453 | val_loss: 0.032051 | best val_loss: 0.032051 (epoch 23) | epoch time: 5.2s | total: 2m 01s
+[GRU grid search 2/6] epoch 24/100 | loss: 0.052145 | val_loss: 0.031833 | best val_loss: 0.031833 (epoch 24) | epoch time: 5.3s | total: 2m 06s
+[GRU grid search 2/6] epoch 25/100 | loss: 0.051851 | val_loss: 0.031624 | best val_loss: 0.031624 (epoch 25) | epoch time: 5.2s | total: 2m 12s
+[GRU grid search 2/6] epoch 26/100 | loss: 0.051570 | val_loss: 0.031423 | best val_loss: 0.031423 (epoch 26) | epoch time: 5.2s | total: 2m 17s
+[GRU grid search 2/6] epoch 27/100 | loss: 0.051301 | val_loss: 0.031229 | best val_loss: 0.031229 (epoch 27) | epoch time: 5.3s | total: 2m 22s
+[GRU grid search 2/6] epoch 28/100 | loss: 0.051043 | val_loss: 0.031043 | best val_loss: 0.031043 (epoch 28) | epoch time: 5.2s | total: 2m 27s
+[GRU grid search 2/6] epoch 29/100 | loss: 0.050794 | val_loss: 0.030865 | best val_loss: 0.030865 (epoch 29) | epoch time: 5.2s | total: 2m 33s
+[GRU grid search 2/6] epoch 30/100 | loss: 0.050553 | val_loss: 0.030694 | best val_loss: 0.030694 (epoch 30) | epoch time: 5.3s | total: 2m 38s
+[GRU grid search 2/6] epoch 31/100 | loss: 0.050320 | val_loss: 0.030531 | best val_loss: 0.030531 (epoch 31) | epoch time: 5.3s | total: 2m 43s
+[GRU grid search 2/6] epoch 32/100 | loss: 0.050094 | val_loss: 0.030376 | best val_loss: 0.030376 (epoch 32) | epoch time: 5.2s | total: 2m 48s
+[GRU grid search 2/6] epoch 33/100 | loss: 0.049875 | val_loss: 0.030229 | best val_loss: 0.030229 (epoch 33) | epoch time: 5.3s | total: 2m 54s
+[GRU grid search 2/6] epoch 34/100 | loss: 0.049661 | val_loss: 0.030091 | best val_loss: 0.030091 (epoch 34) | epoch time: 5.2s | total: 2m 59s
+[GRU grid search 2/6] epoch 35/100 | loss: 0.049452 | val_loss: 0.029961 | best val_loss: 0.029961 (epoch 35) | epoch time: 5.2s | total: 3m 04s
+[GRU grid search 2/6] epoch 36/100 | loss: 0.049248 | val_loss: 0.029841 | best val_loss: 0.029841 (epoch 36) | epoch time: 5.2s | total: 3m 09s
+[GRU grid search 2/6] epoch 37/100 | loss: 0.049049 | val_loss: 0.029729 | best val_loss: 0.029729 (epoch 37) | epoch time: 5.3s | total: 3m 15s
+[GRU grid search 2/6] epoch 38/100 | loss: 0.048853 | val_loss: 0.029627 | best val_loss: 0.029627 (epoch 38) | epoch time: 5.2s | total: 3m 20s
+[GRU grid search 2/6] epoch 39/100 | loss: 0.048661 | val_loss: 0.029533 | best val_loss: 0.029533 (epoch 39) | epoch time: 5.2s | total: 3m 25s
+[GRU grid search 2/6] epoch 40/100 | loss: 0.048473 | val_loss: 0.029449 | best val_loss: 0.029449 (epoch 40) | epoch time: 5.3s | total: 3m 30s
+[GRU grid search 2/6] epoch 41/100 | loss: 0.048287 | val_loss: 0.029374 | best val_loss: 0.029374 (epoch 41) | epoch time: 5.3s | total: 3m 36s
+[GRU grid search 2/6] epoch 42/100 | loss: 0.048104 | val_loss: 0.029307 | best val_loss: 0.029307 (epoch 42) | epoch time: 5.3s | total: 3m 41s
+[GRU grid search 2/6] epoch 43/100 | loss: 0.047924 | val_loss: 0.029248 | best val_loss: 0.029248 (epoch 43) | epoch time: 5.3s | total: 3m 46s
+[GRU grid search 2/6] epoch 44/100 | loss: 0.047746 | val_loss: 0.029197 | best val_loss: 0.029197 (epoch 44) | epoch time: 5.2s | total: 3m 51s
+[GRU grid search 2/6] epoch 45/100 | loss: 0.047569 | val_loss: 0.029154 | best val_loss: 0.029154 (epoch 45) | epoch time: 5.2s | total: 3m 57s
+[GRU grid search 2/6] epoch 46/100 | loss: 0.047395 | val_loss: 0.029119 | best val_loss: 0.029119 (epoch 46) | epoch time: 5.6s | total: 4m 02s
+[GRU grid search 2/6] epoch 47/100 | loss: 0.047222 | val_loss: 0.029092 | best val_loss: 0.029092 (epoch 47) | epoch time: 5.5s | total: 4m 08s
+[GRU grid search 2/6] epoch 48/100 | loss: 0.047050 | val_loss: 0.029074 | best val_loss: 0.029074 (epoch 48) | epoch time: 5.4s | total: 4m 13s
+[GRU grid search 2/6] epoch 49/100 | loss: 0.046879 | val_loss: 0.029066 | best val_loss: 0.029066 (epoch 49) | epoch time: 5.2s | total: 4m 18s
+[GRU grid search 2/6] epoch 50/100 | loss: 0.046710 | val_loss: 0.029068 | best val_loss: 0.029066 (epoch 49) | epoch time: 5.3s | total: 4m 24s
+[GRU grid search 2/6] epoch 51/100 | loss: 0.046542 | val_loss: 0.029083 | best val_loss: 0.029066 (epoch 49) | epoch time: 5.3s | total: 4m 29s
+[GRU grid search 2/6] epoch 52/100 | loss: 0.046376 | val_loss: 0.029114 | best val_loss: 0.029066 (epoch 49) | epoch time: 5.3s | total: 4m 34s
+[GRU grid search 2/6] training finished after 4m 34s (best epoch: 49)
+--- GRU grid search: combination 2/6 done in 276.3s | validation RMSE: 341.9111 | elapsed: 6m 16s | est. remaining: 12m 32s ---
+
+--- GRU grid search: combination 3/6 (unit_1=32, lr=0.01) ---
+[GRU grid search 3/6] training started (max 100 epochs)
+[GRU grid search 3/6] epoch 1/100 | loss: 0.111663 | val_loss: 0.047368 | best val_loss: 0.047368 (epoch 1) | epoch time: 8.3s | total: 0m 08s
+[GRU grid search 3/6] epoch 2/100 | loss: 0.063303 | val_loss: 0.034585 | best val_loss: 0.034585 (epoch 2) | epoch time: 7.6s | total: 0m 15s
+[GRU grid search 3/6] epoch 3/100 | loss: 0.056416 | val_loss: 0.039034 | best val_loss: 0.034585 (epoch 2) | epoch time: 7.5s | total: 0m 23s
+[GRU grid search 3/6] epoch 4/100 | loss: 0.052688 | val_loss: 0.035085 | best val_loss: 0.034585 (epoch 2) | epoch time: 7.5s | total: 0m 30s
+[GRU grid search 3/6] epoch 5/100 | loss: 0.050734 | val_loss: 0.027837 | best val_loss: 0.027837 (epoch 5) | epoch time: 7.5s | total: 0m 38s
+[GRU grid search 3/6] epoch 6/100 | loss: 0.048397 | val_loss: 0.029583 | best val_loss: 0.027837 (epoch 5) | epoch time: 7.5s | total: 0m 45s
+[GRU grid search 3/6] epoch 7/100 | loss: 0.046892 | val_loss: 0.031554 | best val_loss: 0.027837 (epoch 5) | epoch time: 7.6s | total: 0m 53s
+[GRU grid search 3/6] epoch 8/100 | loss: 0.047964 | val_loss: 0.033920 | best val_loss: 0.027837 (epoch 5) | epoch time: 7.5s | total: 1m 01s
+[GRU grid search 3/6] training finished after 1m 01s (best epoch: 5)
+--- GRU grid search: combination 3/6 done in 63.1s | validation RMSE: 334.6061 | elapsed: 7m 19s | est. remaining: 7m 19s ---
+
+--- GRU grid search: combination 4/6 (unit_1=32, lr=0.001) ---
+[GRU grid search 4/6] training started (max 100 epochs)
+[GRU grid search 4/6] epoch 1/100 | loss: 0.278972 | val_loss: 0.120976 | best val_loss: 0.120976 (epoch 1) | epoch time: 8.4s | total: 0m 08s
+[GRU grid search 4/6] epoch 2/100 | loss: 0.107644 | val_loss: 0.066885 | best val_loss: 0.066885 (epoch 2) | epoch time: 7.5s | total: 0m 15s
+[GRU grid search 4/6] epoch 3/100 | loss: 0.082262 | val_loss: 0.054447 | best val_loss: 0.054447 (epoch 3) | epoch time: 7.5s | total: 0m 23s
+[GRU grid search 4/6] epoch 4/100 | loss: 0.073489 | val_loss: 0.047782 | best val_loss: 0.047782 (epoch 4) | epoch time: 7.6s | total: 0m 31s
+[GRU grid search 4/6] epoch 5/100 | loss: 0.068149 | val_loss: 0.042793 | best val_loss: 0.042793 (epoch 5) | epoch time: 7.6s | total: 0m 38s
+[GRU grid search 4/6] epoch 6/100 | loss: 0.063843 | val_loss: 0.040542 | best val_loss: 0.040542 (epoch 6) | epoch time: 7.5s | total: 0m 46s
+[GRU grid search 4/6] epoch 7/100 | loss: 0.060807 | val_loss: 0.039225 | best val_loss: 0.039225 (epoch 7) | epoch time: 7.5s | total: 0m 53s
+[GRU grid search 4/6] epoch 8/100 | loss: 0.058851 | val_loss: 0.038684 | best val_loss: 0.038684 (epoch 8) | epoch time: 7.6s | total: 1m 01s
+[GRU grid search 4/6] epoch 9/100 | loss: 0.057414 | val_loss: 0.038336 | best val_loss: 0.038336 (epoch 9) | epoch time: 7.6s | total: 1m 08s
+[GRU grid search 4/6] epoch 10/100 | loss: 0.056238 | val_loss: 0.037880 | best val_loss: 0.037880 (epoch 10) | epoch time: 7.6s | total: 1m 16s
+[GRU grid search 4/6] epoch 11/100 | loss: 0.055202 | val_loss: 0.037275 | best val_loss: 0.037275 (epoch 11) | epoch time: 7.5s | total: 1m 23s
+[GRU grid search 4/6] epoch 12/100 | loss: 0.054235 | val_loss: 0.036555 | best val_loss: 0.036555 (epoch 12) | epoch time: 7.6s | total: 1m 31s
+[GRU grid search 4/6] epoch 13/100 | loss: 0.053299 | val_loss: 0.035738 | best val_loss: 0.035738 (epoch 13) | epoch time: 7.5s | total: 1m 39s
+[GRU grid search 4/6] epoch 14/100 | loss: 0.052385 | val_loss: 0.034801 | best val_loss: 0.034801 (epoch 14) | epoch time: 7.5s | total: 1m 46s
+[GRU grid search 4/6] epoch 15/100 | loss: 0.051502 | val_loss: 0.033724 | best val_loss: 0.033724 (epoch 15) | epoch time: 7.5s | total: 1m 54s
+[GRU grid search 4/6] epoch 16/100 | loss: 0.050669 | val_loss: 0.032533 | best val_loss: 0.032533 (epoch 16) | epoch time: 7.5s | total: 2m 01s
+[GRU grid search 4/6] epoch 17/100 | loss: 0.049909 | val_loss: 0.031280 | best val_loss: 0.031280 (epoch 17) | epoch time: 7.5s | total: 2m 09s
+[GRU grid search 4/6] epoch 18/100 | loss: 0.049255 | val_loss: 0.030093 | best val_loss: 0.030093 (epoch 18) | epoch time: 7.6s | total: 2m 16s
+[GRU grid search 4/6] epoch 19/100 | loss: 0.048744 | val_loss: 0.029037 | best val_loss: 0.029037 (epoch 19) | epoch time: 7.5s | total: 2m 24s
+[GRU grid search 4/6] epoch 20/100 | loss: 0.048271 | val_loss: 0.028251 | best val_loss: 0.028251 (epoch 20) | epoch time: 7.6s | total: 2m 31s
+[GRU grid search 4/6] epoch 21/100 | loss: 0.047736 | val_loss: 0.027881 | best val_loss: 0.027881 (epoch 21) | epoch time: 7.6s | total: 2m 39s
+[GRU grid search 4/6] epoch 22/100 | loss: 0.047260 | val_loss: 0.027741 | best val_loss: 0.027741 (epoch 22) | epoch time: 7.5s | total: 2m 46s
+[GRU grid search 4/6] epoch 23/100 | loss: 0.046853 | val_loss: 0.027623 | best val_loss: 0.027623 (epoch 23) | epoch time: 7.6s | total: 2m 54s
+[GRU grid search 4/6] epoch 24/100 | loss: 0.046491 | val_loss: 0.027505 | best val_loss: 0.027505 (epoch 24) | epoch time: 7.6s | total: 3m 02s
+[GRU grid search 4/6] epoch 25/100 | loss: 0.046162 | val_loss: 0.027412 | best val_loss: 0.027412 (epoch 25) | epoch time: 7.5s | total: 3m 09s
+[GRU grid search 4/6] epoch 26/100 | loss: 0.045860 | val_loss: 0.027352 | best val_loss: 0.027352 (epoch 26) | epoch time: 7.6s | total: 3m 17s
+[GRU grid search 4/6] epoch 27/100 | loss: 0.045582 | val_loss: 0.027319 | best val_loss: 0.027319 (epoch 27) | epoch time: 7.5s | total: 3m 24s
+[GRU grid search 4/6] epoch 28/100 | loss: 0.045326 | val_loss: 0.027309 | best val_loss: 0.027309 (epoch 28) | epoch time: 7.6s | total: 3m 32s
+[GRU grid search 4/6] epoch 29/100 | loss: 0.045088 | val_loss: 0.027320 | best val_loss: 0.027309 (epoch 28) | epoch time: 7.6s | total: 3m 39s
+[GRU grid search 4/6] epoch 30/100 | loss: 0.044866 | val_loss: 0.027350 | best val_loss: 0.027309 (epoch 28) | epoch time: 7.6s | total: 3m 47s
+[GRU grid search 4/6] epoch 31/100 | loss: 0.044657 | val_loss: 0.027399 | best val_loss: 0.027309 (epoch 28) | epoch time: 7.5s | total: 3m 55s
+[GRU grid search 4/6] training finished after 3m 55s (best epoch: 28)
+--- GRU grid search: combination 4/6 done in 237.1s | validation RMSE: 331.4186 | elapsed: 11m 16s | est. remaining: 5m 38s ---
+
+--- GRU grid search: combination 5/6 (unit_1=64, lr=0.01) ---
+[GRU grid search 5/6] training started (max 100 epochs)
+[GRU grid search 5/6] epoch 1/100 | loss: 0.104641 | val_loss: 0.039998 | best val_loss: 0.039998 (epoch 1) | epoch time: 18.3s | total: 0m 18s
+[GRU grid search 5/6] epoch 2/100 | loss: 0.062173 | val_loss: 0.041772 | best val_loss: 0.039998 (epoch 1) | epoch time: 18.4s | total: 0m 36s
+[GRU grid search 5/6] epoch 3/100 | loss: 0.057814 | val_loss: 0.040230 | best val_loss: 0.039998 (epoch 1) | epoch time: 16.1s | total: 0m 52s
+[GRU grid search 5/6] epoch 4/100 | loss: 0.055392 | val_loss: 0.038107 | best val_loss: 0.038107 (epoch 4) | epoch time: 17.1s | total: 1m 09s
+[GRU grid search 5/6] epoch 5/100 | loss: 0.053308 | val_loss: 0.038776 | best val_loss: 0.038107 (epoch 4) | epoch time: 17.1s | total: 1m 27s
+[GRU grid search 5/6] epoch 6/100 | loss: 0.051204 | val_loss: 0.027827 | best val_loss: 0.027827 (epoch 6) | epoch time: 16.5s | total: 1m 43s
+[GRU grid search 5/6] epoch 7/100 | loss: 0.049042 | val_loss: 0.029220 | best val_loss: 0.027827 (epoch 6) | epoch time: 17.1s | total: 2m 00s
+[GRU grid search 5/6] epoch 8/100 | loss: 0.047360 | val_loss: 0.033829 | best val_loss: 0.027827 (epoch 6) | epoch time: 16.9s | total: 2m 17s
+[GRU grid search 5/6] epoch 9/100 | loss: 0.046731 | val_loss: 0.028865 | best val_loss: 0.027827 (epoch 6) | epoch time: 16.9s | total: 2m 34s
+[GRU grid search 5/6] training finished after 2m 34s (best epoch: 6)
+--- GRU grid search: combination 5/6 done in 156.9s | validation RMSE: 334.5470 | elapsed: 13m 53s | est. remaining: 2m 46s ---
+
+--- GRU grid search: combination 6/6 (unit_1=64, lr=0.001) ---
+[GRU grid search 6/6] training started (max 100 epochs)
+[GRU grid search 6/6] epoch 1/100 | loss: 0.248107 | val_loss: 0.087209 | best val_loss: 0.087209 (epoch 1) | epoch time: 18.7s | total: 0m 18s
+[GRU grid search 6/6] epoch 2/100 | loss: 0.084526 | val_loss: 0.056571 | best val_loss: 0.056571 (epoch 2) | epoch time: 15.9s | total: 0m 34s
+[GRU grid search 6/6] epoch 3/100 | loss: 0.070753 | val_loss: 0.048570 | best val_loss: 0.048570 (epoch 3) | epoch time: 15.8s | total: 0m 50s
+[GRU grid search 6/6] epoch 4/100 | loss: 0.064463 | val_loss: 0.043792 | best val_loss: 0.043792 (epoch 4) | epoch time: 16.6s | total: 1m 06s
+[GRU grid search 6/6] epoch 5/100 | loss: 0.060163 | val_loss: 0.040996 | best val_loss: 0.040996 (epoch 5) | epoch time: 16.5s | total: 1m 23s
+[GRU grid search 6/6] epoch 6/100 | loss: 0.057203 | val_loss: 0.038732 | best val_loss: 0.038732 (epoch 6) | epoch time: 16.6s | total: 1m 40s
+[GRU grid search 6/6] epoch 7/100 | loss: 0.055017 | val_loss: 0.036693 | best val_loss: 0.036693 (epoch 7) | epoch time: 16.3s | total: 1m 56s
+[GRU grid search 6/6] epoch 8/100 | loss: 0.053369 | val_loss: 0.035820 | best val_loss: 0.035820 (epoch 8) | epoch time: 15.2s | total: 2m 11s
+[GRU grid search 6/6] epoch 9/100 | loss: 0.052092 | val_loss: 0.035567 | best val_loss: 0.035567 (epoch 9) | epoch time: 16.1s | total: 2m 27s
+[GRU grid search 6/6] epoch 10/100 | loss: 0.051086 | val_loss: 0.035159 | best val_loss: 0.035159 (epoch 10) | epoch time: 15.8s | total: 2m 43s
+[GRU grid search 6/6] epoch 11/100 | loss: 0.050303 | val_loss: 0.034697 | best val_loss: 0.034697 (epoch 11) | epoch time: 16.7s | total: 3m 00s
+[GRU grid search 6/6] epoch 12/100 | loss: 0.049701 | val_loss: 0.033791 | best val_loss: 0.033791 (epoch 12) | epoch time: 16.3s | total: 3m 16s
+[GRU grid search 6/6] epoch 13/100 | loss: 0.049187 | val_loss: 0.032041 | best val_loss: 0.032041 (epoch 13) | epoch time: 15.4s | total: 3m 31s
+[GRU grid search 6/6] epoch 14/100 | loss: 0.048681 | val_loss: 0.030119 | best val_loss: 0.030119 (epoch 14) | epoch time: 15.2s | total: 3m 46s
+[GRU grid search 6/6] epoch 15/100 | loss: 0.048155 | val_loss: 0.028760 | best val_loss: 0.028760 (epoch 15) | epoch time: 16.3s | total: 4m 03s
+[GRU grid search 6/6] epoch 16/100 | loss: 0.047640 | val_loss: 0.027906 | best val_loss: 0.027906 (epoch 16) | epoch time: 16.2s | total: 4m 19s
+[GRU grid search 6/6] epoch 17/100 | loss: 0.047175 | val_loss: 0.027325 | best val_loss: 0.027325 (epoch 17) | epoch time: 15.9s | total: 4m 35s
+[GRU grid search 6/6] epoch 18/100 | loss: 0.046768 | val_loss: 0.026898 | best val_loss: 0.026898 (epoch 18) | epoch time: 16.1s | total: 4m 51s
+[GRU grid search 6/6] epoch 19/100 | loss: 0.046398 | val_loss: 0.026580 | best val_loss: 0.026580 (epoch 19) | epoch time: 16.3s | total: 5m 07s
+[GRU grid search 6/6] epoch 20/100 | loss: 0.046055 | val_loss: 0.026353 | best val_loss: 0.026353 (epoch 20) | epoch time: 16.9s | total: 5m 24s
+[GRU grid search 6/6] epoch 21/100 | loss: 0.045736 | val_loss: 0.026206 | best val_loss: 0.026206 (epoch 21) | epoch time: 15.9s | total: 5m 40s
+[GRU grid search 6/6] epoch 22/100 | loss: 0.045443 | val_loss: 0.026126 | best val_loss: 0.026126 (epoch 22) | epoch time: 16.8s | total: 5m 57s
+[GRU grid search 6/6] epoch 23/100 | loss: 0.045182 | val_loss: 0.026103 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.8s | total: 6m 13s
+[GRU grid search 6/6] epoch 24/100 | loss: 0.044953 | val_loss: 0.026132 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.9s | total: 6m 29s
+[GRU grid search 6/6] epoch 25/100 | loss: 0.044747 | val_loss: 0.026213 | best val_loss: 0.026103 (epoch 23) | epoch time: 16.4s | total: 6m 45s
+[GRU grid search 6/6] epoch 26/100 | loss: 0.044536 | val_loss: 0.026359 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.7s | total: 7m 01s
+[GRU grid search 6/6] training finished after 7m 01s (best epoch: 23)
+--- GRU grid search: combination 6/6 done in 423.7s | validation RMSE: 324.0205 | elapsed: 20m 57s | est. remaining: 0m 00s ---
+Best number of neurons in Layer 1: 64
+Best learning rate: 0.001
+[Final GRU] training started (max 100 epochs)
+[Final GRU] epoch 1/100 | loss: 0.248107 | val_loss: 0.087209 | best val_loss: 0.087209 (epoch 1) | epoch time: 17.6s | total: 0m 17s
+[Final GRU] epoch 2/100 | loss: 0.084526 | val_loss: 0.056571 | best val_loss: 0.056571 (epoch 2) | epoch time: 16.1s | total: 0m 33s
+[Final GRU] epoch 3/100 | loss: 0.070753 | val_loss: 0.048570 | best val_loss: 0.048570 (epoch 3) | epoch time: 15.5s | total: 0m 49s
+[Final GRU] epoch 4/100 | loss: 0.064463 | val_loss: 0.043792 | best val_loss: 0.043792 (epoch 4) | epoch time: 15.9s | total: 1m 05s
+[Final GRU] epoch 5/100 | loss: 0.060163 | val_loss: 0.040996 | best val_loss: 0.040996 (epoch 5) | epoch time: 15.4s | total: 1m 20s
+[Final GRU] epoch 6/100 | loss: 0.057203 | val_loss: 0.038732 | best val_loss: 0.038732 (epoch 6) | epoch time: 15.3s | total: 1m 35s
+[Final GRU] epoch 7/100 | loss: 0.055017 | val_loss: 0.036693 | best val_loss: 0.036693 (epoch 7) | epoch time: 15.9s | total: 1m 51s
+[Final GRU] epoch 8/100 | loss: 0.053369 | val_loss: 0.035820 | best val_loss: 0.035820 (epoch 8) | epoch time: 15.3s | total: 2m 07s
+[Final GRU] epoch 9/100 | loss: 0.052092 | val_loss: 0.035567 | best val_loss: 0.035567 (epoch 9) | epoch time: 15.8s | total: 2m 22s
+[Final GRU] epoch 10/100 | loss: 0.051086 | val_loss: 0.035159 | best val_loss: 0.035159 (epoch 10) | epoch time: 15.3s | total: 2m 38s
+[Final GRU] epoch 11/100 | loss: 0.050303 | val_loss: 0.034697 | best val_loss: 0.034697 (epoch 11) | epoch time: 15.6s | total: 2m 53s
+[Final GRU] epoch 12/100 | loss: 0.049701 | val_loss: 0.033791 | best val_loss: 0.033791 (epoch 12) | epoch time: 16.6s | total: 3m 10s
+[Final GRU] epoch 13/100 | loss: 0.049187 | val_loss: 0.032041 | best val_loss: 0.032041 (epoch 13) | epoch time: 16.3s | total: 3m 26s
+[Final GRU] epoch 14/100 | loss: 0.048681 | val_loss: 0.030119 | best val_loss: 0.030119 (epoch 14) | epoch time: 16.9s | total: 3m 43s
+[Final GRU] epoch 15/100 | loss: 0.048155 | val_loss: 0.028760 | best val_loss: 0.028760 (epoch 15) | epoch time: 16.2s | total: 3m 59s
+[Final GRU] epoch 16/100 | loss: 0.047640 | val_loss: 0.027906 | best val_loss: 0.027906 (epoch 16) | epoch time: 17.2s | total: 4m 16s
+[Final GRU] epoch 17/100 | loss: 0.047175 | val_loss: 0.027325 | best val_loss: 0.027325 (epoch 17) | epoch time: 17.1s | total: 4m 33s
+[Final GRU] epoch 18/100 | loss: 0.046768 | val_loss: 0.026898 | best val_loss: 0.026898 (epoch 18) | epoch time: 16.2s | total: 4m 50s
+[Final GRU] epoch 19/100 | loss: 0.046398 | val_loss: 0.026580 | best val_loss: 0.026580 (epoch 19) | epoch time: 16.1s | total: 5m 06s
+[Final GRU] epoch 20/100 | loss: 0.046055 | val_loss: 0.026353 | best val_loss: 0.026353 (epoch 20) | epoch time: 16.1s | total: 5m 22s
+[Final GRU] epoch 21/100 | loss: 0.045736 | val_loss: 0.026206 | best val_loss: 0.026206 (epoch 21) | epoch time: 16.1s | total: 5m 38s
+[Final GRU] epoch 22/100 | loss: 0.045443 | val_loss: 0.026126 | best val_loss: 0.026126 (epoch 22) | epoch time: 15.5s | total: 5m 54s
+[Final GRU] epoch 23/100 | loss: 0.045182 | val_loss: 0.026103 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.6s | total: 6m 09s
+[Final GRU] epoch 24/100 | loss: 0.044953 | val_loss: 0.026132 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.3s | total: 6m 25s
+[Final GRU] epoch 25/100 | loss: 0.044747 | val_loss: 0.026213 | best val_loss: 0.026103 (epoch 23) | epoch time: 16.3s | total: 6m 41s
+[Final GRU] epoch 26/100 | loss: 0.044536 | val_loss: 0.026359 | best val_loss: 0.026103 (epoch 23) | epoch time: 15.7s | total: 6m 56s
+[Final GRU] training finished after 6m 56s (best epoch: 23)
+Saved gru model and training time to SavedModels
+Receptive field r = 253 hours for window = 168 hours
+Does the receptive field cover the window size: True
+=== TCN grid search: 6 combinations to evaluate ===
+
+--- TCN grid search: combination 1/6 (nb_filters=16, lr=0.01) ---
+[TCN grid search 1/6] training started (max 100 epochs)
+[TCN grid search 1/6] epoch 1/100 | loss: 0.520958 | val_loss: 0.047592 | best val_loss: 0.047592 (epoch 1) | epoch time: 12.3s | total: 0m 12s
+[TCN grid search 1/6] epoch 2/100 | loss: 0.068839 | val_loss: 0.030249 | best val_loss: 0.030249 (epoch 2) | epoch time: 10.2s | total: 0m 22s
+[TCN grid search 1/6] epoch 3/100 | loss: 0.060409 | val_loss: 0.027949 | best val_loss: 0.027949 (epoch 3) | epoch time: 10.2s | total: 0m 32s
+[TCN grid search 1/6] epoch 4/100 | loss: 0.056133 | val_loss: 0.027457 | best val_loss: 0.027457 (epoch 4) | epoch time: 10.3s | total: 0m 43s
+[TCN grid search 1/6] epoch 5/100 | loss: 0.054227 | val_loss: 0.026493 | best val_loss: 0.026493 (epoch 5) | epoch time: 10.2s | total: 0m 53s
+[TCN grid search 1/6] epoch 6/100 | loss: 0.052117 | val_loss: 0.026545 | best val_loss: 0.026493 (epoch 5) | epoch time: 10.1s | total: 1m 03s
+[TCN grid search 1/6] epoch 7/100 | loss: 0.050549 | val_loss: 0.026840 | best val_loss: 0.026493 (epoch 5) | epoch time: 10.3s | total: 1m 13s
+[TCN grid search 1/6] epoch 8/100 | loss: 0.049533 | val_loss: 0.028244 | best val_loss: 0.026493 (epoch 5) | epoch time: 10.4s | total: 1m 24s
+[TCN grid search 1/6] training finished after 1m 24s (best epoch: 5)
+--- TCN grid search: combination 1/6 done in 86.6s | validation RMSE: 326.4299 | elapsed: 1m 26s | est. remaining: 7m 13s ---
+
+--- TCN grid search: combination 2/6 (nb_filters=16, lr=0.001) ---
+[TCN grid search 2/6] training started (max 100 epochs)
+[TCN grid search 2/6] epoch 1/100 | loss: 0.912556 | val_loss: 0.159913 | best val_loss: 0.159913 (epoch 1) | epoch time: 12.1s | total: 0m 12s
+[TCN grid search 2/6] epoch 2/100 | loss: 0.149825 | val_loss: 0.085170 | best val_loss: 0.085170 (epoch 2) | epoch time: 10.2s | total: 0m 22s
+[TCN grid search 2/6] epoch 3/100 | loss: 0.105201 | val_loss: 0.060203 | best val_loss: 0.060203 (epoch 3) | epoch time: 9.8s | total: 0m 32s
+[TCN grid search 2/6] epoch 4/100 | loss: 0.085263 | val_loss: 0.049432 | best val_loss: 0.049432 (epoch 4) | epoch time: 10.0s | total: 0m 42s
+[TCN grid search 2/6] epoch 5/100 | loss: 0.074374 | val_loss: 0.043291 | best val_loss: 0.043291 (epoch 5) | epoch time: 10.1s | total: 0m 52s
+[TCN grid search 2/6] epoch 6/100 | loss: 0.067770 | val_loss: 0.039256 | best val_loss: 0.039256 (epoch 6) | epoch time: 9.9s | total: 1m 02s
+[TCN grid search 2/6] epoch 7/100 | loss: 0.062994 | val_loss: 0.036326 | best val_loss: 0.036326 (epoch 7) | epoch time: 10.7s | total: 1m 12s
+[TCN grid search 2/6] epoch 8/100 | loss: 0.059683 | val_loss: 0.034600 | best val_loss: 0.034600 (epoch 8) | epoch time: 11.0s | total: 1m 23s
+[TCN grid search 2/6] epoch 9/100 | loss: 0.056788 | val_loss: 0.032887 | best val_loss: 0.032887 (epoch 9) | epoch time: 10.3s | total: 1m 34s
+[TCN grid search 2/6] epoch 10/100 | loss: 0.054632 | val_loss: 0.031835 | best val_loss: 0.031835 (epoch 10) | epoch time: 10.1s | total: 1m 44s
+[TCN grid search 2/6] epoch 11/100 | loss: 0.052654 | val_loss: 0.030251 | best val_loss: 0.030251 (epoch 11) | epoch time: 10.5s | total: 1m 54s
+[TCN grid search 2/6] epoch 12/100 | loss: 0.051267 | val_loss: 0.029653 | best val_loss: 0.029653 (epoch 12) | epoch time: 10.2s | total: 2m 04s
+[TCN grid search 2/6] epoch 13/100 | loss: 0.050103 | val_loss: 0.028255 | best val_loss: 0.028255 (epoch 13) | epoch time: 10.6s | total: 2m 15s
+[TCN grid search 2/6] epoch 14/100 | loss: 0.048980 | val_loss: 0.027452 | best val_loss: 0.027452 (epoch 14) | epoch time: 10.9s | total: 2m 26s
+[TCN grid search 2/6] epoch 15/100 | loss: 0.048003 | val_loss: 0.027971 | best val_loss: 0.027452 (epoch 14) | epoch time: 10.8s | total: 2m 37s
+[TCN grid search 2/6] epoch 16/100 | loss: 0.046835 | val_loss: 0.027579 | best val_loss: 0.027452 (epoch 14) | epoch time: 10.9s | total: 2m 48s
+[TCN grid search 2/6] epoch 17/100 | loss: 0.045959 | val_loss: 0.026978 | best val_loss: 0.026978 (epoch 17) | epoch time: 11.2s | total: 2m 59s
+[TCN grid search 2/6] epoch 18/100 | loss: 0.045070 | val_loss: 0.027584 | best val_loss: 0.026978 (epoch 17) | epoch time: 11.0s | total: 3m 10s
+[TCN grid search 2/6] epoch 19/100 | loss: 0.043930 | val_loss: 0.027165 | best val_loss: 0.026978 (epoch 17) | epoch time: 11.3s | total: 3m 21s
+[TCN grid search 2/6] epoch 20/100 | loss: 0.043095 | val_loss: 0.026277 | best val_loss: 0.026277 (epoch 20) | epoch time: 10.9s | total: 3m 32s
+[TCN grid search 2/6] epoch 21/100 | loss: 0.042648 | val_loss: 0.026186 | best val_loss: 0.026186 (epoch 21) | epoch time: 10.7s | total: 3m 43s
+[TCN grid search 2/6] epoch 22/100 | loss: 0.041827 | val_loss: 0.026106 | best val_loss: 0.026106 (epoch 22) | epoch time: 10.2s | total: 3m 53s
+[TCN grid search 2/6] epoch 23/100 | loss: 0.041417 | val_loss: 0.026527 | best val_loss: 0.026106 (epoch 22) | epoch time: 10.4s | total: 4m 03s
+[TCN grid search 2/6] epoch 24/100 | loss: 0.040850 | val_loss: 0.026698 | best val_loss: 0.026106 (epoch 22) | epoch time: 10.0s | total: 4m 13s
+[TCN grid search 2/6] epoch 25/100 | loss: 0.040658 | val_loss: 0.025659 | best val_loss: 0.025659 (epoch 25) | epoch time: 10.3s | total: 4m 24s
+[TCN grid search 2/6] epoch 26/100 | loss: 0.040058 | val_loss: 0.025514 | best val_loss: 0.025514 (epoch 26) | epoch time: 10.7s | total: 4m 34s
+[TCN grid search 2/6] epoch 27/100 | loss: 0.039606 | val_loss: 0.026209 | best val_loss: 0.025514 (epoch 26) | epoch time: 10.2s | total: 4m 45s
+[TCN grid search 2/6] epoch 28/100 | loss: 0.039034 | val_loss: 0.025685 | best val_loss: 0.025514 (epoch 26) | epoch time: 10.8s | total: 4m 55s
+[TCN grid search 2/6] epoch 29/100 | loss: 0.038312 | val_loss: 0.024050 | best val_loss: 0.024050 (epoch 29) | epoch time: 10.5s | total: 5m 06s
+[TCN grid search 2/6] epoch 30/100 | loss: 0.038057 | val_loss: 0.024170 | best val_loss: 0.024050 (epoch 29) | epoch time: 10.2s | total: 5m 16s
+[TCN grid search 2/6] epoch 31/100 | loss: 0.037399 | val_loss: 0.024148 | best val_loss: 0.024050 (epoch 29) | epoch time: 10.4s | total: 5m 26s
+[TCN grid search 2/6] epoch 32/100 | loss: 0.037058 | val_loss: 0.023303 | best val_loss: 0.023303 (epoch 32) | epoch time: 10.4s | total: 5m 37s
+[TCN grid search 2/6] epoch 33/100 | loss: 0.036698 | val_loss: 0.023170 | best val_loss: 0.023170 (epoch 33) | epoch time: 10.0s | total: 5m 47s
+[TCN grid search 2/6] epoch 34/100 | loss: 0.036140 | val_loss: 0.023368 | best val_loss: 0.023170 (epoch 33) | epoch time: 9.8s | total: 5m 57s
+[TCN grid search 2/6] epoch 35/100 | loss: 0.035651 | val_loss: 0.023779 | best val_loss: 0.023170 (epoch 33) | epoch time: 9.7s | total: 6m 06s
+[TCN grid search 2/6] epoch 36/100 | loss: 0.035330 | val_loss: 0.023389 | best val_loss: 0.023170 (epoch 33) | epoch time: 10.3s | total: 6m 17s
+[TCN grid search 2/6] training finished after 6m 17s (best epoch: 33)
+--- TCN grid search: combination 2/6 done in 379.6s | validation RMSE: 305.2694 | elapsed: 7m 46s | est. remaining: 15m 32s ---
+
+--- TCN grid search: combination 3/6 (nb_filters=32, lr=0.01) ---
+[TCN grid search 3/6] training started (max 100 epochs)
+[TCN grid search 3/6] epoch 1/100 | loss: 13.954055 | val_loss: 0.079646 | best val_loss: 0.079646 (epoch 1) | epoch time: 20.7s | total: 0m 20s
+[TCN grid search 3/6] epoch 2/100 | loss: 0.088356 | val_loss: 0.042726 | best val_loss: 0.042726 (epoch 2) | epoch time: 19.1s | total: 0m 39s
+[TCN grid search 3/6] epoch 3/100 | loss: 0.072556 | val_loss: 0.041646 | best val_loss: 0.041646 (epoch 3) | epoch time: 19.5s | total: 0m 59s
+[TCN grid search 3/6] epoch 4/100 | loss: 0.066587 | val_loss: 0.038836 | best val_loss: 0.038836 (epoch 4) | epoch time: 18.8s | total: 1m 18s
+[TCN grid search 3/6] epoch 5/100 | loss: 0.063299 | val_loss: 0.032899 | best val_loss: 0.032899 (epoch 5) | epoch time: 19.2s | total: 1m 37s
+[TCN grid search 3/6] epoch 6/100 | loss: 0.060232 | val_loss: 0.031863 | best val_loss: 0.031863 (epoch 6) | epoch time: 19.2s | total: 1m 56s
+[TCN grid search 3/6] epoch 7/100 | loss: 0.059365 | val_loss: 0.030497 | best val_loss: 0.030497 (epoch 7) | epoch time: 19.2s | total: 2m 15s
+[TCN grid search 3/6] epoch 8/100 | loss: 0.058268 | val_loss: 0.032073 | best val_loss: 0.030497 (epoch 7) | epoch time: 19.0s | total: 2m 34s
+[TCN grid search 3/6] epoch 9/100 | loss: 0.056804 | val_loss: 0.035959 | best val_loss: 0.030497 (epoch 7) | epoch time: 19.9s | total: 2m 54s
+[TCN grid search 3/6] epoch 10/100 | loss: 0.055826 | val_loss: 0.037192 | best val_loss: 0.030497 (epoch 7) | epoch time: 19.5s | total: 3m 14s
+[TCN grid search 3/6] training finished after 3m 14s (best epoch: 7)
+--- TCN grid search: combination 3/6 done in 197.7s | validation RMSE: 350.2303 | elapsed: 11m 03s | est. remaining: 11m 03s ---
+
+--- TCN grid search: combination 4/6 (nb_filters=32, lr=0.001) ---
+[TCN grid search 4/6] training started (max 100 epochs)
+[TCN grid search 4/6] epoch 1/100 | loss: 3.775396 | val_loss: 0.353909 | best val_loss: 0.353909 (epoch 1) | epoch time: 21.2s | total: 0m 21s
+[TCN grid search 4/6] epoch 2/100 | loss: 0.285930 | val_loss: 0.160522 | best val_loss: 0.160522 (epoch 2) | epoch time: 20.3s | total: 0m 41s
+[TCN grid search 4/6] epoch 3/100 | loss: 0.184814 | val_loss: 0.113295 | best val_loss: 0.113295 (epoch 3) | epoch time: 20.2s | total: 1m 01s
+[TCN grid search 4/6] epoch 4/100 | loss: 0.138029 | val_loss: 0.087157 | best val_loss: 0.087157 (epoch 4) | epoch time: 20.4s | total: 1m 22s
+[TCN grid search 4/6] epoch 5/100 | loss: 0.112224 | val_loss: 0.071423 | best val_loss: 0.071423 (epoch 5) | epoch time: 21.5s | total: 1m 43s
+[TCN grid search 4/6] epoch 6/100 | loss: 0.096784 | val_loss: 0.062704 | best val_loss: 0.062704 (epoch 6) | epoch time: 19.8s | total: 2m 03s
+[TCN grid search 4/6] epoch 7/100 | loss: 0.085567 | val_loss: 0.054220 | best val_loss: 0.054220 (epoch 7) | epoch time: 20.4s | total: 2m 23s
+[TCN grid search 4/6] epoch 8/100 | loss: 0.077901 | val_loss: 0.049664 | best val_loss: 0.049664 (epoch 8) | epoch time: 19.0s | total: 2m 42s
+[TCN grid search 4/6] epoch 9/100 | loss: 0.073000 | val_loss: 0.046226 | best val_loss: 0.046226 (epoch 9) | epoch time: 20.4s | total: 3m 03s
+[TCN grid search 4/6] epoch 10/100 | loss: 0.069797 | val_loss: 0.043708 | best val_loss: 0.043708 (epoch 10) | epoch time: 22.1s | total: 3m 25s
+[TCN grid search 4/6] epoch 11/100 | loss: 0.067794 | val_loss: 0.043063 | best val_loss: 0.043063 (epoch 11) | epoch time: 18.9s | total: 3m 44s
+[TCN grid search 4/6] epoch 12/100 | loss: 0.063880 | val_loss: 0.042320 | best val_loss: 0.042320 (epoch 12) | epoch time: 19.1s | total: 4m 03s
+[TCN grid search 4/6] epoch 13/100 | loss: 0.060372 | val_loss: 0.039486 | best val_loss: 0.039486 (epoch 13) | epoch time: 19.0s | total: 4m 22s
+[TCN grid search 4/6] epoch 14/100 | loss: 0.058430 | val_loss: 0.038901 | best val_loss: 0.038901 (epoch 14) | epoch time: 19.6s | total: 4m 41s
+[TCN grid search 4/6] epoch 15/100 | loss: 0.056832 | val_loss: 0.037786 | best val_loss: 0.037786 (epoch 15) | epoch time: 19.7s | total: 5m 01s
+[TCN grid search 4/6] epoch 16/100 | loss: 0.055068 | val_loss: 0.035576 | best val_loss: 0.035576 (epoch 16) | epoch time: 19.6s | total: 5m 21s
+[TCN grid search 4/6] epoch 17/100 | loss: 0.053200 | val_loss: 0.034739 | best val_loss: 0.034739 (epoch 17) | epoch time: 19.8s | total: 5m 40s
+[TCN grid search 4/6] epoch 18/100 | loss: 0.052247 | val_loss: 0.032437 | best val_loss: 0.032437 (epoch 18) | epoch time: 19.8s | total: 6m 00s
+[TCN grid search 4/6] epoch 19/100 | loss: 0.051089 | val_loss: 0.031939 | best val_loss: 0.031939 (epoch 19) | epoch time: 19.7s | total: 6m 20s
+[TCN grid search 4/6] epoch 20/100 | loss: 0.049396 | val_loss: 0.029407 | best val_loss: 0.029407 (epoch 20) | epoch time: 19.6s | total: 6m 39s
+[TCN grid search 4/6] epoch 21/100 | loss: 0.047978 | val_loss: 0.028247 | best val_loss: 0.028247 (epoch 21) | epoch time: 19.8s | total: 6m 59s
+[TCN grid search 4/6] epoch 22/100 | loss: 0.046456 | val_loss: 0.029125 | best val_loss: 0.028247 (epoch 21) | epoch time: 19.9s | total: 7m 19s
+[TCN grid search 4/6] epoch 23/100 | loss: 0.044508 | val_loss: 0.027948 | best val_loss: 0.027948 (epoch 23) | epoch time: 19.7s | total: 7m 39s
+[TCN grid search 4/6] epoch 24/100 | loss: 0.043698 | val_loss: 0.027913 | best val_loss: 0.027913 (epoch 24) | epoch time: 20.0s | total: 7m 59s
+[TCN grid search 4/6] epoch 25/100 | loss: 0.042549 | val_loss: 0.027287 | best val_loss: 0.027287 (epoch 25) | epoch time: 19.8s | total: 8m 19s
+[TCN grid search 4/6] epoch 26/100 | loss: 0.041970 | val_loss: 0.025987 | best val_loss: 0.025987 (epoch 26) | epoch time: 19.3s | total: 8m 38s
+[TCN grid search 4/6] epoch 27/100 | loss: 0.041195 | val_loss: 0.027983 | best val_loss: 0.025987 (epoch 26) | epoch time: 20.2s | total: 8m 58s
+[TCN grid search 4/6] epoch 28/100 | loss: 0.040365 | val_loss: 0.025661 | best val_loss: 0.025661 (epoch 28) | epoch time: 19.8s | total: 9m 18s
+[TCN grid search 4/6] epoch 29/100 | loss: 0.039667 | val_loss: 0.026731 | best val_loss: 0.025661 (epoch 28) | epoch time: 19.9s | total: 9m 38s
+[TCN grid search 4/6] epoch 30/100 | loss: 0.039311 | val_loss: 0.025718 | best val_loss: 0.025661 (epoch 28) | epoch time: 19.6s | total: 9m 57s
+[TCN grid search 4/6] epoch 31/100 | loss: 0.038502 | val_loss: 0.025351 | best val_loss: 0.025351 (epoch 31) | epoch time: 19.2s | total: 10m 17s
+[TCN grid search 4/6] epoch 32/100 | loss: 0.037185 | val_loss: 0.025157 | best val_loss: 0.025157 (epoch 32) | epoch time: 19.3s | total: 10m 36s
+[TCN grid search 4/6] epoch 33/100 | loss: 0.036676 | val_loss: 0.024000 | best val_loss: 0.024000 (epoch 33) | epoch time: 19.5s | total: 10m 55s
+[TCN grid search 4/6] epoch 34/100 | loss: 0.036691 | val_loss: 0.025397 | best val_loss: 0.024000 (epoch 33) | epoch time: 19.7s | total: 11m 15s
+[TCN grid search 4/6] epoch 35/100 | loss: 0.036088 | val_loss: 0.024427 | best val_loss: 0.024000 (epoch 33) | epoch time: 20.2s | total: 11m 35s
+[TCN grid search 4/6] epoch 36/100 | loss: 0.034747 | val_loss: 0.024988 | best val_loss: 0.024000 (epoch 33) | epoch time: 19.3s | total: 11m 55s
+[TCN grid search 4/6] training finished after 11m 55s (best epoch: 33)
+--- TCN grid search: combination 4/6 done in 719.2s | validation RMSE: 310.6921 | elapsed: 23m 03s | est. remaining: 11m 31s ---
+
+--- TCN grid search: combination 5/6 (nb_filters=64, lr=0.01) ---
+[TCN grid search 5/6] training started (max 100 epochs)
+[TCN grid search 5/6] epoch 1/100 | loss: 433.189331 | val_loss: 0.067183 | best val_loss: 0.067183 (epoch 1) | epoch time: 41.3s | total: 0m 41s
+[TCN grid search 5/6] epoch 2/100 | loss: 0.122853 | val_loss: 0.055697 | best val_loss: 0.055697 (epoch 2) | epoch time: 40.4s | total: 1m 21s
+[TCN grid search 5/6] epoch 3/100 | loss: 0.088207 | val_loss: 0.227970 | best val_loss: 0.055697 (epoch 2) | epoch time: 40.6s | total: 2m 02s
+[TCN grid search 5/6] epoch 4/100 | loss: 0.083774 | val_loss: 0.047876 | best val_loss: 0.047876 (epoch 4) | epoch time: 39.8s | total: 2m 42s
+[TCN grid search 5/6] epoch 5/100 | loss: 0.076728 | val_loss: 0.050285 | best val_loss: 0.047876 (epoch 4) | epoch time: 40.7s | total: 3m 22s
+[TCN grid search 5/6] epoch 6/100 | loss: 0.069967 | val_loss: 0.043868 | best val_loss: 0.043868 (epoch 6) | epoch time: 41.0s | total: 4m 03s
+[TCN grid search 5/6] epoch 7/100 | loss: 0.066361 | val_loss: 0.031717 | best val_loss: 0.031717 (epoch 7) | epoch time: 40.8s | total: 4m 44s
+[TCN grid search 5/6] epoch 8/100 | loss: 0.064041 | val_loss: 0.029597 | best val_loss: 0.029597 (epoch 8) | epoch time: 40.9s | total: 5m 25s
+[TCN grid search 5/6] epoch 9/100 | loss: 0.061822 | val_loss: 0.031398 | best val_loss: 0.029597 (epoch 8) | epoch time: 40.7s | total: 6m 06s
+[TCN grid search 5/6] epoch 10/100 | loss: 0.060588 | val_loss: 0.033354 | best val_loss: 0.029597 (epoch 8) | epoch time: 40.4s | total: 6m 46s
+[TCN grid search 5/6] epoch 11/100 | loss: 0.059019 | val_loss: 0.032940 | best val_loss: 0.029597 (epoch 8) | epoch time: 40.9s | total: 7m 27s
+[TCN grid search 5/6] training finished after 7m 27s (best epoch: 8)
+--- TCN grid search: combination 5/6 done in 454.3s | validation RMSE: 345.0203 | elapsed: 30m 37s | est. remaining: 6m 07s ---
+
+--- TCN grid search: combination 6/6 (nb_filters=64, lr=0.001) ---
+[TCN grid search 6/6] training started (max 100 epochs)
+[TCN grid search 6/6] epoch 1/100 | loss: 3.011883 | val_loss: 0.265410 | best val_loss: 0.265410 (epoch 1) | epoch time: 41.7s | total: 0m 41s
+[TCN grid search 6/6] epoch 2/100 | loss: 0.196054 | val_loss: 0.105287 | best val_loss: 0.105287 (epoch 2) | epoch time: 39.5s | total: 1m 21s
+[TCN grid search 6/6] epoch 3/100 | loss: 0.131672 | val_loss: 0.077482 | best val_loss: 0.077482 (epoch 3) | epoch time: 39.6s | total: 2m 00s
+[TCN grid search 6/6] epoch 4/100 | loss: 0.104523 | val_loss: 0.063029 | best val_loss: 0.063029 (epoch 4) | epoch time: 40.3s | total: 2m 41s
+[TCN grid search 6/6] epoch 5/100 | loss: 0.092108 | val_loss: 0.052753 | best val_loss: 0.052753 (epoch 5) | epoch time: 40.8s | total: 3m 21s
+[TCN grid search 6/6] epoch 6/100 | loss: 0.081513 | val_loss: 0.046110 | best val_loss: 0.046110 (epoch 6) | epoch time: 39.8s | total: 4m 01s
+[TCN grid search 6/6] epoch 7/100 | loss: 0.075334 | val_loss: 0.041341 | best val_loss: 0.041341 (epoch 7) | epoch time: 38.4s | total: 4m 40s
+[TCN grid search 6/6] epoch 8/100 | loss: 0.070577 | val_loss: 0.038197 | best val_loss: 0.038197 (epoch 8) | epoch time: 38.8s | total: 5m 18s
+[TCN grid search 6/6] epoch 9/100 | loss: 0.066597 | val_loss: 0.036973 | best val_loss: 0.036973 (epoch 9) | epoch time: 38.7s | total: 5m 57s
+[TCN grid search 6/6] epoch 10/100 | loss: 0.063221 | val_loss: 0.037885 | best val_loss: 0.036973 (epoch 9) | epoch time: 39.3s | total: 6m 36s
+[TCN grid search 6/6] epoch 11/100 | loss: 0.059391 | val_loss: 0.038822 | best val_loss: 0.036973 (epoch 9) | epoch time: 39.0s | total: 7m 15s
+[TCN grid search 6/6] epoch 12/100 | loss: 0.057595 | val_loss: 0.036714 | best val_loss: 0.036714 (epoch 12) | epoch time: 38.8s | total: 7m 54s
+[TCN grid search 6/6] epoch 13/100 | loss: 0.055139 | val_loss: 0.034566 | best val_loss: 0.034566 (epoch 13) | epoch time: 38.5s | total: 8m 33s
+[TCN grid search 6/6] epoch 14/100 | loss: 0.053871 | val_loss: 0.032267 | best val_loss: 0.032267 (epoch 14) | epoch time: 38.7s | total: 9m 11s
+[TCN grid search 6/6] epoch 15/100 | loss: 0.052467 | val_loss: 0.031279 | best val_loss: 0.031279 (epoch 15) | epoch time: 40.8s | total: 9m 52s
+[TCN grid search 6/6] epoch 16/100 | loss: 0.051726 | val_loss: 0.035378 | best val_loss: 0.031279 (epoch 15) | epoch time: 40.2s | total: 10m 32s
+[TCN grid search 6/6] epoch 17/100 | loss: 0.050502 | val_loss: 0.029241 | best val_loss: 0.029241 (epoch 17) | epoch time: 40.8s | total: 11m 13s
+[TCN grid search 6/6] epoch 18/100 | loss: 0.047854 | val_loss: 0.029246 | best val_loss: 0.029241 (epoch 17) | epoch time: 39.0s | total: 11m 52s
+[TCN grid search 6/6] epoch 19/100 | loss: 0.046833 | val_loss: 0.031814 | best val_loss: 0.029241 (epoch 17) | epoch time: 39.9s | total: 12m 32s
+[TCN grid search 6/6] epoch 20/100 | loss: 0.045683 | val_loss: 0.029668 | best val_loss: 0.029241 (epoch 17) | epoch time: 40.3s | total: 13m 12s
+[TCN grid search 6/6] training finished after 13m 12s (best epoch: 17)
+--- TCN grid search: combination 6/6 done in 799.3s | validation RMSE: 342.9411 | elapsed: 43m 56s | est. remaining: 0m 00s ---
+Best number of filters: 16
+Best learning rate: 0.001
+[Final TCN] training started (max 100 epochs)
+[Final TCN] epoch 1/100 | loss: 1.457624 | val_loss: 0.272689 | best val_loss: 0.272689 (epoch 1) | epoch time: 10.8s | total: 0m 10s
+[Final TCN] epoch 2/100 | loss: 0.231916 | val_loss: 0.135012 | best val_loss: 0.135012 (epoch 2) | epoch time: 9.3s | total: 0m 20s
+[Final TCN] epoch 3/100 | loss: 0.151035 | val_loss: 0.094904 | best val_loss: 0.094904 (epoch 3) | epoch time: 9.4s | total: 0m 29s
+[Final TCN] epoch 4/100 | loss: 0.120436 | val_loss: 0.074612 | best val_loss: 0.074612 (epoch 4) | epoch time: 9.4s | total: 0m 38s
+[Final TCN] epoch 5/100 | loss: 0.101913 | val_loss: 0.061180 | best val_loss: 0.061180 (epoch 5) | epoch time: 9.5s | total: 0m 48s
+[Final TCN] epoch 6/100 | loss: 0.090284 | val_loss: 0.052753 | best val_loss: 0.052753 (epoch 6) | epoch time: 9.8s | total: 0m 58s
+[Final TCN] epoch 7/100 | loss: 0.081940 | val_loss: 0.045523 | best val_loss: 0.045523 (epoch 7) | epoch time: 9.1s | total: 1m 07s
+[Final TCN] epoch 8/100 | loss: 0.075505 | val_loss: 0.040986 | best val_loss: 0.040986 (epoch 8) | epoch time: 9.3s | total: 1m 16s
+[Final TCN] epoch 9/100 | loss: 0.070535 | val_loss: 0.038172 | best val_loss: 0.038172 (epoch 9) | epoch time: 9.5s | total: 1m 26s
+[Final TCN] epoch 10/100 | loss: 0.066735 | val_loss: 0.036724 | best val_loss: 0.036724 (epoch 10) | epoch time: 9.3s | total: 1m 35s
+[Final TCN] epoch 11/100 | loss: 0.063523 | val_loss: 0.036226 | best val_loss: 0.036226 (epoch 11) | epoch time: 9.8s | total: 1m 45s
+[Final TCN] epoch 12/100 | loss: 0.060922 | val_loss: 0.035448 | best val_loss: 0.035448 (epoch 12) | epoch time: 9.8s | total: 1m 55s
+[Final TCN] epoch 13/100 | loss: 0.058611 | val_loss: 0.035750 | best val_loss: 0.035448 (epoch 12) | epoch time: 9.5s | total: 2m 04s
+[Final TCN] epoch 14/100 | loss: 0.056530 | val_loss: 0.035005 | best val_loss: 0.035005 (epoch 14) | epoch time: 9.3s | total: 2m 13s
+[Final TCN] epoch 15/100 | loss: 0.054921 | val_loss: 0.033976 | best val_loss: 0.033976 (epoch 15) | epoch time: 9.4s | total: 2m 23s
+[Final TCN] epoch 16/100 | loss: 0.053344 | val_loss: 0.032870 | best val_loss: 0.032870 (epoch 16) | epoch time: 9.3s | total: 2m 32s
+[Final TCN] epoch 17/100 | loss: 0.052023 | val_loss: 0.032398 | best val_loss: 0.032398 (epoch 17) | epoch time: 9.6s | total: 2m 42s
+[Final TCN] epoch 18/100 | loss: 0.050914 | val_loss: 0.030317 | best val_loss: 0.030317 (epoch 18) | epoch time: 9.7s | total: 2m 51s
+[Final TCN] epoch 19/100 | loss: 0.050032 | val_loss: 0.030042 | best val_loss: 0.030042 (epoch 19) | epoch time: 9.3s | total: 3m 01s
+[Final TCN] epoch 20/100 | loss: 0.049116 | val_loss: 0.029392 | best val_loss: 0.029392 (epoch 20) | epoch time: 9.5s | total: 3m 10s
+[Final TCN] epoch 21/100 | loss: 0.048460 | val_loss: 0.029096 | best val_loss: 0.029096 (epoch 21) | epoch time: 10.0s | total: 3m 20s
+[Final TCN] epoch 22/100 | loss: 0.047914 | val_loss: 0.028772 | best val_loss: 0.028772 (epoch 22) | epoch time: 9.6s | total: 3m 30s
+[Final TCN] epoch 23/100 | loss: 0.047208 | val_loss: 0.028130 | best val_loss: 0.028130 (epoch 23) | epoch time: 9.6s | total: 3m 40s
+[Final TCN] epoch 24/100 | loss: 0.046606 | val_loss: 0.028102 | best val_loss: 0.028102 (epoch 24) | epoch time: 9.4s | total: 3m 49s
+[Final TCN] epoch 25/100 | loss: 0.046042 | val_loss: 0.027806 | best val_loss: 0.027806 (epoch 25) | epoch time: 9.5s | total: 3m 58s
+[Final TCN] epoch 26/100 | loss: 0.045363 | val_loss: 0.027421 | best val_loss: 0.027421 (epoch 26) | epoch time: 9.3s | total: 4m 08s
+[Final TCN] epoch 27/100 | loss: 0.044794 | val_loss: 0.027487 | best val_loss: 0.027421 (epoch 26) | epoch time: 9.1s | total: 4m 17s
+[Final TCN] epoch 28/100 | loss: 0.044332 | val_loss: 0.027401 | best val_loss: 0.027401 (epoch 28) | epoch time: 9.1s | total: 4m 26s
+[Final TCN] epoch 29/100 | loss: 0.043823 | val_loss: 0.027787 | best val_loss: 0.027401 (epoch 28) | epoch time: 9.4s | total: 4m 35s
+[Final TCN] epoch 30/100 | loss: 0.043408 | val_loss: 0.028269 | best val_loss: 0.027401 (epoch 28) | epoch time: 9.3s | total: 4m 45s
+[Final TCN] epoch 31/100 | loss: 0.043217 | val_loss: 0.026946 | best val_loss: 0.026946 (epoch 31) | epoch time: 9.7s | total: 4m 54s
+[Final TCN] epoch 32/100 | loss: 0.042498 | val_loss: 0.027370 | best val_loss: 0.026946 (epoch 31) | epoch time: 9.9s | total: 5m 04s
+[Final TCN] epoch 33/100 | loss: 0.042254 | val_loss: 0.027820 | best val_loss: 0.026946 (epoch 31) | epoch time: 9.4s | total: 5m 14s
+[Final TCN] epoch 34/100 | loss: 0.041999 | val_loss: 0.026501 | best val_loss: 0.026501 (epoch 34) | epoch time: 9.4s | total: 5m 23s
+[Final TCN] epoch 35/100 | loss: 0.041662 | val_loss: 0.027978 | best val_loss: 0.026501 (epoch 34) | epoch time: 9.4s | total: 5m 33s
+[Final TCN] epoch 36/100 | loss: 0.041335 | val_loss: 0.027739 | best val_loss: 0.026501 (epoch 34) | epoch time: 9.5s | total: 5m 42s
+[Final TCN] epoch 37/100 | loss: 0.041086 | val_loss: 0.027502 | best val_loss: 0.026501 (epoch 34) | epoch time: 9.9s | total: 5m 52s
+[Final TCN] training finished after 5m 52s (best epoch: 34)
+Saved tcn model and training time to SavedModels
+Raw spectrogram train shape: (26106, 17, 18)
+Conv2D train shape: (26106, 17, 18, 1)
+One spectrogram image: (17, 18, 1)
