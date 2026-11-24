@@ -1,0 +1,3 @@
+Empty DataFrame
+Columns: [gap_start, gap_end, gap_hours, missing_hours]
+Index: []
