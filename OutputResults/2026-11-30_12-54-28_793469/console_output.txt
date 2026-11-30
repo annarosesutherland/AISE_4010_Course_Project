@@ -1,0 +1,31 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 48204 entries, 0 to 48203
+Data columns (total 9 columns):
+ #   Column               Non-Null Count  Dtype         
+---  ------               --------------  -----         
+ 0   holiday              61 non-null     str           
+ 1   temp                 48204 non-null  float64       
+ 2   rain_1h              48204 non-null  float64       
+ 3   snow_1h              48204 non-null  float64       
+ 4   clouds_all           48204 non-null  int64         
+ 5   weather_main         48204 non-null  str           
+ 6   weather_description  48204 non-null  str           
+ 7   date_time            48204 non-null  datetime64[us]
+ 8   traffic_volume       48204 non-null  int64         
+dtypes: datetime64[us](1), float64(3), int64(2), str(3)
+memory usage: 3.3 MB
+Removed 980 rows from the July 2014-July 2015 gap.
+Removed 7,532 duplicate timestamps created by the one-year shift.
+Removed 0 duplicate timestamp rows.
+Filled 2,164 one-hour gaps and 398 two-hour gaps.
+Filled 2,562 missing hourly timestamps using previous values.
+Filled 1,091 timestamps from one week earlier.
+Filled 438 timestamps from two weeks earlier.
+Filled 8 timestamps from the previous year.
+Could not fill 0 remaining timestamps.
+Train: 2013-10-02 to 2016-10-01 26274
+Validation: 2016-10-01 to 2017-10-01 8758
+Test: 2017-10-01 to 2018-09-30 8759
+X_train: (26106, 168) y_train: (26106,)
+X_val:   (8758, 168) y_val: (8758,)
+X_test:  (8759, 168) y_test: (8759,)
