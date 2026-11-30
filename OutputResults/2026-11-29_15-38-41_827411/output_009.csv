@@ -1,0 +1,7 @@
+,holiday,temp,clouds_all,traffic_volume,weather_main_Clear,weather_main_Clouds,weather_main_Drizzle,weather_main_Fog,weather_main_Haze,weather_main_Mist,weather_main_Rain,weather_main_Smoke,weather_main_Snow,weather_main_Squall,weather_main_Thunderstorm,month,day,hour
+date_time,Unnamed: 1_level_1,Unnamed: 2_level_1,Unnamed: 3_level_1,Unnamed: 4_level_1,Unnamed: 5_level_1,Unnamed: 6_level_1,Unnamed: 7_level_1,Unnamed: 8_level_1,Unnamed: 9_level_1,Unnamed: 10_level_1,Unnamed: 11_level_1,Unnamed: 12_level_1,Unnamed: 13_level_1,Unnamed: 14_level_1,Unnamed: 15_level_1,Unnamed: 16_level_1,Unnamed: 17_level_1,Unnamed: 18_level_1
+2013-10-02 09:00:00,0,288.28,40,5545,0,1,0,0,0,0,0,0,0,0,0,10,2,9
+2013-10-02 10:00:00,0,289.36,75,4516,0,1,0,0,0,0,0,0,0,0,0,10,2,10
+2013-10-02 11:00:00,0,289.58,90,4767,0,1,0,0,0,0,0,0,0,0,0,10,2,11
+2013-10-02 12:00:00,0,290.13,90,5026,0,1,0,0,0,0,0,0,0,0,0,10,2,12
+2013-10-02 13:00:00,0,291.14,75,4918,0,1,0,0,0,0,0,0,0,0,0,10,2,13

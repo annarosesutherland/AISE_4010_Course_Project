@@ -1,0 +1,6 @@
+,Method,Nominal Coverage (%),Empirical Test Coverage (%),Mean Interval Width (vehicles)
+0,"MC Dropout (T=50, 95% Epistemic)",95.0,60.62,365.04
+1,Empirical Residual Quantile (95%),95.0,95.94,1101.66
+2,Symmetric Conformal |r| (95%),95.0,95.64,1084.93
+3,Empirical Residual Quantile (90%),90.0,90.98,815.96
+4,Symmetric Conformal |r| (90%),90.0,90.9,813.09

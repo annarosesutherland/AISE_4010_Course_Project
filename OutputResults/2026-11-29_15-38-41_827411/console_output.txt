@@ -1,0 +1,79 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 48204 entries, 0 to 48203
+Data columns (total 9 columns):
+ #   Column               Non-Null Count  Dtype         
+---  ------               --------------  -----         
+ 0   holiday              61 non-null     str           
+ 1   temp                 48204 non-null  float64       
+ 2   rain_1h              48204 non-null  float64       
+ 3   snow_1h              48204 non-null  float64       
+ 4   clouds_all           48204 non-null  int64         
+ 5   weather_main         48204 non-null  str           
+ 6   weather_description  48204 non-null  str           
+ 7   date_time            48204 non-null  datetime64[us]
+ 8   traffic_volume       48204 non-null  int64         
+dtypes: datetime64[us](1), float64(3), int64(2), str(3)
+memory usage: 4.1 MB
+Removed 980 rows from the July 2014-July 2015 gap.
+Removed 7,532 duplicate timestamps created by the one-year shift.
+Removed 0 duplicate timestamp rows.
+Filled 2,164 one-hour gaps and 398 two-hour gaps.
+Filled 2,562 missing hourly timestamps using previous values.
+Filled 1,091 timestamps from one week earlier.
+Filled 438 timestamps from two weeks earlier.
+Filled 8 timestamps from the previous year.
+Could not fill 0 remaining timestamps.
+sorted: True
+total duplicates: 0
+step sizes: date_time
+0 days 01:00:00    43790
+Name: count, dtype: int64
+NA per col:
+0
+ missing_hours  gap_count
+             1          0
+             2          0
+Clarification: a 2-hour timestamp difference means one missing hourly observation.
+A missing two-hour interval means a 3-hour timestamp difference.
+Train: 2013-10-02 to 2016-10-01 26274
+Validation: 2016-10-01 to 2017-10-01 8758
+Test: 2017-10-01 to 2018-09-30 8759
+X_train: (26106, 168) y_train: (26106,)
+X_val:   (8758, 168) y_val: (8758,)
+X_test:  (8759, 168) y_test: (8759,)
+C:\Users\xela_\AppData\Local\Temp\ipykernel_20684\3067631569.py:4: FutureWarning: adfuller currently returns a plain tuple whose length depends on the store and autolag arguments. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an ADFullerResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  adf_result = adfuller(df_train, autolag = "AIC")
+Traffic Volume - ADF
+ADF:  -22.481867832474997
+p-value :  0.0
+C:\Users\xela_\AppData\Local\Temp\ipykernel_20684\3067631569.py:10: InterpolationWarning: The test statistic is outside of the range of p-values available in the look-up table. The actual p-value is greater than the p-value returned.
+  kpss_result = kpss(df_train, regression = "c", nlags = 'auto')
+C:\Users\xela_\AppData\Local\Temp\ipykernel_20684\3067631569.py:10: FutureWarning: kpss currently returns a plain tuple whose length and layout depends on the store argument (and which silently drops `lags` when store=True). In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning a KPSSResult. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  kpss_result = kpss(df_train, regression = "c", nlags = 'auto')
+
+Traffic Volume - KPSS
+KPSS:  0.19303710542938582
+p-value :  0.1
+ARIMA order (best from the earlier grid search by validation RMSE): (3, 0, 6)
+Fitting final ARIMA (3, 0, 6) on the full training data...
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+Final ARIMA fitted in 0m 30s
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+SARIMA order (best from the earlier grid search by validation RMSE): (3, 0, 6) (1, 1, 1, 24)
+Fitting final SARIMA (3, 0, 6)(1, 1, 1, 24) on the full training data...
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
+C:\Users\xela_\AppData\Roaming\Python\Python314\site-packages\statsmodels\tsa\base\tsa_model.py:480: ValueWarning: No frequency information was provided, so inferred frequency h will be used.
+  self._init_dates(dates, freq)
