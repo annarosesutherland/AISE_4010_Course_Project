@@ -1,0 +1,21 @@
+# Dependencies for the project
+
+numpy  # numpy
+pandas  # pandas
+scipy  # scipy.signal.stft, scipy.stats.norm
+scikit-learn  # sklearn.preprocessing.StandardScaler, sklearn.metrics
+statsmodels  # statsmodels.tsa, statsmodels.graphics.tsaplots, statsmodels.stats
+matplotlib  # matplotlib.pyplot, matplotlib.patches.Rectangle
+seaborn  # seaborn
+plotly  # plotly.express, plotly.io
+tensorflow  # tensorflow, tensorflow.keras, tensorflow.keras.layers, tensorflow.keras.callbacks.Callback
+keras  # keras, keras.layers, keras.optimizers.Adam, keras.callbacks.EarlyStopping
+keras-tcn  # tcn.TCN
+h5py  # h5py (used in jettson.py)
+ipython  # IPython.get_ipython
+
+# Python Standard Library modules (built into Python, not installed via pip):
+# base64, json, time, sys
+# math.sqrt, itertools.product, pathlib.Path, datetime.datetime, io.StringIO
+# jettson.py also uses: argparse, csv, io, os, platform, zipfile
+
